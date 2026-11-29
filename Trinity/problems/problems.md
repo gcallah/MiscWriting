@@ -119,3 +119,11 @@ No published work found uses the idea / implementation / execution analogy itsel
   - Trevor Tomesh's [UML/Java model](https://trevortomesh.github.io/TrinityModel/index.html)
   - The ["Object-Oriented Trinity"](https://sjgpsoft.blogspot.com/2016/06/object-oriented-trinity-part-2.html) blog series
   - A [Medium post](https://medium.com/@olamide226/understanding-god-using-object-oriented-programming-417792286e3f) using Python classes
+
+
+## Fixed with qualifications
+
+
+## Fixed
+
+
