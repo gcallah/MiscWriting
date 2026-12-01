@@ -6,7 +6,7 @@ first line within 80 columns, and don't follow a list with a plain paragraph
 unless a heading comes first. -->
 
 Review notes on the draft by Gene Callahan and Joel Duwai. Last reviewed against
-`TrinitarianMeditation.md` in this repo on 30 November 2026.
+`TrinitarianMeditation.md` in this repo on 1 December 2026.
 
 **Verification status:** The Jefferson quotes were checked against a scan of the
 1857 Washington edition. The Barth location matches several secondary sources.
@@ -22,15 +22,7 @@ None open.
 
 ## 2. Weak arguments, roughly in order of importance
 
--   **1. "Begotten, not made" is asserted, not earned.** Implementations are in
-    fact made, by programmers, in time. Left unaddressed, the analogy leans
-    Arian, since the Son becomes something produced later. Sayers avoids this
-    because her Creative Energy is internal to the maker. The essay may need the
-    same move: the implementation as the idea's own self-expression, not a later
-    artifact. The Creed fix under "Many implementations versus one Son" (in
-    Fixed with qualifications) would handle this too.
-
--   **2. The risk of modalism.** "Three aspects of one thing" sounds like
+-   **1. The risk of modalism.** "Three aspects of one thing" sounds like
     Sabellianism, which treats the three persons as roles or modes. That is
     ironic, because the opening names heresy as the danger.
 
@@ -40,16 +32,12 @@ None open.
     -   Aquinas, or the Fourth Lateran Council's line that any likeness between
         Creator and creature implies a greater unlikeness, would support this.
 
-    -   The new Collingwood paragraph adds to the risk: it gives the Son a
-        "multiplicity of modes". See "Collingwood's argument" under Fixed with
-        qualifications.
-
--   **3. Augustine is missing.** *De Trinitate* and its mind–knowledge–love
+-   **2. Augustine is missing.** *De Trinitate* and its mind–knowledge–love
     analogy are the classic precedent for exactly this project. Without them,
     the conclusion's claim of a "long tradition" looks thin. One paragraph would
     fix that.
 
--   **4. The Plato/Aristotle paragraph is shaky.** Tighten it, add citations, or
+-   **3. The Plato/Aristotle paragraph is shaky.** Tighten it, add citations, or
     cut it to one sentence.
 
     -   Plato's demiurge in the *Timaeus* is good. The evil demiurge is a
@@ -63,13 +51,13 @@ None open.
         algorithm and its implementations…". It blends the ancient positions
         into the algorithm example without a transition.
 
--   **5. The Son conflated with the Incarnation.** "That idea made flesh" and
+-   **4. The Son conflated with the Incarnation.** "That idea made flesh" and
     John 14:6 refer to the incarnate Christ, but the Son's eternal procession is
     a separate point. The analogy fits the economic Trinity (God as revealed
     through acts in history) better than the immanent Trinity (God's inner
     life). Saying so would strengthen the piece.
 
--   **6. Overclaims.**
+-   **5. Overclaims.**
 
     -   "Analogy is the *only* logical process by which we can speak of God"
         ignores the apophatic tradition, which speaks of God by negation.
@@ -114,7 +102,10 @@ None open.
         and the special sciences. Belief in the Holy Spirit explains change and
         motion. The garbled quote ("this doctrine 'has been… presuppositions'")
         is gone. The lead sentence, a metaphysical crisis destroying the pagan
-        world, matches p. 225.
+        world, matches p. 225. "Modes" is now "realms", so the echo of modalism
+        is gone. The Son sentence now credits the many realms to "the
+        self-differentiating nature of the Second Person of the Trinity", which
+        matches Collingwood (p. 213, and his footnote on p. 226).
 
     -   **Still open.** Page numbers below are from the 1940 Clarendon edition,
         chapter XXI, "Quicunque Vult", pp. 213–227.
@@ -149,17 +140,18 @@ None open.
             changeless" states a real Greek problem, but not the one Collingwood
             names.
 
+            -   The draft now says "a problem" rather than "the problem", so it
+            no longer implies this was the Greek problem. But the sentence is
+            still offered as Collingwood's account of the Holy Spirit.
+
         -   **Departmental gods.** Collingwood uses the anti-polytheism point
         for the Son, not the Father. Diversity in nature comes not from "a
         diversity, however harmonious, of departmental gods" but from "the one
         activity of the one God as a self-differentiating activity" (p.  213).
         His footnote on p. 226 makes that self-differentiation the work of the
-        Son, the Logos. This is minor, but the Father sentence borrows it.
-
-        -   **"Modes".** This is Collingwood's own word ("many modes of God's
-        activity", p. 213). In a Trinity essay, though, it echoes modalism (weak
-        argument 2). "Realms", his word in the passage on the Son, would avoid
-        that.
+        Son, the Logos. The Son sentence now has the self-differentiation, but
+        the Father sentence still borrows the "distinct gods" contrast. This is
+        minor.
 
         -   **Page numbers.** The essay cites the 1984 reprint, and I haven't
         checked its pagination. Either cite the 1940 edition (pp. 225–227) or
@@ -171,6 +163,40 @@ None open.
         matter of historical fact been the main or fundamental presuppositions
         of natural science ever since" (p. 227). The plural was right all along;
         the error was the old lead-in, "this doctrine".
+
+-   **"Begotten, not made" is asserted, not earned** (moved from weak
+    arguments).
+
+    -   **Now:** a new passage after "begotten, not made by it" concedes that
+        programmers literally *make* programs. It says that code which
+        accurately implements the algorithm is "an expression of the
+        self-differentiating nature of the idea". That is the move the note
+        asked for: the implementation as the idea's own self-expression.
+
+    -   **Still open:**
+
+        -   The paragraph calls the implementations "begotten, not made", then
+        two sentences later says programmers make them. The Creed fix under
+        "Many implementations versus one Son" separates the two: the idea's
+        self-expression is begotten, and the programmers' code is made through
+        it. The new passage is most of the way there.
+
+        -   "Make their minds … one in being with the idea": "one in being" is
+        the Creed's phrase for the Son sharing the Father's substance. The essay
+        uses it for the three aspects, which is the point of the analogy. Used
+        for programmers' minds as well, it suggests a creature can become
+        consubstantial with the Word. "Conform their minds to the idea" avoids
+        that.
+
+        -   "The self-differentiating nature of the idea that was inherent in it
+        all along": "it" could be the code or the idea. "The idea's
+        self-differentiating nature, which was in the idea all along" is
+        clearer.
+
+    -   **Original note:** implementations are in fact made, by programmers, in
+        time. Left unaddressed, the analogy leans Arian, since the Son becomes
+        something produced later. Sayers avoids this because her Creative Energy
+        is internal to the maker.
 
 -   **Many implementations versus one Son** (was weak argument 1).
 
@@ -184,7 +210,8 @@ None open.
         The draft still maps the many implementations onto the one Son, then
         compares them to creatures. A reader can ask why implementations are the
         Son in one sentence and like creatures in the next. The Creed fix below
-        would resolve that.
+        would resolve that. The new passage on programmers moves in that
+        direction; see the item above.
 
         -   "Arise from the Son" should probably be "were made through the Son."
         Creation is from the Father *through* the Son, and both John 1:3
@@ -369,7 +396,8 @@ None open.
 
 -   **Typos and grammar** (was section 2). "Draft" means you had already fixed
     it. "Typo pass" means it was fixed in `TrinitarianMeditation.md` on 29
-    November 2026, and "Second pass" on 30 November 2026.
+    November 2026, "Second pass" on 30 November 2026, and "Third pass" on 1
+    December 2026.
 
     -   ¶1: "Janson 1988" → "Hanson 1988". *Typo pass.*
 
@@ -461,6 +489,12 @@ None open.
         whole-file `gq` with your vim settings now leaves the rendered essay
         unchanged. *Second pass.*
 
+    -   Programmers passage: "algorithm. to the extent" → "algorithm. To the
+        extent". *Third pass.*
+
+    -   Collingwood ¶: "a multiplicity of realms of expressing that oneness" →
+        "a multiplicity of realms, each expressing that oneness". *Third pass.*
+
 -   **The Filioque** (was weak argument 6). Footnote 5 now flags execution
     "proceeding" from form and implementation as the Catholic position that
     Orthodox readers might object to.
@@ -484,3 +518,7 @@ None open.
 
 -   **Section breaks** (was a smaller improvement). The markdown has real
     headings for every section.
+
+-   **"The second person"** (was a smaller improvement). The Collingwood ¶ now
+    says "the Second Person of the Trinity", which can't be mistaken for the
+    grammatical person.

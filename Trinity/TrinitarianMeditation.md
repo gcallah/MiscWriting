@@ -18,8 +18,8 @@ metaphysical crisis that was destroying the pagan world, and pagan science along
 with it. The belief in the Father is the presupposition that the world of nature
 is one, and not a number of distinct realms governed by distinct gods. Thus
 universal natural laws are possible. The belief in the Son is the presupposition
-that this one natural world contains a multiplicity of realms of expressing that
-oneness, due to the self-differentiating nature of the second person,
+that this one natural world contains a multiplicity of realms, each expressing that
+oneness, due to the self-differentiating nature of the Second Person of the Trinity,
 and thus justifies the existence of special sciences. And finally, the
 belief in the Holy Spirit solves a problem that vexed Greek science, namely,
 how to explain change and motion arising from what is changeless and timeless.
@@ -208,7 +208,7 @@ We might say the implementations of the form are one in being with the form, and
 that they are begotten, not made by it. Of course, individual programmers
 literally *make* a computer program, but if they are to write code that
 accurately implements an algorithm, they must make their minds, as much as they
-can, one in being with the idea of the algorithm. to the extent that they
+can, one in being with the idea of the algorithm. To the extent that they
 succeed, their code will be an expression of the self-differentiating nature of
 the idea that was inherent in it all along.
 
