@@ -1,15 +1,12 @@
 # Problems in "The Algorithm as an Analogy for the Trinity"
 
-Review notes on the draft by Gene Callahan and Joel Duwai (Google Doc version, November 2026).
+Review notes on the draft by Gene Callahan and Joel Duwai. Last reviewed against `TrinitarianMeditation.md` in this repo on 30 November 2026.
 
-**Verification status:** The Jefferson quotes were checked against a scan of the 1857 Washington edition. The Barth location matches several secondary sources. Web searches on 29 November 2026 confirmed the bibliographic details for Lethen, Haecker and the 2004 Sayers edition. Everything else was supplied from memory, so confirm editions, page numbers and exact wording before citing.
+**Verification status:** The Jefferson quotes were checked against a scan of the 1857 Washington edition. The Barth location matches several secondary sources. Web searches on 29 November 2026 confirmed the bibliographic details for Lethen, Haecker and the 2004 Sayers edition. The Collingwood passages were checked on 30 November 2026 against a scan of the 1940 Clarendon edition on archive.org. Everything else was supplied from memory, so confirm editions, page numbers and exact wording before citing.
 
 ## 1. Typos and grammar
 
-| Where | Current | Fix |
-|---|---|---|
-| Collingwood quote | this doctrine "has been the main or fundamental presuppositions" | The verb is singular and the noun plural. Check it against the original (I could not find the passage online) and add a page number. If the original reads "presuppositions", change the lead-in instead of the quote. |
-| Analogia entis ¶ | "the invisible things of God are clearly seen being understood by the things that are made" (Romans 1:20) | Neither the KJV nor the Douay-Rheims reads this way. Both have "the invisible things of him, from the creation of the world, are clearly seen, being understood by the things that are made." Quote a named translation exactly, or write "of [God]". |
+None open.
 
 ## 2. Weak arguments, roughly in order of importance
 
@@ -18,6 +15,7 @@ Review notes on the draft by Gene Callahan and Joel Duwai (Google Doc version, N
 2. **The risk of modalism.** "Three aspects of one thing" sounds like Sabellianism, which treats the three persons as roles or modes. That is ironic, because the opening names heresy as the danger.
    - Add a short paragraph on what the analogy does *not* claim: the aspects are not persons, and every Trinitarian analogy fails somewhere.
    - Aquinas, or the Fourth Lateran Council's line that any likeness between Creator and creature implies a greater unlikeness, would support this.
+   - The new Collingwood paragraph adds to the risk: it gives the Son a "multiplicity of modes". See "Collingwood's argument" under Fixed with qualifications.
 
 3. **Augustine is missing.** *De Trinitate* and its mind–knowledge–love analogy are the classic precedent for exactly this project. Without them, the conclusion's claim of a "long tradition" looks thin. One paragraph would fix that.
 
@@ -41,11 +39,25 @@ Review notes on the draft by Gene Callahan and Joel Duwai (Google Doc version, N
 
 ## 3. Smaller improvements
 
-- **Collingwood.** Readers will want a sentence on *why* he thought the Trinity saved natural science, probably in his chapter on the Athanasian Creed, plus a page number. As it stands it is an appeal to authority with no argument behind it.
 - **Attributions.** Credit *fides quaerens intellectum* to Anselm (*Proslogion*, preface). *Intellectus quaerens fidem* has no standard source, so present it as your own reversal.
 
 
 ## Fixed with qualifications
+
+- **Collingwood's argument** (was a smaller improvement, plus the typo row on his quote).
+  - **Now:** the opening paragraph explains his triad. Belief in the Father gives one world with universal laws. Belief in the Son gives many realms and the special sciences. Belief in the Holy Spirit explains change and motion. The garbled quote ("this doctrine 'has been… presuppositions'") is gone. The lead sentence, a metaphysical crisis destroying the pagan world, matches p. 225.
+  - **Still open.** Page numbers below are from the 1940 Clarendon edition, chapter XXI, "Quicunque Vult", pp. 213–227.
+    - **A dropped qualifier.** Collingwood is reporting what the Church Fathers meant, and only as far as natural science goes: "By believing in the Father they meant (always with reference solely to the procedure of natural science) absolutely presupposing that there is a world of nature which is always and indivisibly one world" (p. 225).
+      - The essay's present-tense sentences ("The belief in the Father is the presupposition that…") drop both the qualifier and the attribution. They read as the authors' claim that this is what belief in the Father *is*. Theologians will find that reductive, and Collingwood didn't claim it.
+      - A lead-in such as "On Collingwood's reading of the Fathers, belief in the Father amounts, for natural science, to the presupposition that…" fixes both.
+    - **The Holy Spirit sentence isn't his argument.**
+      - For Collingwood, belief in the Holy Ghost meant presupposing "that the world of nature, throughout its entire fabric, is a world not merely of things but of events or movements" (p. 226).
+      - The Greek failure he has in mind is that Aristotle treated motion as something known through the senses that "happened of itself", not as part of God's creative act (pp. 216–218).
+      - "How to explain change and motion arising from what is changeless" states a real Greek problem, but not the one Collingwood names.
+    - **Departmental gods.** Collingwood uses the anti-polytheism point for the Son, not the Father. Diversity in nature comes not from "a diversity, however harmonious, of departmental gods" but from "the one activity of the one God as a self-differentiating activity" (p. 213). His footnote on p. 226 makes that self-differentiation the work of the Son, the Logos. This is minor, but the Father sentence borrows it.
+    - **"Modes".** This is Collingwood's own word ("many modes of God's activity", p. 213). In a Trinity essay, though, it echoes modalism (weak argument 2). "Realms", his word in the passage on the Son, would avoid that.
+    - **Page numbers.** The essay cites the 1984 reprint, and I haven't checked its pagination. Either cite the 1940 edition (pp. 225–227) or confirm that the reprint's pages match.
+    - **Optional: restore the quote.** The original line is genuine and supports the conclusion's "significant metaphysical breakthrough": "The presuppositions that go to make up this 'Catholic Faith' … have as a matter of historical fact been the main or fundamental presuppositions of natural science ever since" (p. 227). The plural was right all along; the error was the old lead-in, "this doctrine".
 
 - **Many implementations versus one Son** (was weak argument 1).
   - **Now:** a parenthetical after "analogous to the Son" says infinitely many implementations no more mean infinitely many Sons than the many creatures do. Footnote 4 cites John 1:3.
@@ -108,7 +120,7 @@ Review notes on the draft by Gene Callahan and Joel Duwai (Google Doc version, N
     - Qur'an 4:171 ("say not 'Three'") and 5:73 ("they disbelieve who say God is the third of three").
     - Maimonides, *Guide for the Perplexed* I.50, attacks the claim that God is "one but three, and the three are one."
 
-- **Typos and grammar** (was section 2). "Draft" means you had already fixed it. "Typo pass" means it was fixed in `TrinitarianMeditation.md` on 29 November 2026.
+- **Typos and grammar** (was section 2). "Draft" means you had already fixed it. "Typo pass" means it was fixed in `TrinitarianMeditation.md` on 29 November 2026, and "Second pass" on 30 November 2026.
 
   | Where | Was | Now | Fixed in |
   |---|---|---|---|
@@ -135,6 +147,11 @@ Review notes on the draft by Gene Callahan and Joel Duwai (Google Doc version, N
   | Bibliography, Haecker | "Religions, 13:8, pp. 757-781" | "*Religions*, 13:8, article 757". MDPI numbers articles and has no page ranges. | Typo pass |
   | Bibliography, Lethen | Title missing "Computational Theology:", journal spelled "*Theologica*", no period after the year | Full title, *TheoLogica*. 6:2, pp. 136-161 confirmed. | Typo pass |
   | Bibliography, Sayers | "[WHERE?]:Continuum International Publishing Group Ltd." | "London: Continuum. (First published London: Methuen, 1941.)" | Typo pass |
+  | Collingwood ¶ | "not a distinct number of realms" | "not a number of distinct realms" | Second pass |
+  | Collingwood ¶ | "that that one natural world" | "that this one natural world" | Second pass |
+  | Aquinas citation | "*S.Th* - I. q.13" | "*S.Th*, I. q.13" | Draft |
+  | Romans 1:20 | "the invisible things of God are clearly seen being understood…" | You changed "of God" to "[of God]". I added "…" for the omitted "from the creation of the world" and the comma after "seen". It now matches both the KJV ("the invisible things of him from the creation of the world are clearly seen, being understood…") and the Douay-Rheims, which also has commas around "from the creation of the world". | Draft and Second pass |
+  | Bibliography and footnotes | Re-wrapping in vim (`gq`) put a `-` bullet on every wrapped line. Each entry split into two bullets and lost its italics, and the footnotes were indented. | Entries are plain paragraphs, and footnotes start at the margin with two blank lines between them, explained in an HTML comment that the docx leaves out. A whole-file `gq` with your vim settings now leaves the rendered essay unchanged. | Second pass |
 
 - **The Filioque** (was weak argument 6). Footnote 5 now flags execution "proceeding" from form and implementation as the Catholic position that Orthodox readers might object to.
 

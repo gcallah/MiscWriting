@@ -16,9 +16,9 @@ Nevertheless, as prominent a philosopher as R.G. Collingwood (1984) contended
 that the doctrine of the Trinity was the philosophical solution to the
 metaphysical crisis that was destroying the pagan world, and pagan science along
 with it. The belief in the Father is the presupposition that the world of nature
-is one, and not a distinct number of realms governed by distinct gods. Thus
+is one, and not a number of distinct realms governed by distinct gods. Thus
 universal natural laws are possible. The belief in the Son is the presupposition
-that that one natural world contains a multiplicity of modes of expressing that
+that this one natural world contains a multiplicity of modes of expressing that
 oneness, and thus justifies the existence of special sciences. And finally, the
 belief in the Holy Spirit solves the problem that vexed Greek science, namely,
 how to explain change and motion arising from what is changeless and timeless.
@@ -95,8 +95,8 @@ existence. In God, however, wisdom is His essence, power, and existence.
 Secondly, univocal language would mean that God and His creatures have the
 same constituent form. Meanwhile, strictly equivocal language would mean
 that nothing could be known or demonstrated about God at all; but as
-Scripture tells us, "the invisible things [of God] are clearly seen being
-understood by the things that are made" (Romans 1:20). The nature of His
+Scripture tells us, "the invisible things [of God] ... are clearly seen,
+being understood by the things that are made" (Romans 1:20). The nature of His
 creatures can say a great deal about the creator. Therefore, analogy allows
 us to use human language, in its limitedness, to speak about the unlimited
 and transcendent being.
@@ -238,71 +238,80 @@ eternity, but unfolds gradually in time through the action of the Holy Spirit.
 
 ## Bibliography
 
--   Ayres, Lewis (2004). *Nicaea and Its Legacy: An Approach to Fourth-Century
--   Trinitarian Theology*. Oxford: Oxford University Press.
+Ayres, Lewis (2004). *Nicaea and Its Legacy: An Approach to Fourth-Century
+Trinitarian Theology*. Oxford: Oxford University Press.
 
--   *Catechism of the Catholic Church*. 2nd edition (1997). Vatican City:
--   Libreria Editrice Vaticana.
+*Catechism of the Catholic Church*. 2nd edition (1997). Vatican City:
+Libreria Editrice Vaticana.
 
--   Collingwood, R.G. (1984). *An Essay on Metaphysics*. Lanham, Md: University
--   Press of America. (First published Oxford: Clarendon Press, 1940.)
+Collingwood, R.G. (1984). *An Essay on Metaphysics*. Lanham, Md: University
+Press of America. (First published Oxford: Clarendon Press, 1940.)
 
--   Geisler, Norman L. (1973). "Analogy: The Only Answer To The Problem Of
--   Religious Language." [*Journal of the Evangelical Theological
--   Society*](https://www.galaxie.com/journals/2)[,
--   16:3](https://www.galaxie.com/volume/1615).
+Geisler, Norman L. (1973). "Analogy: The Only Answer To The Problem Of
+Religious Language." [*Journal of the Evangelical Theological
+Society*](https://www.galaxie.com/journals/2)[,
+16:3](https://www.galaxie.com/volume/1615).
 
--   Guite, Malcolm (2016). "The Effectiveness of Analogy." *The Official Website
--   of C.S. Lewis*. (<https://www.cslewis.com/the-effectiveness-of-analogy/>)
+Guite, Malcolm (2016). "The Effectiveness of Analogy." *The Official Website
+of C.S. Lewis*. (<https://www.cslewis.com/the-effectiveness-of-analogy/>)
 
--   Haecker, Ryan (2022). "Sacramental Engines: The Trinitarian Ontology of
--   Computers in Charles Babbage's Analytical Engine." *Religions*, 13:8,
--   article 757.
+Haecker, Ryan (2022). "Sacramental Engines: The Trinitarian Ontology of
+Computers in Charles Babbage's Analytical Engine." *Religions*, 13:8,
+article 757.
 
--   Hanson, R.P.C. (1988). *The Search for the Christian Doctrine of God: The
--   Arian Controversy, 318–381*. Edinburgh: T&T Clark.
+Hanson, R.P.C. (1988). *The Search for the Christian Doctrine of God: The
+Arian Controversy, 318–381*. Edinburgh: T&T Clark.
 
--   Jefferson, Thomas (1821). Letter to Timothy Pickering, 27 February 1821.
--   Founders Online, National Archives.
+Jefferson, Thomas (1821). Letter to Timothy Pickering, 27 February 1821.
+Founders Online, National Archives.
 
--   Kelly, J.N.D. (1977). *Early Christian Doctrines*, 5th rev. ed. London: A&C
--   Black.
+Kelly, J.N.D. (1977). *Early Christian Doctrines*, 5th rev. ed. London: A&C
+Black.
 
--   Lasker, Daniel J. (2007). *Jewish Philosophical Polemics against
--   Christianity in the Middle Ages*, 2nd ed. Oxford: Littman Library.
+Lasker, Daniel J. (2007). *Jewish Philosophical Polemics against
+Christianity in the Middle Ages*, 2nd ed. Oxford: Littman Library.
 
--   Lethen, Tim (2022). "Computational Theology: A Metaobject-Based
--   Implementation of Models of Generalised Trinitarian Logic." *TheoLogica*,
--   6:2, pp. 136-161.
+Lethen, Tim (2022). "Computational Theology: A Metaobject-Based
+Implementation of Models of Generalised Trinitarian Logic." *TheoLogica*,
+6:2, pp. 136-161.
 
--   Phelan, G.B. (1941). *Saint Thomas and Analogy*. Milwaukee: Marquette
--   University Press.
+Phelan, G.B. (1941). *Saint Thomas and Analogy*. Milwaukee: Marquette
+University Press.
 
--   Sayers, Dorothy L. (2004). *The Mind of the Maker*. London: Continuum.
--   (First published London: Methuen, 1941.)
+Sayers, Dorothy L. (2004). *The Mind of the Maker*. London: Continuum.
+(First published London: Methuen, 1941.)
 
--   Thomas, David (1992). *Anti-Christian Polemic in Early Islam: Abū ʿĪsā
--   al-Warrāq's "Against the Trinity"*. Cambridge: Cambridge University Press.
+Thomas, David (1992). *Anti-Christian Polemic in Early Islam: Abū ʿĪsā
+al-Warrāq's "Against the Trinity"*. Cambridge: Cambridge University Press.
 
-    [^1]: Gene Callahan has a PhD in political theory from Cardiff University,
-    and teaches computer science at New York University.
+<!-- Keep two blank lines between footnotes: with fewer, vim's gq indents every
+footnote after the first. -->
 
-    [^2]: Father Joel Duwai has a PhD in biblical theology from Pontifical
-    Gregorian University, Rome, and teaches scriptural courses at St Albert
-    Institute, Fadan Kagoma, Kafanchan, Kaduna State of Nigeria.
 
-    [^3]: As far as we can determine, no one has yet published the analogy we
-    are using here. There has been other work done in this area (see, for
-    instance, Lethen 2022, or Haecker 2022), but nothing appears to overlap with
-    our example.
+[^1]: Gene Callahan has a PhD in political theory from Cardiff University, and
+    teaches computer science at New York University.
 
-    [^4]: See John 1:3: "All things were made through him, and without him was
-    not any thing made that was made."
 
-    [^5]: This is, of course, the Catholic position. Orthodox readers might
-    object here.
+[^2]: Father Joel Duwai has a PhD in biblical theology from Pontifical Gregorian
+    University, Rome, and teaches scriptural courses at St Albert Institute,
+    Fadan Kagoma, Kafanchan, Kaduna State of Nigeria.
 
-    [^6]: The ancient Greeks had devised a number of algorithms, such as the
-    Sieve of Eratosthenes previously mentioned, or "Euclid's Algorithm" for
+
+[^3]: As far as we can determine, no one has yet published the analogy we are
+    using here. There has been other work done in this area (see, for instance,
+    Lethen 2022, or Haecker 2022), but nothing appears to overlap with our
+    example.
+
+
+[^4]: See John 1:3: "All things were made through him, and without him was not
+    any thing made that was made."
+
+
+[^5]: This is, of course, the Catholic position. Orthodox readers might object
+    here.
+
+
+[^6]: The ancient Greeks had devised a number of algorithms, such as the Sieve
+    of Eratosthenes previously mentioned, or "Euclid's Algorithm" for
     calculating greatest common divisors, but they had not formulated the notion
     of an algorithm itself.
