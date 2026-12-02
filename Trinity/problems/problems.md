@@ -23,31 +23,12 @@ None open.
 
 ## 2. Weak arguments, roughly in order of importance
 
--   **1. The risk of modalism** (lines 62–63, 196–232). "Three aspects of one
-    thing" sounds like Sabellianism, which treats the three persons as roles or
-    modes. That is ironic, because the opening names heresy as the danger.
-
-    -   Add a short paragraph after line 232 on what the analogy does *not*
-        claim: the aspects are not persons, and every Trinitarian analogy fails
-        somewhere.
-
-    -   Aquinas (*ST* I q.32 a.1 and reply 2: reasoning cannot prove the
-        Trinity, only show that it is fitting once believed) or the Fourth
-        Lateran Council (DS 806: any likeness between Creator and creature
-        implies a greater unlikeness) would support this. The council's line is
-        in constitution 2, against Joachim of Fiore; for an English text, see
-        [Papal Encyclicals
-        Online](https://www.papalencyclicals.net/councils/ecum12-2.htm), which
-        follows Tanner's *Decrees of the Ecumenical Councils*.  Footnote 3 of
-        the essay now quotes the council's line, so the caveat paragraph could
-        refer back to it.
-
--   **2. Augustine is missing** (lines 108–125, 236–237). *De Trinitate* and
+-   **1. Augustine is missing** (lines 108–125, 239–240). *De Trinitate* and
     its mind–knowledge–love analogy are the classic precedent for exactly this
     project. Without them, the conclusion's claim of a "long tradition" looks
     thin. One paragraph would fix that.
 
--   **3. The Plato/Aristotle paragraph is shaky** (lines 187–194). Tighten it,
+-   **2. The Plato/Aristotle paragraph is shaky** (lines 187–194). Tighten it,
     add citations, or cut it to one sentence.
 
     -   Plato's demiurge in the *Timaeus* is good. The evil demiurge is a
@@ -62,7 +43,7 @@ None open.
         algorithm and its implementations…" (lines 196–197). It blends the
         ancient positions into the algorithm example without a transition.
 
--   **4. The Son conflated with the Incarnation** (lines 217–222). Lines
+-   **3. The Son conflated with the Incarnation** (lines 217–222). Lines
     200–202 no longer say "that idea made flesh". They give the Son's role to
     the idea's self-expression, which fits the eternally begotten Son. But lines
     217–222 still map the form "fleshed out" in an implementation onto "the Word
@@ -72,7 +53,7 @@ None open.
     the eternal Son (God's inner life), and our meeting the form in a concrete
     implementation corresponds to the Incarnation (God revealed in history).
 
--   **5. Overclaims** (lines 68–85, 122–124).
+-   **4. Overclaims** (lines 68–85, 122–124).
 
     -   "Analogy is the *only* logical process by which we can speak of God"
         (lines 84–85; also 79–80 and 123–124) ignores the apophatic tradition,
@@ -112,8 +93,8 @@ None open.
     self-differentiating nature that was inherent in the idea all along" says it
     once. This is minor.
 
--   **The Lateran IV citation** (footnote 3, lines 311–313; bibliography,
-    lines 291–293). The quote comes from the Papal Encyclicals Online text,
+-   **The Lateran IV citation** (footnote 3, lines 314–316; bibliography,
+    lines 294–296). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
     add the volume and page, e.g. "(Tanner 1990, 1:…)".
 
@@ -171,7 +152,7 @@ None open.
         now has the self-differentiation, but the Father sentence still borrows
         the "distinct gods" contrast. This is minor.
 
-        -   **Page numbers** (lines 15, 29; bibliography, lines 255–256). The
+        -   **Page numbers** (lines 15, 29; bibliography, lines 258–259). The
         essay now cites "(1984, p. 227)", but p. 227 is the page in the 1940
         Clarendon edition, and I haven't checked the 1984 reprint's pagination.
         Either cite the 1940 edition or confirm that the reprint's pages match.
@@ -184,7 +165,7 @@ None open.
 
     -   **Still open:**
 
-        -   The bibliography cites Founders Online (lines 273–274), but the
+        -   The bibliography cites Founders Online (lines 276–277), but the
         quote was checked only against the 1857 Washington edition, which tidied
         the manuscript.  Either cite Washington vol. 7, p. 210, or check the
         wording on Founders Online and add the URL.
@@ -229,7 +210,7 @@ None open.
         Sayers' or the authors'.  Check the 2004 edition, p. 28, and mark them,
         e.g. "(brackets in the original)".
 
--   **Related work to position against** (footnote 4, lines 316–319; was
+-   **Related work to position against** (footnote 4, lines 319–322; was
     section 5).
 
     -   **Now:** footnote 4 claims the analogy is new and cites Lethen 2022 and
@@ -243,7 +224,7 @@ None open.
         sharpen it.
 
         -   Poythress gives execution to the Son, where the essay gives it to
-        the Spirit (lines 224–232). That is worth a footnote.
+        the Spirit (lines 224–235). That is worth a footnote.
 
         -   **Correction to my earlier note on Haecker:** I said it "argues the
         opposite: that computational consistency collapses the Trinity." The
@@ -444,6 +425,18 @@ None open.
     programmers produce later in time, which had made the analogy lean Arian.
     "Through it" (not "through Him") and "inherent in the idea" (not "in it")
     settled the last two wording points.
+
+-   **The risk of modalism** (was a weak argument). The Holy Spirit paragraph
+    now ends: "Of course, the idea, its self-expression and its execution are
+    not persons, as the Father, the Son and the Holy Spirit are; here, as the
+    Lateran Council warned (see note 3), the unlikeness is greater than the
+    likeness." Footnote 3 quotes the council's line (constitution 2; DS 806)
+    from Tanner's translation. "See note 3" is typed by hand, so check it if a
+    footnote is ever added before the analogia entis paragraph.
+
+    -   **Unused but available:** Aquinas, *ST* I q.32 a.1 and reply 2:
+        reasoning cannot prove the Trinity, only show that it is fitting once
+        believed.
 
 -   **Many implementations versus one Son** (was weak argument 1). The Son
     sentence now says "the idea's self-expression is analogous to the Son, and

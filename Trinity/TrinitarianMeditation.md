@@ -229,7 +229,10 @@ implementations by the power of executing it. But that power is also one in
 being with the form and the implementations: we might say the execution of an
 algorithm *proceeds* from its generative form and its implementation.[^6] And
 this aspect of algorithms is, of course, analogous to the Holy Spirit. And it,
-too, is "one in being" with the idea of the algorithm and its implementation.
+too, is "one in being" with the idea of the algorithm and its implementation. Of
+course, the idea, its self-expression and its execution are not persons, as the
+Father, the Son and the Holy Spirit are; here, as the Lateran Council warned
+(see note 3), the unlikeness is greater than the likeness.
 
 ## Conclusion
 
