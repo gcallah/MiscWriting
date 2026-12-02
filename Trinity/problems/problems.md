@@ -38,7 +38,9 @@ None open.
         in constitution 2, against Joachim of Fiore; for an English text, see
         [Papal Encyclicals
         Online](https://www.papalencyclicals.net/councils/ecum12-2.htm), which
-        follows Tanner's *Decrees of the Ecumenical Councils*.
+        follows Tanner's *Decrees of the Ecumenical Councils*.  Footnote 3 of
+        the essay now quotes the council's line, so the caveat paragraph could
+        refer back to it.
 
 -   **2. Augustine is missing** (lines 108–125, 236–237). *De Trinitate* and
     its mind–knowledge–love analogy are the classic precedent for exactly this
@@ -77,7 +79,7 @@ None open.
         which speaks of God by negation.  Aquinas himself pairs analogy with
         negation.
 
-    -   "Christian theology affirms…" analogia entis (lines 68–73) ignores Karl
+    -   "Christian theology affirms…" analogia entis (lines 68–74) ignores Karl
         Barth's famous rejection of it as "the invention of Antichrist." A brief
         mention shows awareness, with Geisler as the evangelical counterweight.
 
@@ -109,6 +111,11 @@ None open.
     the idea that was inherent in the idea all along" repeats "the idea". "The
     self-differentiating nature that was inherent in the idea all along" says it
     once. This is minor.
+
+-   **The Lateran IV citation** (footnote 3, lines 311–313; bibliography,
+    lines 291–293). The quote comes from the Papal Encyclicals Online text,
+    which follows Tanner's translation. Check it against the print edition and
+    add the volume and page, e.g. "(Tanner 1990, 1:…)".
 
 
 ## Fixed with qualifications
@@ -222,10 +229,10 @@ None open.
         Sayers' or the authors'.  Check the 2004 edition, p. 28, and mark them,
         e.g. "(brackets in the original)".
 
--   **Related work to position against** (footnote 3, lines 307–310; was
+-   **Related work to position against** (footnote 4, lines 316–319; was
     section 5).
 
-    -   **Now:** footnote 3 claims the analogy is new and cites Lethen 2022 and
+    -   **Now:** footnote 4 claims the analogy is new and cites Lethen 2022 and
         Haecker 2022. Both are in the bibliography.
 
     -   **Still open:**
@@ -367,8 +374,8 @@ None open.
 
     -   Conclusion: "The logos" → "The Logos". *Draft.*
 
-    -   Footnote 4: `See John 1:3: " "All things` → `See John 1:3: "All things`.
-        *Typo pass.*
+    -   John 1:3 footnote: `See John 1:3: " "All things` →
+        `See John 1:3: "All things`. *Typo pass.*
 
     -   Bibliography, Collingwood: 1984 reprint only → Adds "(First published
         Oxford: Clarendon Press, 1940.)". *Typo pass.*
@@ -440,9 +447,9 @@ None open.
 
 -   **Many implementations versus one Son** (was weak argument 1). The Son
     sentence now says "the idea's self-expression is analogous to the Son, and
-    through Him, the implementations are made", which follows the Creed's
+    through it, the implementations are made", which follows the Creed's
     "begotten, not made… through him all things were made". The parenthetical
-    now says all things "were made through the Son", and footnote 4 cites John
+    now says all things "were made through the Son", and footnote 5 cites John
     1:3.
 
     -   **Unused but available:**
@@ -457,7 +464,7 @@ None open.
         -   Aquinas, *ST* I q.34 a.3: in knowing Himself, God knows every
         creature, so the one Word expresses both the Father and all creatures.
 
--   **The Filioque** (was weak argument 6). Footnote 5 now flags execution
+-   **The Filioque** (was weak argument 6). Footnote 6 now flags execution
     "proceeding" from form and implementation as the Catholic position that
     Orthodox readers might object to.
 
