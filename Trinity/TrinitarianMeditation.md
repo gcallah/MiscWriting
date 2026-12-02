@@ -15,16 +15,16 @@ it simply says something ridiculous like 1 = 3, what Thomas Jefferson derided as
 Nevertheless, as prominent a philosopher as R.G. Collingwood (1984) contended
 that the doctrine of the Trinity was the philosophical solution to the
 metaphysical crisis that was destroying the pagan world, and pagan science along
-with it. As Collingwood understood the Patristic writers, t
-he belief in the Father, in terms of natural science,
-is the presupposition that the world of nature
-is one, and not a number of distinct realms governed by distinct gods. Thus
-universal natural laws are possible. The belief in the Son is the presupposition
-that this one natural world contains a multiplicity of realms, each expressing
-that oneness, due to the self-differentiating nature of the Second Person of the
-Trinity, and thus justifies the existence of special sciences. And finally, the
-belief in the Holy Spirit solves a problem that vexed Greek science, namely, how
-to explain change and motion arising from what is changeless and timeless.
+with it. As Collingwood understood the Patristic writers, the belief in the
+Father, in terms of natural science, is the presupposition that the world of
+nature is one, and not a number of distinct realms governed by distinct gods.
+Thus universal natural laws are possible. The belief in the Son is the
+presupposition that this one natural world contains a multiplicity of realms,
+each expressing that oneness, due to the self-differentiating nature of the
+Second Person of the Trinity, and thus justifies the existence of special
+sciences. And finally, the belief in the Holy Spirit solves a problem that vexed
+Greek science, namely, how to explain change and motion arising from what is
+changeless and timeless.
 
 Thus, beyond accepting the Trinity as a matter of revelation, it may prove
 useful to attempt to comprehend the mystery as best we can, both to defend the
