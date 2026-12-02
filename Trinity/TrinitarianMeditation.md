@@ -82,7 +82,7 @@ can speak meaningfully about God.
 Analogy is the gateway to a deeper understanding of metaphysical realities, of
 which God is the summit, the first cause and final end of all things. In
 addition to what we know of God through divine revelation, analogy is the only
-logical process by which we can speak of God, especially as a Trinity.
+logical process by which we can positively speak of God, especially as a Trinity. The *via negative*, which states what God is not, is the apophatic way. Since the Trinity speaks of who God is, rather what he is not, the apophatic way shall not be employed. ALthough analogies allows for positive statements about God, they never capture how God is. According to Aquinas, *Because we cannot know what God is, but rather what He is not, we have no means for considering how God is, but rather how he is not* (*S. TH. 1, q. 13). Thus, we know more of who God is not than of who he is. Nonetheless, the apophatic method opens the way to the cataphatic. 
 
 Analogy allows the theologian to avoid the pitfalls of univocality and
 equivocality when making statements about God. Univocal terms are predicated of
@@ -91,7 +91,7 @@ Equivocal terms are used to predicate various things under the same name but not
 in the same sense (e.g., the word "pen" as "writing instrument" or "small
 enclosure for sheep"). Different from either, "analogical terms", avers G.B.
 Phelan (1941), "have a meaning which is neither the same nor entirely different
-when predicated of diverse objects". When wisdom, for instance, is used for God
+when predicated of diverse objects" (p. 14). When wisdom, for instance, is used for God
 and for creatures, it is neither used univocally nor equivocally but
 analogically, that is, according to proportion, says Thomas Aquinas (cf. *S.Th*,
 I. q.13, a.5, Resp). First of all, wisdom is only a sort of perfection in man (a
