@@ -24,7 +24,9 @@ each expressing that oneness, due to the self-differentiating nature of the
 Second Person of the Trinity, and thus justifies the existence of special
 sciences. And finally, the belief in the Holy Spirit solves a problem that vexed
 Greek science, namely, how to explain change and motion arising from what is
-changeless and timeless.
+changeless and timeless. He concludes, "The presuppositions that go to make up
+this 'Catholic Faith' ... have as a matter of historical fact been the main or
+fundamental presuppositions of natural science ever since" (1984, p. 227).
 
 Thus, beyond accepting the Trinity as a matter of revelation, it may prove
 useful to attempt to comprehend the mystery as best we can, both to defend the
@@ -195,22 +197,22 @@ The problem is that each view is one-sided, and treats the algorithm and its
 implementations as though they could be pulled apart. But the implementations
 are meaningless except as implementations of the form. We might understand this
 by saying that "the idea of the algorithm" is the generative source of the
-implementations: its role is analogous to God the Father. And the
-implementations are that idea made flesh, analogous to the Son. (Of course, the
-possibility of infinitely many implementations does not mean that there are
-infinitely many Sons, just as the fact that all things in the created world
-arise from the Son[^4] does not mean there are as many Sons as there are
-entities in creation.)
+implementations: its role is analogous to God the Father. And the idea's
+self-expression is analogous to the Son, and through it, the implementations are
+made.  (Of course, the possibility of infinitely many implementations does not
+mean that there are infinitely many Sons, just as the fact that all things in
+the created world were made through the Son[^4] does not mean there are as many
+Sons as there are entities in creation.)
 
 It is important to see that the "idea itself" is not something different from
-its implementations, nor did it stamp them out, as though on an assembly line.
-We might say the implementations of the form are one in being with the form, and
-that they are begotten, not made by it. Of course, individual programmers
-literally *make* a computer program, but if they are to write code that
-accurately implements an algorithm, they must make their minds, as much as they
-can, one in being with the idea of the algorithm. To the extent that they
-succeed, their code will be an expression of the self-differentiating nature of
-the idea that was inherent in it all along.
+its self-expression (analogous to the Son), through which the many
+implementations are made.  We might say the self-expression of the form is one
+in being with the form, and that it is begotten, not made, by it. Of course,
+individual programmers literally *make* a computer program, but if they are to
+write code that accurately implements an algorithm, they must conform their
+minds, as much as they can, with the idea of the algorithm. To the extent that
+they succeed, their code will be an expression of the self-differentiating
+nature of the idea that was inherent in the idea all along.
 
 Furthermore, we finite beings are only able to perceive the form itself through
 its implementations. There is simply no way to convey to anyone else what the

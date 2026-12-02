@@ -6,7 +6,7 @@ first line within 80 columns, and don't follow a list with a plain paragraph
 unless a heading comes first. -->
 
 Review notes on the draft by Gene Callahan and Joel Duwai. Last reviewed against
-`TrinitarianMeditation.md` in this repo on 1 December 2026. Line numbers refer
+`TrinitarianMeditation.md` in this repo on 2 December 2026. Line numbers refer
 to that version.
 
 **Verification status:** The Jefferson quotes were checked against a scan of the
@@ -23,51 +23,55 @@ None open.
 
 ## 2. Weak arguments, roughly in order of importance
 
--   **1. The risk of modalism** (lines 60–61, 194–230). "Three aspects of one
+-   **1. The risk of modalism** (lines 62–63, 196–232). "Three aspects of one
     thing" sounds like Sabellianism, which treats the three persons as roles or
     modes. That is ironic, because the opening names heresy as the danger.
 
-    -   Add a short paragraph after line 230 on what the analogy does *not*
+    -   Add a short paragraph after line 232 on what the analogy does *not*
         claim: the aspects are not persons, and every Trinitarian analogy fails
         somewhere.
 
     -   Aquinas, or the Fourth Lateran Council's line that any likeness between
         Creator and creature implies a greater unlikeness, would support this.
 
--   **2. Augustine is missing** (lines 106–123, 234–235). *De Trinitate* and
+-   **2. Augustine is missing** (lines 108–125, 236–237). *De Trinitate* and
     its mind–knowledge–love analogy are the classic precedent for exactly this
     project. Without them, the conclusion's claim of a "long tradition" looks
     thin. One paragraph would fix that.
 
--   **3. The Plato/Aristotle paragraph is shaky** (lines 185–192). Tighten it,
+-   **3. The Plato/Aristotle paragraph is shaky** (lines 187–194). Tighten it,
     add citations, or cut it to one sentence.
 
     -   Plato's demiurge in the *Timaeus* is good. The evil demiurge is a
         Gnostic idea, so "leading to" overstates the line from Plato (lines
-        187–190).
+        189–192).
 
     -   Aristotle's God does not know the world because God is thought thinking
         itself (*Metaphysics* Λ.9). That does not follow from Aristotle
-        "emphasizing the particular" (lines 190–192).
+        "emphasizing the particular" (lines 192–194).
 
     -   The next paragraph opens "The problem is that each view… treats the
-        algorithm and its implementations…" (lines 194–195). It blends the
+        algorithm and its implementations…" (lines 196–197). It blends the
         ancient positions into the algorithm example without a transition.
 
--   **4. The Son conflated with the Incarnation** (lines 198–199, 215–220).
-    "That idea made flesh" and John 14:6 refer to the incarnate Christ, but the
-    Son's eternal procession is a separate point. The analogy fits the economic
-    Trinity (God as revealed through acts in history) better than the immanent
-    Trinity (God's inner life). Saying so would strengthen the piece.
+-   **4. The Son conflated with the Incarnation** (lines 217–222). Lines
+    200–202 no longer say "that idea made flesh". They give the Son's role to
+    the idea's self-expression, which fits the eternally begotten Son. But lines
+    217–222 still map the form "fleshed out" in an implementation onto "the Word
+    made flesh" and John 14:6, which refer to the incarnate Christ. And the
+    implementations are now things made *through* the Son. One sentence
+    distinguishing the two would fix this: the self-expression corresponds to
+    the eternal Son (God's inner life), and our meeting the form in a concrete
+    implementation corresponds to the Incarnation (God revealed in history).
 
--   **5. Overclaims** (lines 66–83, 120–122).
+-   **5. Overclaims** (lines 68–85, 122–124).
 
     -   "Analogy is the *only* logical process by which we can speak of God"
-        (lines 82–83; also 77–78 and 121–122) ignores the apophatic tradition,
+        (lines 84–85; also 79–80 and 123–124) ignores the apophatic tradition,
         which speaks of God by negation.  Aquinas himself pairs analogy with
         negation.
 
-    -   "Christian theology affirms…" analogia entis (lines 66–71) ignores Karl
+    -   "Christian theology affirms…" analogia entis (lines 68–73) ignores Karl
         Barth's famous rejection of it as "the invention of Antichrist." A brief
         mention shows awareness, with Geisler as the evangelical counterweight.
 
@@ -91,14 +95,19 @@ None open.
 
 ## 3. Smaller improvements
 
--   **Attributions** (lines 46–47, 53–54). Credit *fides quaerens intellectum*
+-   **Attributions** (lines 48–49, 55–56). Credit *fides quaerens intellectum*
     to Anselm (*Proslogion*, preface). *Intellectus quaerens fidem* has no
     standard source, so present it as your own reversal.
+
+-   **"The idea" twice** (lines 214–215). "The self-differentiating nature of
+    the idea that was inherent in the idea all along" repeats "the idea". "The
+    self-differentiating nature that was inherent in the idea all along" says it
+    once. This is minor.
 
 
 ## Fixed with qualifications
 
--   **Collingwood's argument** (lines 15–27; was a smaller improvement, plus
+-   **Collingwood's argument** (lines 15–29; was a smaller improvement, plus
     the typo row on his quote).
 
     -   **Now:** the opening paragraph explains his triad. Belief in the Father
@@ -114,7 +123,10 @@ None open.
         adds "in terms of natural science". That restores both the attribution
         and his qualifier ("always with reference solely to the procedure of
         natural science", p. 225), and the Son and Holy Spirit sentences follow
-        in the same frame.
+        in the same frame. The paragraph now ends with his conclusion that these
+        presuppositions have been "the main or fundamental presuppositions of
+        natural science ever since". The wording matches the 1940 edition, p.
+        227.
 
     -   **Still open.** Page numbers below are from the 1940 Clarendon edition,
         chapter XXI, "Quicunque Vult", pp. 213–227.
@@ -146,107 +158,10 @@ None open.
         now has the self-differentiation, but the Father sentence still borrows
         the "distinct gods" contrast. This is minor.
 
-        -   **Page numbers** (line 15; bibliography, lines 253–254). The essay
-        cites the 1984 reprint, and I haven't checked its pagination. Either
-        cite the 1940 edition (pp. 225–227) or confirm that the reprint's pages
-        match.
-
-        -   **Optional: restore the quote** (lines 15–27, or the conclusion at
-        lines 236–239). The original line is genuine and supports the
-        conclusion's "significant metaphysical breakthrough": "The
-        presuppositions that go to make up this 'Catholic Faith' … have as a
-        matter of historical fact been the main or fundamental presuppositions
-        of natural science ever since" (p. 227). The plural was right all along;
-        the error was the old lead-in, "this doctrine".
-
--   **"Begotten, not made" is asserted, not earned** (lines 205–213; moved
-    from weak arguments).
-
-    -   **Now:** a new passage after "begotten, not made by it" concedes that
-        programmers literally *make* programs. It says that code which
-        accurately implements the algorithm is "an expression of the
-        self-differentiating nature of the idea". That is the move the note
-        asked for: the implementation as the idea's own self-expression.
-
-    -   **Still open:**
-
-        -   The paragraph calls the implementations "begotten, not made", then
-        in the next sentence says programmers make them (lines 207–209). The
-        Creed fix under "Many implementations versus one Son" separates the two:
-        the idea's self-expression is begotten, and the programmers' code is
-        made through it. The new passage is most of the way there.
-
-        -   "Make their minds … one in being with the idea" (lines 210–211):
-        "one in being" is the Creed's phrase for the Son sharing the Father's
-        substance. The essay uses it for the three aspects, which is the point
-        of the analogy. Used for programmers' minds as well, it suggests a
-        creature can become consubstantial with the Word. "Conform their minds
-        to the idea" avoids that.
-
-        -   "The self-differentiating nature of the idea that was inherent in it
-        all along" (lines 212–213): "it" could be the code or the idea. "The
-        idea's self-differentiating nature, which was in the idea all along" is
-        clearer.
-
-    -   **Original note:** implementations are in fact made, by programmers, in
-        time. Left unaddressed, the analogy leans Arian, since the Son becomes
-        something produced later. Sayers avoids this because her Creative Energy
-        is internal to the maker.
-
--   **Many implementations versus one Son** (lines 198–203; was weak argument
-    1).
-
-    -   **Now:** a parenthetical after "analogous to the Son" says infinitely
-        many implementations no more mean infinitely many Sons than the many
-        creatures do. Footnote 4 cites John 1:3.
-
-    -   **Still open:**
-
-        -   The parenthetical (lines 199–203) asserts the point but doesn't
-        remove the tension.  The draft still maps the many implementations onto
-        the one Son, then compares them to creatures. A reader can ask why
-        implementations are the Son in one sentence and like creatures in the
-        next. The Creed fix below would resolve that. The new passage on
-        programmers moves in that direction; see the item above.
-
-        -   "Arise from the Son" (lines 201–202) should probably be "were made
-        through the Son." Creation is from the Father *through* the Son, and
-        both John 1:3 (footnote 4) and the Creed say "through."
-
-    -   **Original note:** the draft says there are "infinitely many"
-        implementations, but there is only one Son, so a careful reader will see
-        an analogy that produces endless Sons.
-
-        -   **Possible fix, from the Nicene Creed:** the Creed says "begotten,
-        not made… through him all things were made." That puts the line between
-        begotten and made exactly where the analogy blurs it.
-
-            -   The Son corresponds to the algorithm's one perfect
-            self-expression: begotten, single and eternal.
-
-            -   The many concrete implementations correspond to creatures: made
-            through that expression, many, contingent and temporal.
-
-        -   This keeps "begotten, not made" for the Son and still uses the
-        infinitely many implementations, which then illustrate Colossians 1:16,
-        not the eternal generation of the Son. It also fits the Sieve anecdote:
-        the three versions in the lecture were things made through a single
-        understanding of the sieve.
-
-        -   **Supporting texts:**
-
-            -   John 1:3
-
-            -   Colossians 1:16–17
-
-            -   Hebrews 1:2–3
-
-            -   CCC §291 ("God created everything by the eternal Word, his
-            beloved Son"), with §§290–292
-
-            -   Aquinas, *ST* I q.34 a.3: in knowing Himself, God knows every
-            creature, so the one Word expresses both the Father and all
-            creatures.
+        -   **Page numbers** (lines 15, 29; bibliography, lines 255–256). The
+        essay now cites "(1984, p. 227)", but p. 227 is the page in the 1940
+        Clarendon edition, and I haven't checked the 1984 reprint's pagination.
+        Either cite the 1940 edition or confirm that the reprint's pages match.
 
 -   **"1 = 3" needs a source** (lines 11–13; was a smaller improvement).
 
@@ -256,14 +171,14 @@ None open.
 
     -   **Still open:**
 
-        -   The bibliography cites Founders Online (lines 271–272), but the
+        -   The bibliography cites Founders Online (lines 273–274), but the
         quote was checked only against the 1857 Washington edition, which tidied
         the manuscript.  Either cite Washington vol. 7, p. 210, or check the
         wording on Founders Online and add the URL.
 
         -   Optional: the sentence tying the sceptic's charge to the univocal
         reading (below) is not in the draft. It could follow line 13 or the
-        definition of "univocal" at lines 86–87.
+        definition of "univocal" at lines 88–89.
 
     -   **Original note:** these were verified against H.A. Washington, ed.,
         *The Writings of Thomas Jefferson*, vol. 7 (New York: John C. Riker,
@@ -291,17 +206,17 @@ None open.
         thing. That is the univocal reading the analogy section explains, so one
         sentence could tie the two together.
 
--   **Source of the Sayers passage** (lines 130–156; was a smaller
+-   **Source of the Sayers passage** (lines 132–158; was a smaller
     improvement).
 
     -   **Now:** "She begins by quoting her play, *The Zeal of Thy House*."
 
     -   **Still open:** it is still unclear whether the bracketed glosses ("[or
-        act]", "[not in time…]", "[or Activity]"; lines 133, 138, 144) are
+        act]", "[not in time…]", "[or Activity]"; lines 135, 140, 146) are
         Sayers' or the authors'.  Check the 2004 edition, p. 28, and mark them,
         e.g. "(brackets in the original)".
 
--   **Related work to position against** (footnote 3, lines 305–308; was
+-   **Related work to position against** (footnote 3, lines 307–310; was
     section 5).
 
     -   **Now:** footnote 3 claims the analogy is new and cites Lethen 2022 and
@@ -315,7 +230,7 @@ None open.
         sharpen it.
 
         -   Poythress gives execution to the Son, where the essay gives it to
-        the Spirit (lines 222–230). That is worth a footnote.
+        the Spirit (lines 224–232). That is worth a footnote.
 
         -   **Correction to my earlier note on Haecker:** I said it "argues the
         opposite: that computational consistency collapses the Trinity." The
@@ -395,8 +310,8 @@ None open.
 
 -   **Typos and grammar** (was section 2). "Draft" means you had already fixed
     it. "Typo pass" means it was fixed in `TrinitarianMeditation.md` on 29
-    November 2026, "Second pass" on 30 November 2026, and "Third pass" and
-    "Fourth pass" on 1 December 2026.
+    November 2026, "Second pass" on 30 November 2026, and "Third pass", "Fourth
+    pass" and "Fifth pass" on 1 December 2026.
 
     -   ¶1: "Janson 1988" → "Hanson 1988". *Typo pass.*
 
@@ -497,6 +412,44 @@ None open.
     -   Collingwood ¶: "the Patristic writers, t" and "he belief" on separate
         lines, which renders as "t he belief" → "the Patristic writers, the
         belief". *Fourth pass.*
+
+    -   Collingwood quote: `He concludes "The presuppositions` → `He concludes,
+        "The presuppositions`. *Fifth pass.*
+
+    -   Same quote: `'Catholic Faith'... have` → `'Catholic Faith' ... have`,
+        matching the spaced ellipsis in the Romans 1:20 quote. *Fifth pass.*
+
+    -   Begotten passage: "self-expresswion" → "self-expression". *Fifth pass.*
+
+-   **"Begotten, not made" is asserted, not earned** (was a weak argument).
+    The paragraph now says the idea is not different from "its self-expression
+    (analogous to the Son), through which the many implementations are made",
+    and that this self-expression "is begotten, not made, by it". Programmers
+    make the code, and must "conform their minds … with the idea of the
+    algorithm". So the begotten self-expression and the made implementations are
+    kept apart, as in the Creed. The Son no longer corresponds to something
+    programmers produce later in time, which had made the analogy lean Arian.
+    "Through it" (not "through Him") and "inherent in the idea" (not "in it")
+    settled the last two wording points.
+
+-   **Many implementations versus one Son** (was weak argument 1). The Son
+    sentence now says "the idea's self-expression is analogous to the Son, and
+    through Him, the implementations are made", which follows the Creed's
+    "begotten, not made… through him all things were made". The parenthetical
+    now says all things "were made through the Son", and footnote 4 cites John
+    1:3.
+
+    -   **Unused but available:**
+
+        -   Colossians 1:16–17.
+
+        -   Hebrews 1:2–3.
+
+        -   CCC §291 ("God created everything by the eternal Word, his beloved
+        Son"), with §§290–292.
+
+        -   Aquinas, *ST* I q.34 a.3: in knowing Himself, God knows every
+        creature, so the one Word expresses both the Father and all creatures.
 
 -   **The Filioque** (was weak argument 6). Footnote 5 now flags execution
     "proceeding" from form and implementation as the Catholic position that
