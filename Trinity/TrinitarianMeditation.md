@@ -45,16 +45,16 @@ to which we have assented by faith. We will follow the latter path.
 
 We come to know the Trinity only because God reveals it. Thus, the primary
 approach to this divine mystery is faith. With faith as foundational, further
-explorations into this mystery are a search for understanding (faith seeking
-understanding – *fides quaerens intellectum*). The starting point cannot be what
+explorations into this mystery are a search for understanding. St Anselm describes this as the raising of the mind to comtemplate God, refering to it as _fides quaerens intellectum_ – faith seeking
+understanding (1077-1078/1979, p. 104-105). The starting point cannot be what
 we presume, but what God reveals. And here, that which God reveals is what the
 Church teaches, that God is one in nature (essence) but three in persons:
-Father, Son, and Holy Spirit. Thus, for the faithful, seeking understanding of a
+Father, Son, and Holy Spirit (cf. *Catechism of the Catholic Church* 1997, §§ 234, 253-255). 
+Thus, for the faithful, seeking understanding of a
 doctrine they accept on faith can deepen that faith.
 
 And for those who lack faith, it is useful to adopt the *intellectus quaerens
-fidem* (intelligence seeking faith) approach. This will mean employing analogies
-as a way to grope towards an understanding of the Trinity, which may open them
+fidem* (intelligence seeking faith) approach. In this inversion of Anselms *fides quaerens intellectum*,the starting point of investigation is not faith but reason and critical inquiry. Analogy is one of these critical inquiries through which the reasonableness of faith is explored. In this work, analogies will be employed as a way to grope towards an understanding of the Trinity, which may open them
 to faithful assent to the idea.
 
 To that end, below we examine two analogies, the first one because it was the
@@ -248,6 +248,7 @@ entirely new ways to understand eternal verities. The Logos is complete in
 eternity, but unfolds gradually in time through the action of the Holy Spirit.
 
 ## Bibliography
+Anselm. (1979). *St Anselm's Proslogion: With a Reply on Behalf of the Fool by Guanilo and the Author's Reply to Guanilo* (M.J. Charlesworth, Trans.). University of Notre Dame Press. (Original work published 1077-1078) 
 
 Ayres, Lewis (2004). *Nicaea and Its Legacy: An Approach to Fourth-Century
 Trinitarian Theology*. Oxford: Oxford University Press.
