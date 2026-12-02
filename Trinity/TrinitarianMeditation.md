@@ -248,7 +248,7 @@ entirely new ways to understand eternal verities. The Logos is complete in
 eternity, but unfolds gradually in time through the action of the Holy Spirit.
 
 ## Bibliography
-Anselm. (1979). *St Anselm's Proslogion: With a Reply on Behalf of the Fool by Guanilo and the Author's Reply to Guanilo* (M.J. Charlesworth, Trans.). University of Notre Dame Press. (Original work published 1077-1078) 
+Anselm. (1979). *St Anselm's Proslogion: With a Reply on Behalf of the Fool by Guanilo and the Author's Reply to Guanilo* (M.J. Charlesworth, Trans.). University of Notre Dame Press. (Original work published 1077-1078). 
 
 Ayres, Lewis (2004). *Nicaea and Its Legacy: An Approach to Fourth-Century
 Trinitarian Theology*. Oxford: Oxford University Press.
