@@ -31,8 +31,14 @@ None open.
         claim: the aspects are not persons, and every Trinitarian analogy fails
         somewhere.
 
-    -   Aquinas, or the Fourth Lateran Council's line that any likeness between
-        Creator and creature implies a greater unlikeness, would support this.
+    -   Aquinas (*ST* I q.32 a.1 and reply 2: reasoning cannot prove the
+        Trinity, only show that it is fitting once believed) or the Fourth
+        Lateran Council (DS 806: any likeness between Creator and creature
+        implies a greater unlikeness) would support this. The council's line is
+        in constitution 2, against Joachim of Fiore; for an English text, see
+        [Papal Encyclicals
+        Online](https://www.papalencyclicals.net/councils/ecum12-2.htm), which
+        follows Tanner's *Decrees of the Ecumenical Councils*.
 
 -   **2. Augustine is missing** (lines 108–125, 236–237). *De Trinitate* and
     its mind–knowledge–love analogy are the classic precedent for exactly this
