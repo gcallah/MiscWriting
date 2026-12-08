@@ -1,0 +1,154 @@
+/*
+ * MiscWriting essays on GitHub Pages: one stylesheet for every page in docs/
+ * All colours, fonts and widths live in :root (and its dark-mode override).
+ */
+
+:root {
+    --paper: #f6f1e5;
+    --paper-edge: #ebe3cf;
+    --ink: #22201c;
+    --ink-soft: #5c564b;
+    --accent: #7a1f1f;        /* oxblood */
+    --gold: #a8842c;
+    --rule: #d6ccb3;
+    --quote-bg: rgba(122, 31, 31, 0.04);
+    --serif: "EB Garamond", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --measure: 40rem;
+    --gutter: 1rem;
+    --base: 1.2rem;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --paper: #1b1916;
+        --paper-edge: #12110f;
+        --ink: #e9e2d2;
+        --ink-soft: #b3aa98;
+        --accent: #e08a7a;
+        --gold: #d4b260;
+        --rule: #3d382f;
+        --quote-bg: rgba(224, 138, 122, 0.06);
+    }
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--paper-edge); }
+
+body {
+    max-width: calc(var(--measure) + 2 * var(--gutter) + 4rem);
+    margin: 0 auto;
+    padding: 3rem calc(var(--gutter) + 2rem) 2rem;
+    background: var(--paper);
+    color: var(--ink);
+    font: var(--base)/1.6 var(--serif);
+    min-height: 100vh;
+    overflow-wrap: break-word;
+}
+
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+
+.masthead {
+    text-align: center;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+.masthead .kicker {
+    margin: 0 0 0.6rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+}
+.masthead h1 {
+    margin: 0;
+    font-weight: 500;
+    font-size: clamp(1.9rem, 5vw, 2.7rem);
+    line-height: 1.15;
+    color: var(--ink);
+}
+.masthead .byline { margin: 0.9rem 0 0; font-style: italic; color: var(--ink-soft); }
+.masthead .byline a { color: inherit; }
+
+.essay { max-width: var(--measure); margin: 0 auto; }
+
+.essay h2 {
+    font-weight: 500;
+    font-size: 1.45rem;
+    color: var(--accent);
+    margin: 3rem 0 1rem;
+    text-align: center;
+}
+.essay h2::after {
+    content: "❧";
+    display: block;
+    font-size: 1rem;
+    color: var(--gold);
+    margin-top: 0.3rem;
+}
+
+.essay p { margin: 0 0 1.1rem; hyphens: auto; }
+
+.essay blockquote {
+    margin: 1.4rem 0 1.6rem;
+    padding: 0.8rem 1.2rem;
+    border-left: 2px solid var(--gold);
+    background: var(--quote-bg);
+    font-size: 0.95em;
+}
+.essay blockquote p { margin: 0 0 0.6rem; }
+.essay blockquote p:last-child { margin-bottom: 0; }
+
+/* epigraphs: the quotation under each section heading */
+.essay h2 + blockquote {
+    margin: 0 0 2rem auto;
+    max-width: 30rem;
+    border: none;
+    background: none;
+    padding: 0;
+    font-style: italic;
+    color: var(--ink-soft);
+}
+.essay h2 + blockquote em { font-style: normal; }
+
+.essay .line-block { margin: 0 0 0.6rem; font-style: italic; }
+.essay .attrib {
+    display: block;
+    text-align: right;
+    font-style: normal;
+    font-variant: small-caps;
+    letter-spacing: 0.03em;
+    color: var(--ink-soft);
+}
+.essay .attrib em { font-variant: normal; font-style: italic; }
+
+/* the bibliography: hanging indents */
+.essay #bibliography ~ p {
+    padding-left: 1.6rem;
+    text-indent: -1.6rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.95em;
+}
+
+.colophon {
+    max-width: var(--measure);
+    margin: 3rem auto 0;
+    padding-top: 1rem;
+    border-top: 1px solid var(--rule);
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+}
+
+@media (max-width: 600px) {
+    body { padding: 2rem var(--gutter) 1.5rem; }
+    .essay blockquote { padding: 0.6rem 0.8rem; margin-left: 0; margin-right: 0; }
+}
+
+/* the contents page (docs/index.html) */
+.contents { list-style: none; padding: 0; }
+.contents li { margin: 0 0 1.2rem; }
+.contents a { font-size: 1.2em; }
+.contents span { color: var(--ink-soft); font-style: italic; }
