@@ -45,17 +45,23 @@ to which we have assented by faith. We will follow the latter path.
 
 We come to know the Trinity only because God reveals it. Thus, the primary
 approach to this divine mystery is faith. With faith as foundational, further
-explorations into this mystery are a search for understanding. St Anselm describes this as the raising of the mind to comtemplate God, refering to it as _fides quaerens intellectum_ – faith seeking
-understanding (1077-1078/1979, p. 104-105). The starting point cannot be what
-we presume, but what God reveals. And here, that which God reveals is what the
-Church teaches, that God is one in nature (essence) but three in persons:
-Father, Son, and Holy Spirit (cf. *Catechism of the Catholic Church* 1997, §§ 234, 253-255). 
-Thus, for the faithful, seeking understanding of a
-doctrine they accept on faith can deepen that faith.
+explorations into this mystery are a search for understanding. St Anselm
+describes this as the raising of the mind to contemplate God, referring to it as
+*fides quaerens intellectum* – faith seeking understanding (1077–1078/1979, pp.
+104–105). The starting point cannot be what we presume, but what God reveals.
+And here, that which God reveals is what the Church teaches, that God is one in
+nature (essence) but three in persons: Father, Son, and Holy Spirit (cf.
+*Catechism of the Catholic Church* 1997, §§234, 253–255).  Thus, for the
+faithful, seeking understanding of a doctrine they accept on faith can deepen
+that faith.
 
 And for those who lack faith, it is useful to adopt the *intellectus quaerens
-fidem* (intelligence seeking faith) approach. In this inversion of Anselms *fides quaerens intellectum*,the starting point of investigation is not faith but reason and critical inquiry. Analogy is one of these critical inquiries through which the reasonableness of faith is explored. In this work, analogies will be employed as a way to grope towards an understanding of the Trinity, which may open them
-to faithful assent to the idea.
+fidem* (intelligence seeking faith) approach. In this inversion of Anselm's
+*fides quaerens intellectum*, the starting point of investigation is not faith
+but reason and critical inquiry. Analogy is one of these critical inquiries
+through which the reasonableness of faith is explored. In this work, analogies
+will be employed as a way to grope towards an understanding of the Trinity,
+which may open them to faithful assent to the idea.
 
 To that end, below we examine two analogies, the first one because it was the
 inspiration for the second, which is our chief contribution here: Dorothy
@@ -82,7 +88,15 @@ can speak meaningfully about God.
 Analogy is the gateway to a deeper understanding of metaphysical realities, of
 which God is the summit, the first cause and final end of all things. In
 addition to what we know of God through divine revelation, analogy is the only
-logical process by which we can positively speak of God, especially as a Trinity. The *via negativa*, which states what God is not, is the apophatic way. Since the Trinity speaks of who God is, rather what he is not, the apophatic way shall not be employed. Although analogies allow for positive statements about God, they are still limited in grasping who God is. According to Aquinas, *Because we cannot know what God is, but rather what He is not, we have no means for considering how God is, but rather how he is not* (*S. TH. 1, q. 13). Thus, we know more of who God is not than of who he is. Nonetheless, the apophatic method opens the way to the cataphatic. 
+logical process by which we can positively speak of God, especially as a
+Trinity. The *via negativa*, which states what God is not, is the apophatic way.
+Since the Trinity speaks of who God is, rather than what He is not, the
+apophatic way shall not be employed. Although analogies allow for positive
+statements about God, they are still limited in grasping who God is. According
+to Aquinas, "Because we cannot know what God is, but rather what He is not, we
+have no means for considering how God is, but rather how He is not" (*S.Th*, I.
+q.3, prologue). Thus, we know more of who God is not than of who He is.
+Nonetheless, the apophatic method opens the way to the cataphatic.
 
 Analogy allows the theologian to avoid the pitfalls of univocality and
 equivocality when making statements about God. Univocal terms are predicated of
@@ -91,8 +105,8 @@ Equivocal terms are used to predicate various things under the same name but not
 in the same sense (e.g., the word "pen" as "writing instrument" or "small
 enclosure for sheep"). Different from either, "analogical terms", avers G.B.
 Phelan (1941), "have a meaning which is neither the same nor entirely different
-when predicated of diverse objects" (p. 14). When wisdom, for instance, is used for God
-and for creatures, it is neither used univocally nor equivocally but
+when predicated of diverse objects" (p. 14). When wisdom, for instance, is used
+for God and for creatures, it is neither used univocally nor equivocally but
 analogically, that is, according to proportion, says Thomas Aquinas (cf. *S.Th*,
 I. q.13, a.5, Resp). First of all, wisdom is only a sort of perfection in man (a
 creature) and not a human's essence; it is distinct from his power and
@@ -248,7 +262,10 @@ entirely new ways to understand eternal verities. The Logos is complete in
 eternity, but unfolds gradually in time through the action of the Holy Spirit.
 
 ## Bibliography
-Anselm. (1979). *St Anselm's Proslogion: With a Reply on Behalf of the Fool by Guanilo and the Author's Reply to Guanilo* (M.J. Charlesworth, Trans.). University of Notre Dame Press. (Original work published 1077-1078). 
+
+Anselm (1979). *St Anselm's Proslogion: With A Reply on Behalf of the Fool by
+Gaunilo and The Author's Reply to Gaunilo*. Trans. M.J. Charlesworth. Notre
+Dame: University of Notre Dame Press. (Written 1077–1078.)
 
 Ayres, Lewis (2004). *Nicaea and Its Legacy: An Approach to Fourth-Century
 Trinitarian Theology*. Oxford: Oxford University Press.

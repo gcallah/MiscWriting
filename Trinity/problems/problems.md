@@ -6,14 +6,16 @@ first line within 80 columns, and don't follow a list with a plain paragraph
 unless a heading comes first. -->
 
 Review notes on the draft by Gene Callahan and Joel Duwai. Last reviewed against
-`TrinitarianMeditation.md` in this repo on 2 December 2026. Line numbers refer
+`TrinitarianMeditation.md` in this repo on 5 December 2026. Line numbers refer
 to that version.
 
 **Verification status:** The Jefferson quotes were checked against a scan of the
 1857 Washington edition. The Barth location matches several secondary sources.
 Web searches on 29 November 2026 confirmed the bibliographic details for Lethen,
 Haecker and the 2004 Sayers edition. The Collingwood passages were checked on 30
-November 2026 against a scan of the 1940 Clarendon edition on archive.org.
+November 2026 against a scan of the 1940 Clarendon edition on archive.org. The
+Aquinas quote in the via negativa passage was checked on 5 December 2026 against
+the Benziger translation on CCEL: it is in the prologue to *ST* I q.3.
 Everything else was supplied from memory, so confirm editions, page numbers and
 exact wording before citing.
 
@@ -23,44 +25,49 @@ None open.
 
 ## 2. Weak arguments, roughly in order of importance
 
--   **1. Augustine is missing** (lines 108–125, 239–240). *De Trinitate* and
+-   **1. Augustine is missing** (lines 122–139, 253–254). *De Trinitate* and
     its mind–knowledge–love analogy are the classic precedent for exactly this
     project. Without them, the conclusion's claim of a "long tradition" looks
     thin. One paragraph would fix that.
 
--   **2. The Plato/Aristotle paragraph is shaky** (lines 187–194). Tighten it,
+-   **2. The Plato/Aristotle paragraph is shaky** (lines 201–208). Tighten it,
     add citations, or cut it to one sentence.
 
     -   Plato's demiurge in the *Timaeus* is good. The evil demiurge is a
         Gnostic idea, so "leading to" overstates the line from Plato (lines
-        189–192).
+        203–206).
 
     -   Aristotle's God does not know the world because God is thought thinking
         itself (*Metaphysics* Λ.9). That does not follow from Aristotle
-        "emphasizing the particular" (lines 192–194).
+        "emphasizing the particular" (lines 206–208).
 
     -   The next paragraph opens "The problem is that each view… treats the
-        algorithm and its implementations…" (lines 196–197). It blends the
+        algorithm and its implementations…" (lines 210–211). It blends the
         ancient positions into the algorithm example without a transition.
 
--   **3. The Son conflated with the Incarnation** (lines 217–222). Lines
-    200–202 no longer say "that idea made flesh". They give the Son's role to
+-   **3. The Son conflated with the Incarnation** (lines 231–236). Lines
+    214–216 no longer say "that idea made flesh". They give the Son's role to
     the idea's self-expression, which fits the eternally begotten Son. But lines
-    217–222 still map the form "fleshed out" in an implementation onto "the Word
+    231–236 still map the form "fleshed out" in an implementation onto "the Word
     made flesh" and John 14:6, which refer to the incarnate Christ. And the
     implementations are now things made *through* the Son. One sentence
     distinguishing the two would fix this: the self-expression corresponds to
     the eternal Son (God's inner life), and our meeting the form in a concrete
     implementation corresponds to the Incarnation (God revealed in history).
 
--   **4. Overclaims** (lines 68–85, 122–124).
+-   **4. Overclaims** (lines 74–80, 85–86).
 
-    -   "Analogy is the *only* logical process by which we can speak of God"
-        (lines 84–85; also 79–80 and 123–124) ignores the apophatic tradition,
-        which speaks of God by negation.  Aquinas himself pairs analogy with
-        negation.
+    -   **"Only"** (lines 85–86). The original point was that "analogy is the
+        only logical process by which we can speak of God" ignores the apophatic
+        tradition, which speaks of God by negation. Lines 90–92 now say "the
+        only logical process by which we can positively speak of God", and the
+        next sentence names the *via negativa*, so that sentence is fixed. But
+        lines 85–86 still say "It is only through analogy, therefore, that we
+        can speak meaningfully about God", and negation is meaningful speech
+        too. "Speak positively" there would match. Geisler's "only answer"
+        (lines 137–138) is a quotation, so it can stay.
 
-    -   "Christian theology affirms…" analogia entis (lines 68–74) ignores Karl
+    -   "Christian theology affirms…" analogia entis (lines 74–80) ignores Karl
         Barth's famous rejection of it as "the invention of Antichrist." A brief
         mention shows awareness, with Geisler as the evangelical counterweight.
 
@@ -82,19 +89,52 @@ None open.
             -   Thomas Joseph White, ed., *The Analogy of Being: Invention of
             the Antichrist or the Wisdom of God?* (Eerdmans, 2011).
 
+-   **5. The via negativa passage pulls against itself** (lines 90–99).
+
+    -   It says "the apophatic way shall not be employed" (lines 93–94), then
+        ends "the apophatic method opens the way to the cataphatic" (line 99).
+        And the essay does use negation: footnote 3 and the modalism caveat
+        (lines 246–249) say the unlikeness is greater than the likeness, which
+        is the apophatic check on any analogy. Something like "We do not take
+        the apophatic way here, though it remains a check on our analogy (see
+        note 3)" would square the two.
+
+    -   Aquinas says we cannot know *what* God is, meaning His essence. Lines
+        93–98 turn this into *who* God is, but revelation does tell us who God
+        is (Father, Son and Holy Spirit) even though we cannot know what God is.
+        Keep "what", or say why the shift is made.
+
+    -   The q.3 prologue, quoted alone, makes Aquinas sound more apophatic than
+        he is. In *ST* I q.13 a.2 he argues, against Maimonides, that names like
+        "good" and "wise" signify the divine substance, though imperfectly.
+        Citing that article would support the paragraph's own point that analogy
+        allows positive statements.
+
+    -   "The Trinity speaks of who God is, rather than what He is not" (line 93)
+        overlooks that the apophatic tradition applied negation to the Trinity
+        too. Pseudo-Dionysius, *Mystical Theology* ch. 5, denies that the Cause
+        of all is sonship or fatherhood in any sense we know.
+
+    -   "Cataphatic" (line 99) is not defined, though "apophatic" is. "The way
+        of affirmation" would do.
+
 ## 3. Smaller improvements
 
--   **Attributions** (lines 48–49, 55–56). Credit *fides quaerens intellectum*
-    to Anselm (*Proslogion*, preface). *Intellectus quaerens fidem* has no
-    standard source, so present it as your own reversal.
+-   **The *intellectus quaerens fidem* paragraph** (lines 58–64). "Analogy is
+    one of these critical inquiries" (line 61) has no plural antecedent, since
+    "reason and critical inquiry" names one activity. "Analogy is one form of
+    such inquiry" fixes it. And in "which may open them to faithful assent"
+    (line 64), "them" now comes three sentences after "those who lack faith" and
+    right after "analogies", so it seems to mean the analogies. "Which may open
+    such readers to faithful assent" fixes it.
 
--   **"The idea" twice** (lines 214–215). "The self-differentiating nature of
+-   **"The idea" twice** (lines 228–229). "The self-differentiating nature of
     the idea that was inherent in the idea all along" repeats "the idea". "The
     self-differentiating nature that was inherent in the idea all along" says it
     once. This is minor.
 
--   **The Lateran IV citation** (footnote 3, lines 314–316; bibliography,
-    lines 294–296). The quote comes from the Papal Encyclicals Online text,
+-   **The Lateran IV citation** (footnote 3, lines 332–334; bibliography,
+    lines 312–314). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
     add the volume and page, e.g. "(Tanner 1990, 1:…)".
 
@@ -119,8 +159,8 @@ None open.
         natural science", p. 225), and the Son and Holy Spirit sentences follow
         in the same frame. The paragraph now ends with his conclusion that these
         presuppositions have been "the main or fundamental presuppositions of
-        natural science ever since". The wording matches the 1940 edition, p.
-        227.
+        natural science ever since". The wording matches p. 227 of the 1940
+        edition.
 
     -   **Still open.** Page numbers below are from the 1940 Clarendon edition,
         chapter XXI, "Quicunque Vult", pp. 213–227.
@@ -152,7 +192,7 @@ None open.
         now has the self-differentiation, but the Father sentence still borrows
         the "distinct gods" contrast. This is minor.
 
-        -   **Page numbers** (lines 15, 29; bibliography, lines 258–259). The
+        -   **Page numbers** (lines 15, 29; bibliography, lines 276–277). The
         essay now cites "(1984, p. 227)", but p. 227 is the page in the 1940
         Clarendon edition, and I haven't checked the 1984 reprint's pagination.
         Either cite the 1940 edition or confirm that the reprint's pages match.
@@ -165,14 +205,14 @@ None open.
 
     -   **Still open:**
 
-        -   The bibliography cites Founders Online (lines 276–277), but the
+        -   The bibliography cites Founders Online (lines 294–295), but the
         quote was checked only against the 1857 Washington edition, which tidied
         the manuscript.  Either cite Washington vol. 7, p. 210, or check the
         wording on Founders Online and add the URL.
 
         -   Optional: the sentence tying the sceptic's charge to the univocal
         reading (below) is not in the draft. It could follow line 13 or the
-        definition of "univocal" at lines 88–89.
+        definition of "univocal" at lines 102–103.
 
     -   **Original note:** these were verified against H.A. Washington, ed.,
         *The Writings of Thomas Jefferson*, vol. 7 (New York: John C. Riker,
@@ -200,17 +240,17 @@ None open.
         thing. That is the univocal reading the analogy section explains, so one
         sentence could tie the two together.
 
--   **Source of the Sayers passage** (lines 132–158; was a smaller
+-   **Source of the Sayers passage** (lines 146–172; was a smaller
     improvement).
 
     -   **Now:** "She begins by quoting her play, *The Zeal of Thy House*."
 
     -   **Still open:** it is still unclear whether the bracketed glosses ("[or
-        act]", "[not in time…]", "[or Activity]"; lines 135, 140, 146) are
+        act]", "[not in time…]", "[or Activity]"; lines 149, 154, 160) are
         Sayers' or the authors'.  Check the 2004 edition, p. 28, and mark them,
         e.g. "(brackets in the original)".
 
--   **Related work to position against** (footnote 4, lines 319–322; was
+-   **Related work to position against** (footnote 4, lines 337–340; was
     section 5).
 
     -   **Now:** footnote 4 claims the analogy is new and cites Lethen 2022 and
@@ -224,7 +264,7 @@ None open.
         sharpen it.
 
         -   Poythress gives execution to the Son, where the essay gives it to
-        the Spirit (lines 224–235). That is worth a footnote.
+        the Spirit (lines 238–249). That is worth a footnote.
 
         -   **Correction to my earlier note on Haecker:** I said it "argues the
         opposite: that computational consistency collapses the Trinity." The
@@ -304,8 +344,9 @@ None open.
 
 -   **Typos and grammar** (was section 2). "Draft" means you had already fixed
     it. "Typo pass" means it was fixed in `TrinitarianMeditation.md` on 29
-    November 2026, "Second pass" on 30 November 2026, and "Third pass", "Fourth
-    pass" and "Fifth pass" on 1 December 2026.
+    November 2026, "Second pass" on 30 November 2026, "Third pass", "Fourth
+    pass" and "Fifth pass" on 1 December 2026, and "Sixth pass" on 5 December
+    2026 (the Anselm and via negativa revision).
 
     -   ¶1: "Janson 1988" → "Hanson 1988". *Typo pass.*
 
@@ -415,6 +456,34 @@ None open.
 
     -   Begotten passage: "self-expresswion" → "self-expression". *Fifth pass.*
 
+    -   Anselm sentence: "comtemplate", "refering" → "contemplate", "referring".
+        `_fides quaerens intellectum_` → `*fides quaerens intellectum*`,
+        matching the italics elsewhere. *Sixth pass.*
+
+    -   Anselm citation: "(1077-1078/1979, p. 104-105)" → "(1077–1078/1979, pp.
+        104–105)". *Sixth pass.*
+
+    -   Catechism citation: "§§ 234, 253-255" → "§§234, 253–255", matching
+        "§40". *Sixth pass.*
+
+    -   *Intellectus quaerens fidem* ¶: "Anselms *fides quaerens
+        intellectum*,the" → "Anselm's *fides quaerens intellectum*, the". *Sixth
+        pass.*
+
+    -   Via negativa passage: "rather what he is not" → "rather than what He is
+        not", and "who he is" → "who He is", matching the capitalized pronouns
+        for God elsewhere. *Sixth pass.*
+
+    -   Aquinas quote: Italics → quotation marks, as for every other quote. "How
+        he is not" → "how He is not", as in the Benziger translation. `(*S. TH.
+        1, q. 13)`, whose italics never closed → `(*S.Th*, I. q.3, prologue)`.
+        The sentence is in the prologue to question 3, not in question 13.
+        *Sixth pass.*
+
+    -   Bibliography, Anselm: "Guanilo" → "Gaunilo" (twice). The APA-style entry
+        is recast in the house style ("Anselm (1979).", then title, translator,
+        place and publisher), with a blank line after the heading. *Sixth pass.*
+
 -   **"Begotten, not made" is asserted, not earned** (was a weak argument).
     The paragraph now says the idea is not different from "its self-expression
     (analogous to the Son), through which the many implementations are made",
@@ -437,6 +506,16 @@ None open.
     -   **Unused but available:** Aquinas, *ST* I q.32 a.1 and reply 2:
         reasoning cannot prove the Trinity, only show that it is fitting once
         believed.
+
+-   **Attributions** (was a smaller improvement). The faith paragraph now
+    credits *fides quaerens intellectum* to Anselm, with the *Proslogion* in the
+    bibliography, and the next paragraph presents *intellectus quaerens fidem*
+    as "this inversion of Anselm's" phrase rather than as a quotation. The
+    paraphrase fits the *Proslogion*'s preface, where Anselm says he writes as
+    one trying to raise his mind to the contemplation of God. The new Catechism
+    citation fits too: §234 calls the Trinity the central mystery of Christian
+    faith, and §§253–255 set out the dogma. I haven't checked "pp. 104–105" or
+    the title's wording against Charlesworth's edition.
 
 -   **Many implementations versus one Son** (was weak argument 1). The Son
     sentence now says "the idea's self-expression is analogous to the Son, and
