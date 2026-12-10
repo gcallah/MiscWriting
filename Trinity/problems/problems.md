@@ -43,31 +43,7 @@ None open.
         which the essay brings in at lines 241–249; "the material world of
         change" avoids that.
 
--   **2. Overclaims** (lines 74–80).
-
-    -   "Christian theology affirms…" analogia entis (lines 74–80) ignores Karl
-        Barth's famous rejection of it as "the invention of Antichrist." A brief
-        mention shows awareness, with Geisler as the evangelical counterweight.
-
-        -   **Citation:** Karl Barth, *Church Dogmatics* I/1, 2nd ed., trans. G.
-        W. Bromiley (Edinburgh: T&T Clark, 1975), Preface, xiii. In German: *Die
-        Kirchliche Dogmatik* I/1 (Munich: Chr. Kaiser, 1932), Vorwort, viii
-        (page from memory): "Ich halte die analogia entis für die Erfindung des
-        Antichrist…"
-
-        -   **Context:** Barth was answering Erich Przywara, whose *Analogia
-        Entis* appeared in 1932. At a 1962 forum in Princeton, Barth reportedly
-        called the remark "very nasty."
-
-        -   **Further reading:**
-
-            -   Keith L. Johnson, *Karl Barth and the Analogia Entis* (T&T
-            Clark, 2010).
-
-            -   Thomas Joseph White, ed., *The Analogy of Being: Invention of
-            the Antichrist or the Wisdom of God?* (Eerdmans, 2011).
-
--   **3. The via negativa passage and its sources** (lines 93–99).
+-   **2. The via negativa passage and its sources** (lines 93–99).
 
     -   The q.3 prologue (lines 96–99), quoted alone, makes Aquinas sound more
         apophatic than he is. In *ST* I q.13 a.2 he argues, against Maimonides,
@@ -98,13 +74,59 @@ None open.
     self-differentiating nature that was inherent in the idea all along" says it
     once. This is minor.
 
--   **The Lateran IV citation** (footnote 3, lines 348–350; bibliography,
-    lines 328–330). The quote comes from the Papal Encyclicals Online text,
+-   **The Lateran IV citation** (footnote 3, lines 351–353; bibliography,
+    lines 331–333). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
     add the volume and page, e.g. "(Tanner 1990, 1:…)".
 
 
 ## Fixed with qualifications
+
+-   **Barth on the *analogia entis*** (lines 78–80, footnote 4 at lines
+    356–357; was weak argument 2, Overclaims).
+
+    -   **Now:** "Christian theology affirms… analogical predication" carries
+        footnote 4: "Notably, Karl Barth disagreed here, calling this use of
+        analogy 'the invention of Antichrist' (1975, p. xiii)." The
+        bibliography has *Church Dogmatics* I/1.
+
+    -   **Still open:**
+
+        -   **What Barth rejected.** He rejected the *analogia entis*, not
+        analogy as such: he kept an analogy of faith (*analogia fidei*). "This
+        use of analogy" makes him reject analogical speech about God altogether.
+        One way: "Notably, Karl Barth rejected the *analogia entis*, calling it
+        'the invention of Antichrist' (1975, p. xiii), though he allowed an
+        analogy of faith (*analogia fidei*)." The footnote might also sit better
+        on "analogy of being (*analogia entis*)" (line 74).
+
+        -   **The page.** "p. xiii" comes from memory and secondary sources.
+        Check it in the Bromiley edition.
+
+        -   **The bibliography entry** (lines 289–290) could add "(First
+        published Munich: Chr. Kaiser, 1932.)", as the Collingwood and Sayers
+        entries do.
+
+    -   **Original note:** "Christian theology affirms…" ignored Barth's famous
+        rejection of the *analogia entis*. A brief mention would show awareness.
+
+        -   **Citation:** Karl Barth, *Church Dogmatics* I/1, 2nd ed., trans. G.
+        W. Bromiley (Edinburgh: T&T Clark, 1975), Preface, xiii. In German: *Die
+        Kirchliche Dogmatik* I/1 (Munich: Chr. Kaiser, 1932), Vorwort, viii
+        (page from memory): "Ich halte die analogia entis für die Erfindung des
+        Antichrist…"
+
+        -   **Context:** Barth was answering Erich Przywara, whose *Analogia
+        Entis* appeared in 1932. At a 1962 forum in Princeton, Barth reportedly
+        called the remark "very nasty."
+
+        -   **Further reading:**
+
+            -   Keith L. Johnson, *Karl Barth and the Analogia Entis* (T&T
+            Clark, 2010).
+
+            -   Thomas Joseph White, ed., *The Analogy of Being: Invention of
+            the Antichrist or the Wisdom of God?* (Eerdmans, 2011).
 
 -   **The Son conflated with the Incarnation** (lines 241–249; was weak
     argument 2).
@@ -206,7 +228,7 @@ None open.
         now has the self-differentiation, but the Father sentence still borrows
         the "distinct gods" contrast. This is minor.
 
-        -   **Page numbers** (lines 15, 29; bibliography, lines 292–293). The
+        -   **Page numbers** (lines 15, 29; bibliography, lines 295–296). The
         essay now cites "(1984, p. 227)", but p. 227 is the page in the 1940
         Clarendon edition, and I haven't checked the 1984 reprint's pagination.
         Either cite the 1940 edition or confirm that the reprint's pages match.
@@ -219,7 +241,7 @@ None open.
 
     -   **Still open:**
 
-        -   The bibliography cites Founders Online (lines 310–311), but the
+        -   The bibliography cites Founders Online (lines 313–314), but the
         quote was checked only against the 1857 Washington edition, which tidied
         the manuscript.  Either cite Washington vol. 7, p. 210, or check the
         wording on Founders Online and add the URL.
@@ -264,10 +286,10 @@ None open.
         Sayers' or the authors'.  Check the 2004 edition, p. 28, and mark them,
         e.g. "(brackets in the original)".
 
--   **Related work to position against** (footnote 4, lines 353–356; was
+-   **Related work to position against** (footnote 5, lines 360–363; was
     section 5).
 
-    -   **Now:** footnote 4 claims the analogy is new and cites Lethen 2022 and
+    -   **Now:** footnote 5 claims the analogy is new and cites Lethen 2022 and
         Haecker 2022. Both are in the bibliography.
 
     -   **Still open:**
@@ -360,9 +382,9 @@ None open.
     it. "Typo pass" means it was fixed in `TrinitarianMeditation.md` on 29
     November 2026, "Second pass" on 30 November 2026, "Third pass", "Fourth
     pass" and "Fifth pass" on 1 December 2026, "Sixth pass" on 5 December 2026
-    (the Anselm and via negativa revision), and "Seventh pass" to "Tenth pass"
-    on 10 December 2026 (the Augustine, *what*/*who*, Plato/Aristotle and
-    Incarnation revisions).
+    (the Anselm and via negativa revision), and "Seventh pass" to "Eleventh
+    pass" on 10 December 2026 (the Augustine, *what*/*who*, Plato/Aristotle,
+    Incarnation and Barth revisions).
 
     -   ¶1: "Janson 1988" → "Hanson 1988". *Typo pass.*
 
@@ -517,6 +539,14 @@ None open.
         form" → "to distinguish between the self-expression of the form… and the
         form". *Tenth pass.*
 
+    -   Barth footnote: "the invention of the Antichrist" → "the invention of
+        Antichrist", as in Bromiley's translation. "(1975, xiii)" → "(1975, p.
+        xiii)", matching "(1984, p. 227)". *Eleventh pass.*
+
+    -   Bibliography, Barth: "Barth, Karl (1975) *Church Dogmatics*" → "Barth,
+        Karl (1975). *Church Dogmatics*", and "G. W. Bromiley" → "G.W.
+        Bromiley", matching "M.J. Charlesworth". *Eleventh pass.*
+
 -   **"Begotten, not made" is asserted, not earned** (was a weak argument).
     The paragraph now says the idea is not different from "its self-expression
     (analogous to the Son), through which the many implementations are made",
@@ -595,7 +625,7 @@ None open.
     sentence now says "the idea's self-expression is analogous to the Son, and
     through it, the implementations are made", which follows the Creed's
     "begotten, not made… through him all things were made". The parenthetical
-    now says all things "were made through the Son", and footnote 5 cites John
+    now says all things "were made through the Son", and footnote 6 cites John
     1:3.
 
     -   **Unused but available:**
@@ -610,7 +640,7 @@ None open.
         -   Aquinas, *ST* I q.34 a.3: in knowing Himself, God knows every
         creature, so the one Word expresses both the Father and all creatures.
 
--   **The Filioque** (was weak argument 6). Footnote 6 now flags execution
+-   **The Filioque** (was weak argument 6). Footnote 7 now flags execution
     "proceeding" from form and implementation as the Catholic position that
     Orthodox readers might object to.
 

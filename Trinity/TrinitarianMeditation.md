@@ -77,13 +77,13 @@ entities. The relation is analogical because God is transcendent and
 fundamentally different; yet, there is resemblance between God the creator and
 His creatures.[^3] Christian theology affirms that the means by which human
 language can be used to meaningfully speak about God is by analogical
-predication.[^4]  The reason is simple: human beings are finite, both in knowledge
-and language. The being that we are talking about, however, is infinite and
-beyond human comprehension. Our knowledge of Him is limited, not because He has
-not fully revealed Himself, but because of our finite ability to comprehend His
-totality.  As such, our language about Him is also limited (cf. *Catechism of
-the Catholic Church* 1997, §40). It is only through analogy, therefore, that we
-can speak positively about God.
+predication.[^4]  The reason is simple: human beings are finite, both in
+knowledge and language. The being that we are talking about, however, is
+infinite and beyond human comprehension. Our knowledge of Him is limited, not
+because He has not fully revealed Himself, but because of our finite ability to
+comprehend His totality.  As such, our language about Him is also limited
+(cf. *Catechism of the Catholic Church* 1997, §40). It is only through analogy,
+therefore, that we can speak positively about God.
 
 Analogy is the gateway to a deeper understanding of metaphysical realities, of
 which God is the summit, the first cause and final end of all things. In
@@ -286,7 +286,7 @@ Splendor Publications.
 Ayres, Lewis (2004). *Nicaea and Its Legacy: An Approach to Fourth-Century
 Trinitarian Theology*. Oxford: Oxford University Press.
 
-Barth, Karl (1975) *Church Dogmatics* I/1, 2nd ed. Trans. G. W. Bromiley.
+Barth, Karl (1975). *Church Dogmatics* I/1, 2nd ed. Trans. G.W. Bromiley.
 Edinburgh: T&T Clark.
 
 *Catechism of the Catholic Church*. 2nd edition (1997). Vatican City: Libreria
@@ -354,7 +354,7 @@ footnote after the first. -->
 
 
 [^4]: Notably, Karl Barth disagreed here, calling this use of analogy "the
-    invention of the Antichrist" (1975, xiii).
+    invention of Antichrist" (1975, p. xiii).
 
 
 [^5]: As far as we can determine, no one has yet published the analogy we are
