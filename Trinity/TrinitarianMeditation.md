@@ -60,8 +60,7 @@ fidem* (intelligence seeking faith) approach. In this inversion of Anselm's
 *fides quaerens intellectum*, the starting point of investigation is not faith
 but reason and critical inquiry. Analogy is one of these critical inquiries
 through which the reasonableness of faith is explored. In this work, analogies
-will be employed as a way to grope towards an understanding of the Trinity,
-which may open them to faithful assent to the idea.
+will be employed as a way to grope towards an understanding of the Trinity.
 
 To that end, below we examine two analogies, the first one because it was the
 inspiration for the second, which is our chief contribution here: Dorothy
