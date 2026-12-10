@@ -143,12 +143,11 @@ None open.
 
     -   **Still open:**
 
-        -   **The bibliography entry** (lines 285–286) has no place of
-        publication and doesn't say the translation is old. Haddan's translation
-        was first published by T&T Clark in Edinburgh in 1873, and W.G.T. Shedd
-        revised it for the *Nicene and Post-Nicene Fathers* (1887). Adding
-        "(First published Edinburgh: T&T Clark, 1873.)" would match the
-        Collingwood and Sayers entries. "Rev." can go.
+        -   **The bibliography entry** (lines 285–286) now ends "(First
+        published Edinburgh: T&T Clark, 1873.)", like the Collingwood and Sayers
+        entries. Two small points remain. The 2012 reprint still has no place of
+        publication. And "Rev." can go, since no other translator is given a
+        title.
 
         -   **Optional: tie Augustine to your own analogy.** The paragraph lists
         his analogies but doesn't connect them to the algorithm. Two points from
