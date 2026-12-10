@@ -327,16 +327,16 @@ completely from the incarnate world of change that He did not even know it
 existed.
 
 The problem is that each view is one-sided, and treats the idea and its
-manifestations as though they could be pulled apart. But, for example,
-in the case of algorithm, the implementations
-are meaningless except as implementations of the form. We might understand this
-by saying that "the idea of the algorithm" is the generative source of the
-implementations: its role is analogous to God the Father. And the idea's
-self-expression is analogous to the Son, and through it, the implementations are
-made.  (Of course, the possibility of infinitely many implementations does not
-mean that there are infinitely many Sons, just as the fact that all things in
-the created world were made through the Son[^5] does not mean there are as many
-Sons as there are entities in creation.)
+manifestations as though they could be pulled apart. But, for example, in the
+case of an algorithm, the implementations are meaningless except as
+implementations of the form. We might understand this by saying that "the idea
+of the algorithm" is the generative source of the implementations: its role is
+analogous to God the Father. And the idea's self-expression is analogous to the
+Son, and through it, the implementations are made.  (Of course, the possibility
+of infinitely many implementations does not mean that there are infinitely many
+Sons, just as the fact that all things in the created world were made through
+the Son[^5] does not mean there are as many Sons as there are entities in
+creation.)
 
 <figure class="illustration center portrait" style="--fig-width: 40%">
 <a href="graphics/nicaea-icon.jpg"><img src="graphics/nicaea-icon.jpg" alt="An icon of a crowned emperor among haloed bishops, who together hold a long scroll written in Greek." width="737" height="1000" loading="lazy"></a>
