@@ -371,7 +371,9 @@ its implementations. There is simply no way to convey to anyone else what the
 generative form of the algorithm is without pointing them to the form fleshed
 out in some implementation or another, or, we might say, as humans, our only
 path to the generative source is through the Word made flesh. Or, as Jesus said,
-"No one comes to the Father except through me" (John 14:6).
+"No one comes to the Father except through me" (John 14:6). (Here, it is useful
+to distinguish self-expression of the form, which is the eternal Son, and the
+form in its concrete implementation, which corresponds to the Incarnation.)
 
 But we haven't completed our analysis of this matter just yet: neither the
 generative form nor its implementation is complete without the actual running of
