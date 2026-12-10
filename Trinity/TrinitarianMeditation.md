@@ -119,12 +119,17 @@ that are made" (Romans 1:20). The nature of His creatures can say a great deal
 about the creator. Therefore, analogy allows us to use human language, in its
 limitedness, to speak about the unlimited and transcendent being.
 
-For example, extensive use of analogy is found in the works of Thomas Aquinas.
-According to Phelan (1941), the importance of analogy in his thinking cannot be
-overemphasized; it is through the principle of analogy that Aquinas arrives at
-final answers to questions in speculative or practical philosophy, and to the
-ultimate solution to problems in the order of being, order of knowing, and order
-of predicating.
+For example, extensive use of analogy is found in the works of both Augustine
+and Thomas Aquinas. In *De Trinitate* (*On the Trinity*), Augustine, in fact,
+offers no fewer than three analogies for the Trinity: in Book VIII, that of
+lover, beloved, and love, in Book IX, that of mind, knowledge, and love, and in
+Book X, Memory, understanding, and will.
+
+When it comes to Aquinas, the importance of analogy in his thinking cannot be
+overemphasized (see Phelan 1941); it is through the principle of analogy that
+Aquinas arrives at final answers to questions in speculative or practical
+philosophy, and to the ultimate solution to problems in the order of being,
+order of knowing, and order of predicating.
 
 The famed Christian apologist C.S. Lewis also extensively employed analogies in
 his works; as Malcolm Guite (2016) explained his use: "But if, as Lewis
@@ -266,6 +271,9 @@ eternity, but unfolds gradually in time through the action of the Holy Spirit.
 Anselm (1979). *St Anselm's Proslogion: With A Reply on Behalf of the Fool by
 Gaunilo and The Author's Reply to Gaunilo*. Trans. M.J. Charlesworth. Notre
 Dame: University of Notre Dame Press. (Written 1077–1078.)
+
+Augustine (2012). *On the Trinity*. Trans. Rev. Arthur West Haddan. Veritatis
+Splendor Publications.
 
 Ayres, Lewis (2004). *Nicaea and Its Legacy: An Approach to Fourth-Century
 Trinitarian Theology*. Oxford: Oxford University Press.
