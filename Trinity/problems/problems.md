@@ -86,26 +86,22 @@ None open.
     356–357; was weak argument 2, Overclaims).
 
     -   **Now:** "Christian theology affirms… analogical predication" carries
-        footnote 4: "Notably, Karl Barth disagreed here, calling this use of
-        analogy 'the invention of Antichrist' (1975, p. xiii)." The
-        bibliography has *Church Dogmatics* I/1.
+        footnote 4: "Notably, Karl Barth disagreed here, calling the use of
+        *analogia entis* 'the invention of Antichrist' (1975, p. xiii)." It now
+        names what Barth rejected, the *analogia entis*, where the first draft
+        said "this use of analogy". The bibliography has *Church Dogmatics*
+        I/1, with its first publication (Munich: Chr. Kaiser, 1932).
 
     -   **Still open:**
-
-        -   **What Barth rejected.** He rejected the *analogia entis*, not
-        analogy as such: he kept an analogy of faith (*analogia fidei*). "This
-        use of analogy" makes him reject analogical speech about God altogether.
-        One way: "Notably, Karl Barth rejected the *analogia entis*, calling it
-        'the invention of Antichrist' (1975, p. xiii), though he allowed an
-        analogy of faith (*analogia fidei*)." The footnote might also sit better
-        on "analogy of being (*analogia entis*)" (line 74).
 
         -   **The page.** "p. xiii" comes from memory and secondary sources.
         Check it in the Bromiley edition.
 
-        -   **The bibliography entry** (lines 289–290) could add "(First
-        published Munich: Chr. Kaiser, 1932.)", as the Collingwood and Sayers
-        entries do.
+        -   **Optional.** Barth kept an analogy of faith (*analogia fidei*). A
+        clause saying so, e.g. "though he allowed an analogy of faith
+        (*analogia fidei*)", would stop readers taking him to reject analogy
+        altogether. The footnote might also sit better on "analogy of being
+        (*analogia entis*)" (line 74) than on "analogical predication".
 
     -   **Original note:** "Christian theology affirms…" ignored Barth's famous
         rejection of the *analogia entis*. A brief mention would show awareness.
