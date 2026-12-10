@@ -2,8 +2,9 @@
 # GitHub Pages at https://gcallah.github.io/MiscWriting/Trinity/
 #
 # TrinitarianMeditation.md stays plain, for submission. `make pages` (also run by
-# `make github`) calls bin/illustrate.py, which reads it with this file and
-# writes TrinitarianMeditationIllustrated.md, then builds docs/Trinity/ from that.
+# `make github`) calls ../bin/illustrate.py (bin/ is at the top of the repo,
+# beside docs/), which reads it with this file and writes
+# TrinitarianMeditationIllustrated.md, then builds ../docs/Trinity/ from that.
 #
 # Each [[figure]] is placed by its `anchor`, a phrase copied from the essay: it
 # goes after the paragraph containing the phrase (or before it, with
