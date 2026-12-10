@@ -14,8 +14,20 @@ REPO=https://github.com/gcallah/MiscWriting/blob/main
 
 ESSAYS=(
 "Semiotics/Literary/GenesisOfDuality7.md|GenesisOfDuality|The Genesis of Duality in Milton's Paradise Lost|An essay in semiotics|A semiotic reading of the Fall in Paradise Lost, through Eco, Jung and Buddhist psychology."
-"Trinity/TrinitarianMeditation.md|Trinity|The Algorithm as an Analogy for the Trinity|An essay in theology|How one algorithm, described in words, run on paper and coded in Python, can help us understand three Persons in one God.|0"
+"Trinity/TrinitarianMeditationIllustrated.md|Trinity|The Algorithm as an Analogy for the Trinity|A meditation on the Trinity|How one algorithm, described in words, run on paper and coded in Python, can help us understand three Persons in one God.|0"
 )
+
+# Illustrated essays: each data file names a plain essay, its pictures and
+# where they go. bin/illustrate.py re-finds those places in the current text
+# (updating the line numbers in the data file) and writes the illustrated copy
+# that ESSAYS lists; the plain essay is left as it is. It stops the build if a
+# picture's place can't be found.
+ILLUSTRATIONS=(
+Trinity/illustrations.toml
+)
+for data in "${ILLUSTRATIONS[@]}"; do
+    python3 bin/illustrate.py "$data"
+done
 
 # Print the source ready for pandoc (see the header comment).
 prep() {
@@ -35,10 +47,19 @@ prep() {
 for row in "${ESSAYS[@]}"; do
     IFS='|' read -r src dir title kicker desc shift <<< "$row"
     mkdir -p "docs/$dir"
+    # settings for the page (e.g. its theme) may sit beside the source in a .yaml
+    meta=()
+    if [ -f "${src%.md}.yaml" ]; then meta=(--metadata-file="${src%.md}.yaml"); fi
     prep "$src" | pandoc -f markdown -t html5 --template pages/template.html \
+        ${meta[@]+"${meta[@]}"} \
         --shift-heading-level-by="${shift:--1}" \
         -M pagetitle="$title" -M kicker="$kicker" -M description="$desc" \
         -M source="$REPO/$src" -o "docs/$dir/index.html"
+    # pictures sit in graphics/ beside the source
+    if [ -d "$(dirname "$src")/graphics" ]; then
+        rm -rf "docs/$dir/graphics"
+        cp -R "$(dirname "$src")/graphics" "docs/$dir/graphics"
+    fi
     echo "built docs/$dir/index.html"
 done
 # docs/index.html: a contents page listing every essay
@@ -79,4 +100,8 @@ HTML
 HTML
 } > docs/index.html
 cp pages/style.css docs/style.css
+# page themes an essay can add with "css: <name>.css", and their pictures
+cp pages/illuminated.css docs/illuminated.css
+rm -rf docs/illuminated
+cp -R pages/illuminated docs/illuminated
 touch docs/.nojekyll

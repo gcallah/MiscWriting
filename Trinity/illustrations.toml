@@ -1,0 +1,264 @@
+# Pictures for the illustrated version of TrinitarianMeditation.md, published on
+# GitHub Pages at https://gcallah.github.io/MiscWriting/Trinity/
+#
+# TrinitarianMeditation.md stays plain, for submission. `make pages` (also run by
+# `make github`) calls bin/illustrate.py, which reads it with this file and
+# writes TrinitarianMeditationIllustrated.md, then builds docs/Trinity/ from that.
+#
+# Each [[figure]] is placed by its `anchor`, a phrase copied from the essay: it
+# goes after the paragraph containing the phrase (or before it, with
+# where = "before"). Line breaks inside the phrase don't matter.
+#
+# `line` is the essay line the figure follows. Don't maintain it by hand: every
+# build re-finds the anchors and rewrites the line numbers here. To add a
+# figure, you may give a `line` and no anchor: the build copies the start of
+# that paragraph into a new `anchor`. If you edit an anchored phrase out of the
+# essay, the build stops and names the figure; copy in a new phrase.
+#
+# layout: "wide" (66% of the column, centred), "center" (centred, at most 66%
+#         wide, 50% for tall pictures, and 60% of the window high), or
+#         "left" / "right" (floats beside the following text: 38% of the
+#         column, 30% for tall pictures).
+# width = "36%" sets a figure's own width (at most 66%).
+# diagram = true puts the picture on a light card (for line drawings).
+# Pictures live in graphics/; captions and credits are markdown.
+
+source = "TrinitarianMeditation.md"
+output = "TrinitarianMeditationIllustrated.md"
+
+[front]
+css = "illuminated.css"
+colophon = """Background: carpet page from the Book of Kells (folio 33r, c. 800),
+Trinity College Dublin, via
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KellsFol033rCarpetPage.jpg),
+public domain."""
+
+[[figure]]
+line = 4
+where = "before"
+anchor = "The idea of the Trinity, while central to Christianity"
+file = "graphics/rublev-trinity.jpg"
+layout = "right"
+width = "36%"
+alt = """An icon of three winged angels seated around a table that bears a chalice,
+with a house, a tree and a mountain behind them."""
+caption = """Andrei Rublev, *The Trinity*, early fifteenth century. The three angels
+who visited Abraham (Genesis 18) became a traditional image of the Trinity.
+Tretyakov Gallery, Moscow."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Andrey_Rublev_-_%D0%A1%D0%B2._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_-_Google_Art_Project.jpg),
+public domain."""
+
+[[figure]]
+line = 13
+anchor = "what Thomas Jefferson derided as"
+file = "graphics/shield-of-the-trinity.svg"
+layout = "left"
+diagram = true
+alt = """A triangular diagram: the words Father, Son and Holy Spirit at the corners
+are joined to one another by lines marked "is not", and to the word God at
+the centre by lines marked "is"."""
+caption = """The *Scutum Fidei*, or Shield of the Trinity, a medieval diagram: each
+Person is God, and no Person is either of the others."""
+credit = """Drawing by AnonMoos,
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shield-Trinity-Scutum-Fidei-English.svg),
+public domain."""
+
+[[figure]]
+line = 56
+anchor = "St Anselm describes this as the raising of the mind"
+file = "graphics/anselm-meditations.jpg"
+layout = "left"
+alt = """A manuscript page: two haloed figures seated beneath an arcade, one holding
+keys, beside a decorated initial S and lines of Latin text."""
+caption = """The opening of Anselm's prayer to St Peter, from a twelfth-century English
+manuscript of his *Prayers and Meditations*."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:12th-century_painters_-_Meditations_of_St_Anselm_-_WGA15732.jpg),
+public domain."""
+
+[[figure]]
+line = 102
+anchor = "the apophatic method can be a doorway to the cataphatic way"
+file = "graphics/god-the-geometer.jpg"
+layout = "right"
+alt = """A medieval miniature of God, haloed and robed, bending over a disc that holds
+the unformed world and measuring it with a large pair of compasses."""
+caption = """God as architect of creation, from the frontispiece of a French *Bible
+moralisée*, c. 1220–1230: "the invisible things of him ... are clearly seen,
+being understood by the things that are made." Austrian National Library,
+Vienna."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:God_the_Geometer.jpg),
+public domain."""
+
+[[figure]]
+line = 129
+anchor = "Augustine, in fact, offers no fewer than three analogies"
+file = "graphics/garofalo-vision-of-augustine.jpg"
+layout = "wide"
+alt = """Augustine, in a bishop's robes, writes at the seashore while a small child
+pours water into a hole in the sand; the Virgin and Child appear in the
+clouds above, among angels."""
+caption = """Garofalo, *The Vision of Saint Augustine*, c. 1520. In a medieval legend,
+Augustine, walking by the sea while pondering the Trinity, met a child
+trying to empty the sea into a hole with a shell: no harder a task, the
+child said, than his own. National Gallery, London."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Benvenuto_Tisi_da_Garofalo_(c.1481-1559)_-_Saint_Augustine_with_the_Holy_Family_and_Saint_Catherine_of_Alexandria_(%27The_Vision_of_Saint_Augustine%27)_-_NG81_-_National_Gallery.jpg),
+public domain."""
+
+[[figure]]
+line = 129
+anchor = "Augustine, in fact, offers no fewer than three analogies"
+file = "graphics/crivelli-aquinas.jpg"
+layout = "left"
+alt = """Thomas Aquinas in a Dominican habit, with a gold halo and a radiant sun on
+his breast, holding a model of a church and an open book."""
+caption = """Carlo Crivelli, *Saint Thomas Aquinas*, 1476, a panel of an altarpiece
+for San Domenico, Ascoli Piceno. National Gallery, London."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Saint_Thomas_Aquinas_(Crivelli,_15th-century).jpg),
+public domain."""
+
+[[figure]]
+line = 150
+where = "before"
+anchor = "The English novelist, translator, and theologian Dorothy Sayers"
+file = "graphics/vermeer-art-of-painting.jpg"
+layout = "center"
+width = "50%"
+alt = """A painter, seen from behind, sits at his easel painting a young woman who
+poses as the muse of history with a trumpet and a book, beside a window and
+a large wall map."""
+caption = """Johannes Vermeer, *The Art of Painting*, c. 1666–1668. Kunsthistorisches
+Museum, Vienna."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg),
+public domain."""
+
+[[figure]]
+line = 150
+where = "before"
+anchor = "The English novelist, translator, and theologian Dorothy Sayers"
+file = "graphics/masaccio-trinity.jpg"
+layout = "right"
+alt = """A fresco of God the Father standing behind the crucified Christ and holding
+up the cross, with a white dove between their heads, under a painted
+coffered vault; Mary and John stand at either side."""
+caption = """Masaccio, *The Holy Trinity*, c. 1426–1428: the Father upholds the cross
+of the Son, with the dove of the Spirit between them. Santa Maria Novella,
+Florence."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Masaccio_-_Trinity_-_Santa_Maria_Novella.jpg),
+public domain."""
+
+[[figure]]
+line = 194
+anchor = "An algorithm is a series of precisely and formally specified steps"
+file = "graphics/al-khwarizmi-algebra.jpg"
+layout = "wide"
+alt = """Two facing pages of an Arabic manuscript, each with a small geometrical
+diagram near the foot of the page."""
+caption = """Pages from a manuscript of al-Khwarizmi's ninth-century *Algebra*, with
+diagrams for solving quadratic equations. The word "algorithm" comes from
+the Latin form of his name. Bodleian Library, Oxford, MS. Huntington 214."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bodleian_MS._Huntington_214_roll332_frame36.jpg),
+public domain."""
+
+[[figure]]
+line = 194
+anchor = "An algorithm is a series of precisely and formally specified steps"
+file = "graphics/strozzi-eratosthenes.jpg"
+layout = "right"
+alt = """An old, white-bearded scholar points to a passage in a large book for a
+young man, who rests his hand on a globe."""
+caption = """Bernardo Strozzi, *Eratosthenes Teaching in Alexandria*, 1635. Montreal
+Museum of Fine Arts."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eratosthenes_Teaching_in_Alexandria_(Bernardo_Strozzi,_Montreal).jpg),
+public domain."""
+
+[[figure]]
+line = 207
+anchor = "That led him to ask"
+file = "graphics/sieve-three-implementations.svg"
+layout = "wide"
+diagram = true
+alt = """The Sieve of Eratosthenes three ways: described in five steps in words;
+carried out on paper, with the numbers 2 to 50 in a grid, the composites
+struck out and the primes circled; and written as a Python function."""
+caption = """Three implementations of one algorithm, the Sieve of Eratosthenes: in
+words, on paper, and in Python."""
+credit = "Diagram drawn for this essay."
+
+[[figure]]
+line = 207
+anchor = "That led him to ask"
+file = "graphics/raphael-plato-aristotle.jpg"
+layout = "right"
+alt = """Two robed philosophers walking side by side: the older, white-bearded one
+points upward; the younger holds his hand out flat, palm down."""
+caption = """Plato, pointing to the heavens, and Aristotle, gesturing to the earth:
+detail of Raphael's *School of Athens*, 1509–1511. Apostolic Palace,
+Vatican."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sanzio_01_Plato_Aristotle.jpg),
+public domain."""
+
+[[figure]]
+line = 228
+anchor = "does not mean there are as many Sons as there are entities in creation"
+file = "graphics/nicaea-icon.jpg"
+layout = "center"
+width = "40%"
+alt = """An icon of a crowned emperor among haloed bishops, who together hold a long
+scroll written in Greek."""
+caption = """Icon of the First Council of Nicaea (325): the Emperor Constantine and the
+bishops hold the Creed, which confesses the Son "begotten, not made, of one
+being with the Father"."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nicaea_icon.jpg),
+public domain."""
+
+[[figure]]
+line = 238
+anchor = "begotten, not made, by it"
+file = "graphics/sinai-pantocrator.jpg"
+layout = "right"
+alt = """An icon of Christ, bearded, holding a jewelled book of the Gospels and
+raising his right hand in blessing."""
+caption = """Christ Pantocrator, encaustic icon, sixth century. Saint Catherine's
+Monastery, Sinai."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spas_vsederzhitel_sinay.jpg),
+public domain."""
+
+[[figure]]
+line = 258
+anchor = "the unlikeness is greater than the likeness"
+file = "graphics/piero-baptism.jpg"
+layout = "center"
+alt = """John the Baptist pours water on the head of Christ, who stands in a stream
+with his hands joined in prayer; a white dove hovers above him, and three
+angels stand beside a tree."""
+caption = """Piero della Francesca, *The Baptism of Christ*, 1450s: the Spirit descends
+as a dove (Mark 1:10–11). National Gallery, London."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_-_Battesimo_di_Cristo_(National_Gallery,_London).jpg),
+public domain."""
+
+[[figure]]
+line = 267
+anchor = "the fairly modern idea of an algorithm"
+file = "graphics/lovelace-note-g.jpg"
+layout = "wide"
+alt = """A large printed table with numbered rows of operations and columns for the
+variables they act on and the results."""
+caption = """Ada Lovelace's table of the steps by which Charles Babbage's Analytical
+Engine would compute the Bernoulli numbers, from her Note G to Menabrea's
+*Sketch of the Analytical Engine* (1843), often called the first published
+computer program."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diagram_for_the_computation_of_Bernoulli_numbers.jpg),
+public domain."""
+
+[[figure]]
+line = 271
+anchor = "The Logos is complete in eternity"
+file = "graphics/kells-in-principio-292r.jpg"
+layout = "center"
+alt = """A densely decorated manuscript page in red, gold and blue: a huge interlaced
+initial, a seated figure at the top, and a few large Latin letters."""
+caption = """*In principio erat verbum*, "In the beginning was the Word" (John 1:1): the
+opening of John's Gospel in the Book of Kells, c. 800, folio 292r. Trinity
+College Dublin."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KellsFol292rIncipJohn.jpg),
+public domain."""

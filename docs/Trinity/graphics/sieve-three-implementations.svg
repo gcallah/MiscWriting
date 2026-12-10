@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-labelledby="t">
+<title id="t">The Sieve of Eratosthenes implemented three ways: described in words, carried out on paper for the numbers 2 to 50, and written in Python</title>
+<rect width="1000" height="430" rx="10" fill="#fbf8f0"/>
+<text x="160.0" y="38" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="22" fill="#7a1f1f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">In words</text>
+<line x1="45" y1="50" x2="275" y2="50" stroke="#a8842c" stroke-width="1"/>
+<text x="457.5" y="38" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="22" fill="#7a1f1f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">On paper</text>
+<line x1="345" y1="50" x2="570" y2="50" stroke="#a8842c" stroke-width="1"/>
+<text x="797.5" y="38" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="22" fill="#7a1f1f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">In Python</text>
+<line x1="640" y1="50" x2="955" y2="50" stroke="#a8842c" stroke-width="1"/>
+<line x1="305" y1="25" x2="305" y2="405" stroke="#d6ccb3" stroke-width="1"/>
+<line x1="600" y1="25" x2="600" y2="405" stroke="#d6ccb3" stroke-width="1"/>
+<text x="28" y="84" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16.5" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">Write down the numbers from 2</text>
+<text x="28" y="106" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16.5" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">up to the limit.</text>
+<text x="28" y="128" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16.5" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre"></text>
+<text x="28" y="150" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16.5" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">Take the first number not yet</text>
+<text x="28" y="172" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16.5" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">crossed out: it is prime.</text>
+<text x="28" y="194" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16.5" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre"></text>
+<text x="28" y="216" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16.5" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">Cross out every multiple of it,</text>
+<text x="28" y="238" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16.5" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">starting from its square.</text>
+<text x="28" y="260" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16.5" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre"></text>
+<text x="28" y="282" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16.5" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">Repeat until the square of the</text>
+<text x="28" y="304" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16.5" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">next prime exceeds the limit.</text>
+<text x="28" y="326" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16.5" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre"></text>
+<text x="28" y="348" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16.5" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">Whatever remains is prime.</text>
+<circle cx="346.5" cy="89.5" r="14" fill="none" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="346.5" y="95.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve" style="white-space:pre">2</text>
+<circle cx="383.5" cy="89.5" r="14" fill="none" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="383.5" y="95.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve" style="white-space:pre">3</text>
+<text x="420.5" y="95.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">4</text>
+<line x1="408.5" y1="98.5" x2="432.5" y2="80.5" stroke="#a8842c" stroke-width="1.6"/>
+<circle cx="457.5" cy="89.5" r="14" fill="none" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="457.5" y="95.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve" style="white-space:pre">5</text>
+<text x="494.5" y="95.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">6</text>
+<line x1="482.5" y1="98.5" x2="506.5" y2="80.5" stroke="#a8842c" stroke-width="1.6"/>
+<circle cx="531.5" cy="89.5" r="14" fill="none" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="531.5" y="95.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve" style="white-space:pre">7</text>
+<text x="568.5" y="95.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">8</text>
+<line x1="556.5" y1="98.5" x2="580.5" y2="80.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="346.5" y="132.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">9</text>
+<line x1="334.5" y1="135.5" x2="358.5" y2="117.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="383.5" y="132.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">10</text>
+<line x1="371.5" y1="135.5" x2="395.5" y2="117.5" stroke="#a8842c" stroke-width="1.6"/>
+<circle cx="420.5" cy="126.5" r="14" fill="none" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="420.5" y="132.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve" style="white-space:pre">11</text>
+<text x="457.5" y="132.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">12</text>
+<line x1="445.5" y1="135.5" x2="469.5" y2="117.5" stroke="#a8842c" stroke-width="1.6"/>
+<circle cx="494.5" cy="126.5" r="14" fill="none" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="494.5" y="132.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve" style="white-space:pre">13</text>
+<text x="531.5" y="132.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">14</text>
+<line x1="519.5" y1="135.5" x2="543.5" y2="117.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="568.5" y="132.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">15</text>
+<line x1="556.5" y1="135.5" x2="580.5" y2="117.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="346.5" y="169.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">16</text>
+<line x1="334.5" y1="172.5" x2="358.5" y2="154.5" stroke="#a8842c" stroke-width="1.6"/>
+<circle cx="383.5" cy="163.5" r="14" fill="none" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="383.5" y="169.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve" style="white-space:pre">17</text>
+<text x="420.5" y="169.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">18</text>
+<line x1="408.5" y1="172.5" x2="432.5" y2="154.5" stroke="#a8842c" stroke-width="1.6"/>
+<circle cx="457.5" cy="163.5" r="14" fill="none" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="457.5" y="169.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve" style="white-space:pre">19</text>
+<text x="494.5" y="169.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">20</text>
+<line x1="482.5" y1="172.5" x2="506.5" y2="154.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="531.5" y="169.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">21</text>
+<line x1="519.5" y1="172.5" x2="543.5" y2="154.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="568.5" y="169.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">22</text>
+<line x1="556.5" y1="172.5" x2="580.5" y2="154.5" stroke="#a8842c" stroke-width="1.6"/>
+<circle cx="346.5" cy="200.5" r="14" fill="none" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="346.5" y="206.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve" style="white-space:pre">23</text>
+<text x="383.5" y="206.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">24</text>
+<line x1="371.5" y1="209.5" x2="395.5" y2="191.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="420.5" y="206.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">25</text>
+<line x1="408.5" y1="209.5" x2="432.5" y2="191.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="457.5" y="206.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">26</text>
+<line x1="445.5" y1="209.5" x2="469.5" y2="191.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="494.5" y="206.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">27</text>
+<line x1="482.5" y1="209.5" x2="506.5" y2="191.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="531.5" y="206.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">28</text>
+<line x1="519.5" y1="209.5" x2="543.5" y2="191.5" stroke="#a8842c" stroke-width="1.6"/>
+<circle cx="568.5" cy="200.5" r="14" fill="none" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="568.5" y="206.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve" style="white-space:pre">29</text>
+<text x="346.5" y="243.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">30</text>
+<line x1="334.5" y1="246.5" x2="358.5" y2="228.5" stroke="#a8842c" stroke-width="1.6"/>
+<circle cx="383.5" cy="237.5" r="14" fill="none" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="383.5" y="243.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve" style="white-space:pre">31</text>
+<text x="420.5" y="243.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">32</text>
+<line x1="408.5" y1="246.5" x2="432.5" y2="228.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="457.5" y="243.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">33</text>
+<line x1="445.5" y1="246.5" x2="469.5" y2="228.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="494.5" y="243.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">34</text>
+<line x1="482.5" y1="246.5" x2="506.5" y2="228.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="531.5" y="243.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">35</text>
+<line x1="519.5" y1="246.5" x2="543.5" y2="228.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="568.5" y="243.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">36</text>
+<line x1="556.5" y1="246.5" x2="580.5" y2="228.5" stroke="#a8842c" stroke-width="1.6"/>
+<circle cx="346.5" cy="274.5" r="14" fill="none" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="346.5" y="280.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve" style="white-space:pre">37</text>
+<text x="383.5" y="280.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">38</text>
+<line x1="371.5" y1="283.5" x2="395.5" y2="265.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="420.5" y="280.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">39</text>
+<line x1="408.5" y1="283.5" x2="432.5" y2="265.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="457.5" y="280.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">40</text>
+<line x1="445.5" y1="283.5" x2="469.5" y2="265.5" stroke="#a8842c" stroke-width="1.6"/>
+<circle cx="494.5" cy="274.5" r="14" fill="none" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="494.5" y="280.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve" style="white-space:pre">41</text>
+<text x="531.5" y="280.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">42</text>
+<line x1="519.5" y1="283.5" x2="543.5" y2="265.5" stroke="#a8842c" stroke-width="1.6"/>
+<circle cx="568.5" cy="274.5" r="14" fill="none" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="568.5" y="280.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve" style="white-space:pre">43</text>
+<text x="346.5" y="317.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">44</text>
+<line x1="334.5" y1="320.5" x2="358.5" y2="302.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="383.5" y="317.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">45</text>
+<line x1="371.5" y1="320.5" x2="395.5" y2="302.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="420.5" y="317.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">46</text>
+<line x1="408.5" y1="320.5" x2="432.5" y2="302.5" stroke="#a8842c" stroke-width="1.6"/>
+<circle cx="457.5" cy="311.5" r="14" fill="none" stroke="#7a1f1f" stroke-width="1.6"/>
+<text x="457.5" y="317.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve" style="white-space:pre">47</text>
+<text x="494.5" y="317.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">48</text>
+<line x1="482.5" y1="320.5" x2="506.5" y2="302.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="531.5" y="317.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">49</text>
+<line x1="519.5" y1="320.5" x2="543.5" y2="302.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="568.5" y="317.5" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="16" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">50</text>
+<line x1="556.5" y1="320.5" x2="580.5" y2="302.5" stroke="#a8842c" stroke-width="1.6"/>
+<text x="457.5" y="359" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="15" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="italic" xml:space="preserve" style="white-space:pre">the primes up to 50 remain</text>
+<rect x="622" y="68" width="362" height="312" rx="6" fill="#f1ebdc"/>
+<text x="636" y="96" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">def sieve(limit):</text>
+<text x="636" y="120" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">    is_prime = [True] * (limit + 1)</text>
+<text x="636" y="144" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">    is_prime[0:2] = [False, False]</text>
+<text x="636" y="168" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">    n = 2</text>
+<text x="636" y="192" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">    while n * n &lt;= limit:</text>
+<text x="636" y="216" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">        if is_prime[n]:</text>
+<text x="636" y="240" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">            for m in range(n * n,</text>
+<text x="636" y="264" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">                           limit + 1, n):</text>
+<text x="636" y="288" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">                is_prime[m] = False</text>
+<text x="636" y="312" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">        n += 1</text>
+<text x="636" y="336" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">    return [n for n in range(limit + 1)</text>
+<text x="636" y="360" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#22201c" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" style="white-space:pre">            if is_prime[n]]</text>
+<text x="803" y="396" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="15" fill="#5c564b" text-anchor="middle" font-weight="normal" font-style="italic" xml:space="preserve" style="white-space:pre">sieve(50) → [2, 3, 5, 7, … 47]</text>
+</svg>

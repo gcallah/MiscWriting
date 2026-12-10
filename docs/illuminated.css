@@ -1,0 +1,165 @@
+/*
+ * "Illuminated" theme: a vellum page laid on a carpet page from the Book of
+ * Kells, with uncial headings, painted initials and gilt-framed pictures.
+ * An essay opts in with `css: illuminated.css` in its YAML. It loads after
+ * style.css and overrides its colours (in both light and dark mode: vellum
+ * is always light). Pictures for the theme live in illuminated/.
+ */
+@import url("https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap");
+
+:root {
+    color-scheme: light;
+    --paper: #f5ebd0;          /* vellum */
+    --paper-deep: #e8d5a6;     /* its darkened edges */
+    --paper-edge: #23160b;
+    --ink: #2b1d12;            /* iron-gall brown-black */
+    --ink-soft: #5e4a35;
+    --accent: #a3301f;         /* vermilion */
+    --gold: #b88a2a;           /* orpiment and gilding */
+    --lapis: #26457a;
+    --rule: #cdb98a;
+    --quote-bg: rgba(163, 48, 31, 0.05);
+    --uncial: "Uncial Antiqua", "EB Garamond", Georgia, serif;
+    --float: 38%;
+}
+
+html {
+    background: var(--paper-edge) url("illuminated/kells-carpet-page.jpg") center / cover fixed;
+    background-image:
+        linear-gradient(rgba(25, 14, 6, 0.35), rgba(25, 14, 6, 0.35)),
+        url("illuminated/kells-carpet-page.jpg");
+}
+
+body {
+    margin: 2.5rem auto;
+    min-height: auto;
+    background: radial-gradient(ellipse at 50% 35%, #f9f1dc 0%, var(--paper) 55%, var(--paper-deep) 100%);
+    box-shadow:
+        0 0 0 2px var(--gold),
+        0 0 0 6px var(--paper),
+        0 0 0 7px var(--accent),
+        0 12px 48px rgba(0, 0, 0, 0.65);
+}
+
+a { color: var(--accent); }
+
+/* the header: uncial title, a roundel from the Kells carpet page above it */
+.masthead { border-bottom: 2px solid var(--gold); }
+.masthead::before {
+    content: "";
+    display: block;
+    width: 4.2rem;
+    height: 4.2rem;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+    background: url("illuminated/kells-roundel.jpg") center / cover;
+}
+.masthead .kicker { color: var(--lapis); }
+.masthead h1 {
+    font-family: var(--uncial);
+    font-weight: normal;
+    color: var(--accent);
+    font-size: clamp(1.8rem, 4.6vw, 2.6rem);
+    line-height: 1.25;
+}
+
+.essay h2 {
+    font-family: var(--uncial);
+    font-weight: normal;
+    color: var(--accent);
+    clear: both;
+}
+.essay h2::after {
+    content: "";
+    width: 1.7rem;
+    height: 1.7rem;
+    margin: 0.5rem auto 0;
+    border-radius: 50%;
+    border: 1px solid var(--gold);
+    background: url("illuminated/kells-roundel.jpg") center / cover;
+}
+
+/* painted initials: the essay's first paragraph and each section's first,
+   drawn in lapis on a field of red dots, as in the Lindisfarne Gospels */
+.essay > p:first-of-type::first-letter,
+.essay h2:not(#bibliography) + p::first-letter,
+.essay h2 + figure + p::first-letter,
+.essay h2 + figure + figure + p::first-letter {
+    float: left;
+    font-family: var(--uncial);
+    font-size: 3.5em;
+    line-height: 0.9;
+    padding: 0.12em 0.16em 0.04em;
+    margin: 0.08em 0.6rem 0 0;
+    color: var(--lapis);
+    text-shadow: 1px 1px 0 var(--gold);
+    border: 2px solid var(--gold);
+    background:
+        radial-gradient(circle, var(--accent) 1.1px, transparent 1.6px) 0 0 / 7px 7px,
+        #f9f0d8;
+}
+
+.essay blockquote { border-left-color: var(--accent); }
+
+/* pictures, framed in gold and vermilion like miniatures */
+.essay figure.illustration { margin: 2rem 0; }
+.essay .illustration img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border: 3px solid var(--gold);
+    outline: 1px solid var(--accent);
+    outline-offset: 3px;
+    box-shadow: 0 4px 14px rgba(43, 29, 18, 0.35);
+    background: #fbf6e6;
+}
+.essay .illustration.diagram img { padding: 0.5rem; }
+.essay .illustration figcaption {
+    margin-top: 0.8rem;
+    font-size: 0.82em;
+    line-height: 1.45;
+    font-style: italic;
+    color: var(--ink-soft);
+    text-align: center;
+}
+.essay .illustration figcaption p { margin: 0; hyphens: manual; }
+.essay .illustration figcaption em { font-style: normal; }
+.essay .illustration .credit { font-style: normal; font-size: 0.9em; }
+.essay .illustration > a { display: block; }
+
+/* no picture wider than 66% of the column; a figure's own width (from the
+   data file) may make it narrower */
+.essay .illustration.wide,
+.essay .illustration.center { clear: both; margin-left: auto; margin-right: auto; }
+.essay .illustration.wide { width: var(--fig-width, 66%); }
+.essay .illustration.center { max-width: var(--fig-width, 66%); }
+.essay .illustration.center.portrait { max-width: var(--fig-width, 50%); }
+.essay .illustration.center img { width: auto; max-width: 100%; max-height: 60vh; }
+
+.essay .illustration.left,
+.essay .illustration.right { width: var(--fig-width, var(--float)); clear: both; margin-top: 0.4rem; margin-bottom: 1rem; }
+.essay .illustration.portrait { --float: 30%; }
+.essay .illustration.left { float: left; margin-right: 1.6rem; }
+.essay .illustration.right { float: right; margin-left: 1.6rem; }
+.essay .illustration.left figcaption,
+.essay .illustration.right figcaption { text-align: left; }
+
+.essay .footnotes { clear: both; }
+.essay .footnotes hr { border: none; border-top: 2px solid var(--gold); }
+
+.colophon { border-top: 2px solid var(--gold); }
+.colophon .credit { font-size: 0.8rem; }
+
+@media (max-width: 700px) {
+    body { margin: 0 auto; box-shadow: none; }
+    .essay .illustration.left,
+    .essay .illustration.right { float: none; width: auto; max-width: 66%; margin: 1.6rem auto; }
+    .essay .illustration.left img,
+    .essay .illustration.right img { width: auto; max-width: 100%; max-height: 70vh; }
+    .essay .illustration.left figcaption,
+    .essay .illustration.right figcaption { text-align: center; }
+    /* the opening picture mustn't fill a phone's first screen */
+    .essay > figure.illustration:first-child img { max-height: 35vh; }
+}
