@@ -40,20 +40,10 @@ None open.
         mind as His ideas (*De diversis quaestionibus* 83, q. 46). A clause
         saying that, with a citation to Λ.9, would carry the claim. Also, "the
         incarnate world of change" may make readers think of the Incarnation,
-        which the essay brings in at lines 241–246; "the material world of
+        which the essay brings in at lines 241–249; "the material world of
         change" avoids that.
 
--   **2. The Son conflated with the Incarnation** (lines 241–246). Lines
-    223–225 no longer say "that idea made flesh". They give the Son's role to
-    the idea's self-expression, which fits the eternally begotten Son. But lines
-    241–246 still map the form "fleshed out" in an implementation onto "the Word
-    made flesh" and John 14:6, which refer to the incarnate Christ. And the
-    implementations are now things made *through* the Son. One sentence
-    distinguishing the two would fix this: the self-expression corresponds to
-    the eternal Son (God's inner life), and our meeting the form in a concrete
-    implementation corresponds to the Incarnation (God revealed in history).
-
--   **3. Overclaims** (lines 74–80).
+-   **2. Overclaims** (lines 74–80).
 
     -   "Christian theology affirms…" analogia entis (lines 74–80) ignores Karl
         Barth's famous rejection of it as "the invention of Antichrist." A brief
@@ -77,7 +67,7 @@ None open.
             -   Thomas Joseph White, ed., *The Analogy of Being: Invention of
             the Antichrist or the Wisdom of God?* (Eerdmans, 2011).
 
--   **4. The via negativa passage and its sources** (lines 93–99).
+-   **3. The via negativa passage and its sources** (lines 93–99).
 
     -   The q.3 prologue (lines 96–99), quoted alone, makes Aquinas sound more
         apophatic than he is. In *ST* I q.13 a.2 he argues, against Maimonides,
@@ -108,13 +98,36 @@ None open.
     self-differentiating nature that was inherent in the idea all along" says it
     once. This is minor.
 
--   **The Lateran IV citation** (footnote 3, lines 345–347; bibliography,
-    lines 325–327). The quote comes from the Papal Encyclicals Online text,
+-   **The Lateran IV citation** (footnote 3, lines 348–350; bibliography,
+    lines 328–330). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
     add the volume and page, e.g. "(Tanner 1990, 1:…)".
 
 
 ## Fixed with qualifications
+
+-   **The Son conflated with the Incarnation** (lines 241–249; was weak
+    argument 2).
+
+    -   **Now:** after John 14:6 the paragraph adds "(Here, it is useful to
+        distinguish between the self-expression of the form, which is the
+        eternal Son, and the form in its concrete implementation, which
+        corresponds to the Incarnation.)" That keeps the eternal Son apart from
+        the incarnate Christ, to whom "the Word made flesh" and John 14:6 refer.
+
+    -   **Still open:**
+
+        -   "Which is the eternal Son" (lines 247–248) says the self-expression
+        *is* the Son. Elsewhere the essay says it is "analogous to the Son"
+        (lines 224–225), and the Holy Spirit paragraph ends by saying that the
+        idea, its self-expression and its execution "are not persons" (line
+        260). "Which corresponds to the eternal Son" would match "which
+        corresponds to the Incarnation" later in the same sentence.
+
+        -   A reader may object that an algorithm has "infinitely many"
+        implementations (line 204), but there was only one Incarnation. The
+        parenthetical at lines 225–229 answers the same worry about Sons, and a
+        clause could answer it here. This is minor.
 
 -   **Augustine** (lines 125–129; was weak argument 1).
 
@@ -122,11 +135,11 @@ None open.
         analogies: lover, beloved and love (Book VIII); mind, knowledge and love
         (Book IX); and memory, understanding and will (Book X). The book numbers
         are right. With Augustine beside Aquinas, the conclusion's "long
-        tradition" (lines 263–264) now has its classic precedent.
+        tradition" (lines 266–267) now has its classic precedent.
 
     -   **Still open:**
 
-        -   **The bibliography entry** (lines 280–281) has no place of
+        -   **The bibliography entry** (lines 283–284) has no place of
         publication and doesn't say the translation is old. Haddan's translation
         was first published by T&T Clark in Edinburgh in 1873, and W.G.T. Shedd
         revised it for the *Nicene and Post-Nicene Fathers* (1887). Adding
@@ -193,7 +206,7 @@ None open.
         now has the self-differentiation, but the Father sentence still borrows
         the "distinct gods" contrast. This is minor.
 
-        -   **Page numbers** (lines 15, 29; bibliography, lines 289–290). The
+        -   **Page numbers** (lines 15, 29; bibliography, lines 292–293). The
         essay now cites "(1984, p. 227)", but p. 227 is the page in the 1940
         Clarendon edition, and I haven't checked the 1984 reprint's pagination.
         Either cite the 1940 edition or confirm that the reprint's pages match.
@@ -206,7 +219,7 @@ None open.
 
     -   **Still open:**
 
-        -   The bibliography cites Founders Online (lines 307–308), but the
+        -   The bibliography cites Founders Online (lines 310–311), but the
         quote was checked only against the 1857 Washington edition, which tidied
         the manuscript.  Either cite Washington vol. 7, p. 210, or check the
         wording on Founders Online and add the URL.
@@ -251,7 +264,7 @@ None open.
         Sayers' or the authors'.  Check the 2004 edition, p. 28, and mark them,
         e.g. "(brackets in the original)".
 
--   **Related work to position against** (footnote 4, lines 350–353; was
+-   **Related work to position against** (footnote 4, lines 353–356; was
     section 5).
 
     -   **Now:** footnote 4 claims the analogy is new and cites Lethen 2022 and
@@ -265,7 +278,7 @@ None open.
         sharpen it.
 
         -   Poythress gives execution to the Son, where the essay gives it to
-        the Spirit (lines 248–259). That is worth a footnote.
+        the Spirit (lines 251–262). That is worth a footnote.
 
         -   **Correction to my earlier note on Haecker:** I said it "argues the
         opposite: that computational consistency collapses the Trinity." The
@@ -347,9 +360,9 @@ None open.
     it. "Typo pass" means it was fixed in `TrinitarianMeditation.md` on 29
     November 2026, "Second pass" on 30 November 2026, "Third pass", "Fourth
     pass" and "Fifth pass" on 1 December 2026, "Sixth pass" on 5 December 2026
-    (the Anselm and via negativa revision), and "Seventh pass", "Eighth pass"
-    and "Ninth pass" on 10 December 2026 (the Augustine, *what*/*who* and
-    Plato/Aristotle revisions).
+    (the Anselm and via negativa revision), and "Seventh pass" to "Tenth pass"
+    on 10 December 2026 (the Augustine, *what*/*who*, Plato/Aristotle and
+    Incarnation revisions).
 
     -   ¶1: "Janson 1988" → "Hanson 1988". *Typo pass.*
 
@@ -499,6 +512,10 @@ None open.
 
     -   Implementations ¶: "in the case of algorithm" → "in the case of an
         algorithm". *Ninth pass.*
+
+    -   Word made flesh ¶: "to distinguish self-expression of the form… and the
+        form" → "to distinguish between the self-expression of the form… and the
+        form". *Tenth pass.*
 
 -   **"Begotten, not made" is asserted, not earned** (was a weak argument).
     The paragraph now says the idea is not different from "its self-expression
