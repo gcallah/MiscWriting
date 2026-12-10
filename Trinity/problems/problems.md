@@ -60,11 +60,6 @@ None open.
     right after "analogies", so it seems to mean the analogies. "Which may open
     such readers to faithful assent" fixes it.
 
--   **"The idea" twice** (lines 240–241). "The self-differentiating nature of
-    the idea that was inherent in the idea all along" repeats "the idea". "The
-    self-differentiating nature that was inherent in the idea all along" says it
-    once. This is minor.
-
 -   **The Lateran IV citation** (footnote 3, lines 353–355; bibliography,
     lines 333–335). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
@@ -654,6 +649,10 @@ None open.
 
 -   **Eratosthenes** (was a smaller improvement). Now "attributed to
     Eratosthenes." (The earliest description is in Nicomachus, 2nd c. AD.)
+
+-   **"The idea" twice** (was a smaller improvement). "The self-differentiating
+    nature of the idea that was inherent in the idea all along" is now "the
+    self-differentiating nature that was inherent in the idea all along".
 
 -   **"Visual Basic"** (was a smaller improvement). The anecdote now uses
     Python.
