@@ -20,6 +20,8 @@
 #         "left" / "right" (floats beside the following text: 38% of the
 #         column, 30% for tall pictures).
 # width = "36%" sets a figure's own width (at most 66%).
+# omit = true sets a figure aside: it stays here (line kept up to date) but is
+# left out of the illustrated copy.
 # diagram = true marks a diagram or table: it is exempt from the 66% limit (a
 # wide one fills the column) and sits on a light card.
 # Pictures live in graphics/; captions and credits are markdown.
@@ -153,7 +155,25 @@ public domain."""
 [[figure]]
 line = 194
 anchor = "An algorithm is a series of precisely and formally specified steps"
+file = "graphics/long-division.svg"
+layout = "center"
+diagram = true
+width = "85%"
+alt = """A long division worked on squared paper: 9724 divided by 26 is 374. Under
+the dividend, 78 is subtracted from 97, the 2 is brought down to make 192,
+182 is subtracted, the 4 is brought down to make 104, and 104 is subtracted
+to leave 0. Notes beside each line explain the step."""
+caption = """Long division on paper: divide, multiply, subtract, bring down the next
+digit, and repeat."""
+credit = "Diagram drawn for this essay."  # by diagrams/long_division.py
+
+# Set aside for now (omit = true): kept here, and its line kept up to date,
+# but left out of the illustrated copy.
+[[figure]]
+line = 194
+anchor = "An algorithm is a series of precisely and formally specified steps"
 file = "graphics/al-khwarizmi-algebra.jpg"
+omit = true
 layout = "wide"
 alt = """Two facing pages of an Arabic manuscript, each with a small geometrical
 diagram near the foot of the page."""

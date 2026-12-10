@@ -16,6 +16,10 @@ leaving everything else there (comments included) alone. To add a figure you
 may give just a `line`: the script then copies the start of that paragraph
 into a new `anchor`.
 
+A figure with omit = true stays in the data file, its line still kept up to
+date, but is left out of the illustrated copy (and only warned about if its
+anchor goes missing): a way to set a picture aside for later.
+
 The plain essay is never written to. The run fails, naming the figure, if an
 anchor is missing or matches more than one paragraph, or would put a figure
 in the header, the bibliography or the footnotes: fix the data file then.
@@ -398,64 +402,72 @@ def main():
     errors, placed = [], []
     for n, (fig, chunk) in enumerate(zip(figs, chunks), 1):
         name = f"figure {n} ({fig.get('file', 'no file')})"
-        for key in ("file", "alt", "caption"):
-            if not fig.get(key):
-                errors.append(f"{name}: missing `{key}`")
-        fig.setdefault("layout", "center")
-        if fig["layout"] not in LAYOUTS:
-            errors.append(f"{name}: layout must be one of {', '.join(LAYOUTS)}")
-        width = fig.get("width")
-        limit = 100 if fig.get("diagram") else MAX_WIDTH  # diagrams are exempt
-        if width is not None and not (re.fullmatch(r"\d+(\.\d+)?%", str(width))
-                                      and 0 < float(str(width)[:-1]) <= limit):
-            errors.append(f'{name}: width must be a percentage of the column, at most {limit}%')
-        where = fig.get("where", "after")
-        if where not in ("after", "before"):
-            errors.append(f'{name}: where must be "after" or "before"')
-        anchor = norm(fig.get("anchor", ""))
-        if anchor:
-            hits = [b for b in body_blocks if anchor in texts[b]]
-            if len(hits) != 1:
-                old = fig.get("line")
-                was = f" (Before this change it followed line {old}.)" if isinstance(old, int) else ""
-                if not hits and any(anchor in norm(" ".join(lines[b[0] - 1:b[1]])) for b in blocks):
-                    errors.append(f"{name}: the anchor is outside the essay body "
-                                  "(header, bibliography or notes)")
-                elif not hits:
-                    errors.append(f"{name}: anchor not found; its paragraph was edited or "
-                                  f"removed, so copy a new anchor from the essay.{was}")
-                else:
-                    errors.append(f"{name}: anchor matches {len(hits)} paragraphs "
-                                  f"(lines {', '.join(str(b[0]) for b in hits)}); make it longer")
+        mark = len(errors)
+        try:
+            for key in ("file", "alt", "caption"):
+                if not fig.get(key):
+                    errors.append(f"{name}: missing `{key}`")
+            fig.setdefault("layout", "center")
+            if fig["layout"] not in LAYOUTS:
+                errors.append(f"{name}: layout must be one of {', '.join(LAYOUTS)}")
+            width = fig.get("width")
+            limit = 100 if fig.get("diagram") else MAX_WIDTH  # diagrams are exempt
+            if width is not None and not (re.fullmatch(r"\d+(\.\d+)?%", str(width))
+                                          and 0 < float(str(width)[:-1]) <= limit):
+                errors.append(f'{name}: width must be a percentage of the column, at most {limit}%')
+            where = fig.get("where", "after")
+            if where not in ("after", "before"):
+                errors.append(f'{name}: where must be "after" or "before"')
+            anchor = norm(fig.get("anchor", ""))
+            if anchor:
+                hits = [b for b in body_blocks if anchor in texts[b]]
+                if len(hits) != 1:
+                    old = fig.get("line")
+                    was = f" (Before this change it followed line {old}.)" if isinstance(old, int) else ""
+                    if not hits and any(anchor in norm(" ".join(lines[b[0] - 1:b[1]])) for b in blocks):
+                        errors.append(f"{name}: the anchor is outside the essay body "
+                                      "(header, bibliography or notes)")
+                    elif not hits:
+                        errors.append(f"{name}: anchor not found; its paragraph was edited or "
+                                      f"removed, so copy a new anchor from the essay.{was}")
+                    else:
+                        errors.append(f"{name}: anchor matches {len(hits)} paragraphs "
+                                      f"(lines {', '.join(str(b[0]) for b in hits)}); make it longer")
+                    continue
+                block = hits[0]
+            elif isinstance(fig.get("line"), int):
+                at = fig["line"] + (1 if where == "before" else 0)
+                found = [b for b in body_blocks if b[0] <= at <= b[1]]
+                if not found:
+                    errors.append(f"{name}: line {fig['line']} is not in a body paragraph")
+                    continue
+                block = found[0]
+                words = texts[block].split()
+                k = ANCHOR_WORDS
+                while k < len(words) and sum(" ".join(words[:k]) in texts[b] for b in body_blocks) > 1:
+                    k += 1
+                anchor = " ".join(words[:k])
+                chunk = set_key(chunk, "anchor", toml_str(anchor), after="line")
+            else:
+                errors.append(f"{name}: give an `anchor` (or a `line` to take one from)")
                 continue
-            block = hits[0]
-        elif isinstance(fig.get("line"), int):
-            at = fig["line"] + (1 if where == "before" else 0)
-            found = [b for b in body_blocks if b[0] <= at <= b[1]]
-            if not found:
-                errors.append(f"{name}: line {fig['line']} is not in a body paragraph")
+            line = block[1] if where == "after" else block[0] - 1
+            if fig.get("line") != line:
+                if isinstance(fig.get("line"), int):
+                    print(f"illustrate: {name}: line {fig['line']} -> {line}")
+                chunk = set_key(chunk, "line", str(line))
+            chunks[n - 1] = chunk
+            img = base / fig.get("file", "")
+            if fig.get("file") and not img.is_file():
+                errors.append(f"{name}: no such image {img}")
                 continue
-            block = found[0]
-            words = texts[block].split()
-            k = ANCHOR_WORDS
-            while k < len(words) and sum(" ".join(words[:k]) in texts[b] for b in body_blocks) > 1:
-                k += 1
-            anchor = " ".join(words[:k])
-            chunk = set_key(chunk, "anchor", toml_str(anchor), after="line")
-        else:
-            errors.append(f"{name}: give an `anchor` (or a `line` to take one from)")
-            continue
-        line = block[1] if where == "after" else block[0] - 1
-        if fig.get("line") != line:
-            if isinstance(fig.get("line"), int):
-                print(f"illustrate: {name}: line {fig['line']} -> {line}")
-            chunk = set_key(chunk, "line", str(line))
-        chunks[n - 1] = chunk
-        img = base / fig.get("file", "")
-        if fig.get("file") and not img.is_file():
-            errors.append(f"{name}: no such image {img}")
-            continue
-        placed.append((line, n, fig, img))
+            if not fig.get("omit"):
+                placed.append((line, n, fig, img))
+        finally:
+            if fig.get("omit") and len(errors) > mark:  # set aside: only warn
+                for problem in errors[mark:]:
+                    print(f"illustrate: warning: {problem} (omitted, so not an error)")
+                del errors[mark:]
     if errors:
         die("\n  ".join([f"{data_path}: {len(errors)} problem(s):"] + errors))
 

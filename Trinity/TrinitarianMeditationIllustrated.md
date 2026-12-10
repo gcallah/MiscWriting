@@ -267,11 +267,11 @@ division on paper. If you recall, we repeatedly divided the beginning of the
 dividend by the divisor, brought down the next digit, and repeated the process.
 (And of course we "executed" this algorithm on paper.)
 
-<figure class="illustration wide">
-<a href="graphics/al-khwarizmi-algebra.jpg"><img src="graphics/al-khwarizmi-algebra.jpg" alt="Two facing pages of an Arabic manuscript, each with a small geometrical diagram near the foot of the page." width="1000" height="722" loading="lazy"></a>
+<figure class="illustration center diagram" style="--fig-width: 85%">
+<a href="graphics/long-division.svg"><img src="graphics/long-division.svg" alt="A long division worked on squared paper: 9724 divided by 26 is 374. Under the dividend, 78 is subtracted from 97, the 2 is brought down to make 192, 182 is subtracted, the 4 is brought down to make 104, and 104 is subtracted to leave 0. Notes beside each line explain the step." width="640" height="318" loading="lazy"></a>
 <figcaption>
 
-Pages from a manuscript of al-Khwarizmi's ninth-century *Algebra*, with diagrams for solving quadratic equations. The word "algorithm" comes from the Latin form of his name. Bodleian Library, Oxford, MS. Huntington 214. <span class="credit">[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bodleian_MS._Huntington_214_roll332_frame36.jpg), public domain.</span>
+Long division on paper: divide, multiply, subtract, bring down the next digit, and repeat. <span class="credit">Diagram drawn for this essay.</span>
 
 </figcaption>
 </figure>

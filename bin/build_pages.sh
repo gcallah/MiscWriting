@@ -5,12 +5,11 @@
 # A source with YAML front matter supplies title and author there. A source
 # that instead opens with "# Title" and an author line has the title moved
 # and the author line into the page header as its byline (with Gene's name
-# linked home); footnotes on the authors' names still work there.
+# linked home, and Joel Duwai's to his ResearchGate profile); footnotes on the
+# authors' names still work there.
 # Run from anywhere: `make pages`.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-
-REPO=https://github.com/gcallah/MiscWriting/blob/main
 
 ESSAYS=(
 "Semiotics/Literary/GenesisOfDuality7.md|GenesisOfDuality|The Genesis of Duality in Milton's Paradise Lost|An essay in semiotics|A semiotic reading of the Fall in Paradise Lost, through Eco, Jung and Buddhist psychology."
@@ -35,6 +34,7 @@ prep() {
         awk 'NR == 1 { title = substr($0, 3); next }
              !done && /^Gene Callahan/ {
                  sub(/^Gene Callahan/, "[Gene Callahan](https://gcallah.github.io/)")
+                 sub(/Joel Duwai/, "[Joel Duwai](https://www.researchgate.net/profile/Joel-Duwai-2)")
                  gsub(/"/, "\\\"")
                  print "---"; print "title: \"" title "\""
                  print "byline: \"" $0 "\""; print "---"; done = 1; next }
@@ -54,7 +54,7 @@ for row in "${ESSAYS[@]}"; do
         ${meta[@]+"${meta[@]}"} \
         --shift-heading-level-by="${shift:--1}" \
         -M pagetitle="$title" -M kicker="$kicker" -M description="$desc" \
-        -M source="$REPO/$src" -o "docs/$dir/index.html"
+        -o "docs/$dir/index.html"
     # pictures sit in graphics/ beside the source
     if [ -d "$(dirname "$src")/graphics" ]; then
         rm -rf "docs/$dir/graphics"
