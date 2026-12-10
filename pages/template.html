@@ -17,7 +17,11 @@
 <header class="masthead">
   <p class="kicker">$kicker$</p>
   <h1>$title$</h1>
+$if(byline)$
+  <p class="byline">by $byline$</p>
+$elseif(author)$
   <p class="byline">by <a href="https://gcallah.github.io/">$author$</a></p>
+$endif$
 </header>
 <main class="essay">
 $body$
