@@ -38,10 +38,9 @@ None open.
         than in a separate realm, nothing of the world's intelligible order is
         left in God's thought. Augustine, by contrast, put the forms in God's
         mind as His ideas (*De diversis quaestionibus* 83, q. 46). A clause
-        saying that, with a citation to Λ.9, would carry the claim. Also, "the
-        incarnate world of change" may make readers think of the Incarnation,
-        which the essay brings in at lines 242–250; "the material world of
-        change" avoids that.
+        saying that, with a citation to Λ.9, would carry the claim. Also, a
+        minor point: "the transitory world of the worldly phenomena" (line 217)
+        says "world" twice; "the transitory world of phenomena" says it once.
 
 -   **2. The via negativa passage and its sources** (lines 92–93).
 
@@ -355,9 +354,9 @@ None open.
     it. "Typo pass" means it was fixed in `TrinitarianMeditation.md` on 29
     November 2026, "Second pass" on 30 November 2026, "Third pass", "Fourth
     pass" and "Fifth pass" on 1 December 2026, "Sixth pass" on 5 December 2026
-    (the Anselm and via negativa revision), and "Seventh pass" to "Twelfth
+    (the Anselm and via negativa revision), and "Seventh pass" to "Thirteenth
     pass" on 10 December 2026 (the Augustine, *what*/*who*, Plato/Aristotle,
-    Incarnation, Barth and Aquinas revisions).
+    Incarnation, Barth, Aquinas and second Aristotle revisions).
 
     -   ¶1: "Janson 1988" → "Hanson 1988". *Typo pass.*
 
@@ -525,6 +524,9 @@ None open.
         though, Aquinas holds…". "a.2) The Trinity" → "a.2.) The Trinity", since
         the parenthesis is a sentence of its own. *Twelfth pass.*
 
+    -   Aristotle sentence: "the wordly phenomena" → "the worldly phenomena".
+        *Thirteenth pass.*
+
 -   **"Begotten, not made" is asserted, not earned** (was a weak argument).
     The paragraph now says the idea is not different from "its self-expression
     (analogous to the Son), through which the many implementations are made",
@@ -587,6 +589,11 @@ None open.
     the evil demiurge, but the essay has always said that Plato's view "tended
     to lead to" Gnostic ideas such as the evil demiurge, not that the demiurge
     was Plato's.
+
+-   **"The incarnate world of change"** (was under weak argument 1,
+    Aristotle). It could make readers think of the Incarnation, which the essay
+    brings in later. It is now "the transitory world of the worldly
+    phenomena".
 
 -   **Aquinas made to sound more apophatic than he is** (was under weak
     argument 2, the via negativa). The q.3 prologue was quoted alone. After
