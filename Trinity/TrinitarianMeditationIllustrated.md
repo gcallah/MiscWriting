@@ -87,7 +87,7 @@ The opening of Anselm's prayer to St Peter, from a twelfth-century English manus
 And for those who lack faith, it is useful to adopt the *intellectus quaerens
 fidem* (intelligence seeking faith) approach. In this inversion of Anselm's
 *fides quaerens intellectum*, the starting point of investigation is not faith
-but reason and critical inquiry. Analogy is one of these critical inquiries
+but reason and critical inquiry. Analogy is one form of such inquiry, one
 through which the reasonableness of faith is explored. In this work, analogies
 will be employed as a way to grope towards an understanding of the Trinity.
 

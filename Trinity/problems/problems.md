@@ -25,10 +25,10 @@ None open.
 
 ## 2. Weak arguments, roughly in order of importance
 
--   **1. The Plato/Aristotle paragraph is shaky** (lines 211–219). Tighten it,
+-   **1. The Plato/Aristotle paragraph is shaky** (lines 210–218). Tighten it,
     add citations, or cut it to one sentence.
 
-    -   **Aristotle** (lines 216–219). The sentence now says Aristotle gave the
+    -   **Aristotle** (lines 215–218). The sentence now says Aristotle gave the
         particular "a true independent status from the universal", which names
         his actual move better than "emphasized the particular" did. But "at the
         cost of" still presents God's not knowing the world as the price of that
@@ -40,36 +40,33 @@ None open.
         mind as His ideas (*De diversis quaestionibus* 83, q. 46). A clause
         saying that, with a citation to Λ.9, would carry the claim. Also, "the
         incarnate world of change" may make readers think of the Incarnation,
-        which the essay brings in at lines 243–251; "the material world of
+        which the essay brings in at lines 242–250; "the material world of
         change" avoids that.
 
--   **2. The via negativa passage and its sources** (lines 93–94).
+-   **2. The via negativa passage and its sources** (lines 92–93).
 
     -   "Since the Trinity speaks of *who* God is, rather than *what* He is not"
-        (lines 93–94) overlooks that the apophatic tradition applied negation to
-        the Trinity too. Pseudo-Dionysius, *Mystical Theology* ch. 5, denies that the Cause
-        of all is sonship or fatherhood in any sense we know.
+        (line 92) overlooks that the apophatic tradition applied negation to the
+        Trinity too. Pseudo-Dionysius, *Mystical Theology* ch. 5, denies that
+        the Cause of all is sonship or fatherhood in any sense we know.
 
 ## 3. Smaller improvements
 
--   **The *intellectus quaerens fidem* paragraph** (lines 58–64). "Analogy is
+-   **The *intellectus quaerens fidem* paragraph** (lines 58–63). "Analogy is
     one of these critical inquiries" (line 61) has no plural antecedent, since
     "reason and critical inquiry" names one activity. "Analogy is one form of
-    such inquiry" fixes it. And in "which may open them to faithful assent"
-    (line 64), "them" now comes three sentences after "those who lack faith" and
-    right after "analogies", so it seems to mean the analogies. "Which may open
-    such readers to faithful assent" fixes it.
+    such inquiry" fixes it.
 
--   **The Lateran IV citation** (footnote 3, lines 353–355; bibliography,
-    lines 333–335). The quote comes from the Papal Encyclicals Online text,
+-   **The Lateran IV citation** (footnote 3, lines 352–354; bibliography,
+    lines 332–334). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
     add the volume and page, e.g. "(Tanner 1990, 1:…)".
 
 
 ## Fixed with qualifications
 
--   **Barth on the *analogia entis*** (lines 78–80, footnote 4 at lines
-    358–359; was weak argument 2, Overclaims).
+-   **Barth on the *analogia entis*** (lines 77–79, footnote 4 at lines
+    357–358; was weak argument 2, Overclaims).
 
     -   **Now:** "Christian theology affirms… analogical predication" carries
         footnote 4: "Notably, Karl Barth disagreed here, calling the use of
@@ -87,7 +84,7 @@ None open.
         clause saying so, e.g. "though he allowed an analogy of faith
         (*analogia fidei*)", would stop readers taking him to reject analogy
         altogether. The footnote might also sit better on "analogy of being
-        (*analogia entis*)" (line 74) than on "analogical predication".
+        (*analogia entis*)" (line 73) than on "analogical predication".
 
     -   **Original note:** "Christian theology affirms…" ignored Barth's famous
         rejection of the *analogia entis*. A brief mention would show awareness.
@@ -110,7 +107,7 @@ None open.
             -   Thomas Joseph White, ed., *The Analogy of Being: Invention of
             the Antichrist or the Wisdom of God?* (Eerdmans, 2011).
 
--   **The Son conflated with the Incarnation** (lines 243–251; was weak
+-   **The Son conflated with the Incarnation** (lines 242–250; was weak
     argument 2).
 
     -   **Now:** after John 14:6 the paragraph adds "(Here, it is useful to
@@ -121,29 +118,29 @@ None open.
 
     -   **Still open:**
 
-        -   "Which is the eternal Son" (lines 249–250) says the self-expression
+        -   "Which is the eternal Son" (lines 248–249) says the self-expression
         *is* the Son. Elsewhere the essay says it is "analogous to the Son"
-        (lines 226–227), and the Holy Spirit paragraph ends by saying that the
+        (lines 225–226), and the Holy Spirit paragraph ends by saying that the
         idea, its self-expression and its execution "are not persons" (line
-        262). "Which corresponds to the eternal Son" would match "which
+        261). "Which corresponds to the eternal Son" would match "which
         corresponds to the Incarnation" later in the same sentence.
 
         -   A reader may object that an algorithm has "infinitely many"
-        implementations (line 206), but there was only one Incarnation. The
-        parenthetical at lines 227–231 answers the same worry about Sons, and a
+        implementations (line 205), but there was only one Incarnation. The
+        parenthetical at lines 226–230 answers the same worry about Sons, and a
         clause could answer it here. This is minor.
 
--   **Augustine** (lines 127–131; was weak argument 1).
+-   **Augustine** (lines 126–130; was weak argument 1).
 
     -   **Now:** the analogy section names *De Trinitate* and its three
         analogies: lover, beloved and love (Book VIII); mind, knowledge and love
         (Book IX); and memory, understanding and will (Book X). The book numbers
         are right. With Augustine beside Aquinas, the conclusion's "long
-        tradition" (lines 268–269) now has its classic precedent.
+        tradition" (lines 267–268) now has its classic precedent.
 
     -   **Still open:**
 
-        -   **The bibliography entry** (lines 285–286) now ends "(First
+        -   **The bibliography entry** (lines 284–285) now ends "(First
         published Edinburgh: T&T Clark, 1873.)", like the Collingwood and Sayers
         entries. Two small points remain. The 2012 reprint still has no place of
         publication. And "Rev." can go, since no other translator is given a
@@ -209,7 +206,7 @@ None open.
         now has the self-differentiation, but the Father sentence still borrows
         the "distinct gods" contrast. This is minor.
 
-        -   **Page numbers** (lines 15, 29; bibliography, lines 297–298). The
+        -   **Page numbers** (lines 15, 29; bibliography, lines 296–297). The
         essay now cites "(1984, p. 227)", but p. 227 is the page in the 1940
         Clarendon edition, and I haven't checked the 1984 reprint's pagination.
         Either cite the 1940 edition or confirm that the reprint's pages match.
@@ -222,14 +219,14 @@ None open.
 
     -   **Still open:**
 
-        -   The bibliography cites Founders Online (lines 315–316), but the
+        -   The bibliography cites Founders Online (lines 314–315), but the
         quote was checked only against the 1857 Washington edition, which tidied
         the manuscript.  Either cite Washington vol. 7, p. 210, or check the
         wording on Founders Online and add the URL.
 
         -   Optional: the sentence tying the sceptic's charge to the univocal
         reading (below) is not in the draft. It could follow line 13 or the
-        definition of "univocal" at lines 107–108.
+        definition of "univocal" at lines 106–107.
 
     -   **Original note:** these were verified against H.A. Washington, ed.,
         *The Writings of Thomas Jefferson*, vol. 7 (New York: John C. Riker,
@@ -257,17 +254,17 @@ None open.
         thing. That is the univocal reading the analogy section explains, so one
         sentence could tie the two together.
 
--   **Source of the Sayers passage** (lines 156–182; was a smaller
+-   **Source of the Sayers passage** (lines 155–181; was a smaller
     improvement).
 
     -   **Now:** "She begins by quoting her play, *The Zeal of Thy House*."
 
     -   **Still open:** it is still unclear whether the bracketed glosses ("[or
-        act]", "[not in time…]", "[or Activity]"; lines 159, 164, 170) are
+        act]", "[not in time…]", "[or Activity]"; lines 158, 163, 169) are
         Sayers' or the authors'.  Check the 2004 edition, p. 28, and mark them,
         e.g. "(brackets in the original)".
 
--   **Related work to position against** (footnote 5, lines 362–365; was
+-   **Related work to position against** (footnote 5, lines 361–364; was
     section 5).
 
     -   **Now:** footnote 5 claims the analogy is new and cites Lethen 2022 and
@@ -281,7 +278,7 @@ None open.
         sharpen it.
 
         -   Poythress gives execution to the Son, where the essay gives it to
-        the Spirit (lines 253–264). That is worth a footnote.
+        the Spirit (lines 252–263). That is worth a footnote.
 
         -   **Correction to my earlier note on Haecker:** I said it "argues the
         opposite: that computational consistency collapses the Trinity." The
@@ -648,6 +645,12 @@ None open.
 
 -   **Eratosthenes** (was a smaller improvement). Now "attributed to
     Eratosthenes." (The earliest description is in Nicomachus, 2nd c. AD.)
+
+-   **"Which may open them to faithful assent"** (was under a smaller
+    improvement). In the *intellectus quaerens fidem* paragraph, "them" came
+    three sentences after "those who lack faith" and right after "analogies",
+    so it seemed to mean the analogies. The clause is gone: the paragraph now
+    ends "as a way to grope towards an understanding of the Trinity."
 
 -   **"The idea" twice** (was a smaller improvement). "The self-differentiating
     nature of the idea that was inherent in the idea all along" is now "the
