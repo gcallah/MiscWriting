@@ -216,8 +216,9 @@ true independent status from the universal, but at the cost of removing God so
 completely from the incarnate world of change that He did not even know it
 existed.
 
-The problem is that each view is one-sided, and treats the algorithm and its
-implementations as though they could be pulled apart. But the implementations
+The problem is that each view is one-sided, and treats the idea and its
+manifestations as though they could be pulled apart. But, for example,
+in the case of algorithm, the implementations
 are meaningless except as implementations of the form. We might understand this
 by saying that "the idea of the algorithm" is the generative source of the
 implementations: its role is analogous to God the Father. And the idea's
