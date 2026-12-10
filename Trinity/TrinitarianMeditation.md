@@ -122,8 +122,8 @@ limitedness, to speak about the unlimited and transcendent being.
 For example, extensive use of analogy is found in the works of both Augustine
 and Thomas Aquinas. In *De Trinitate* (*On the Trinity*), Augustine, in fact,
 offers no fewer than three analogies for the Trinity: in Book VIII, that of
-lover, beloved, and love, in Book IX, that of mind, knowledge, and love, and in
-Book X, Memory, understanding, and will.
+lover, beloved, and love; in Book IX, that of mind, knowledge, and love; and in
+Book X, that of memory, understanding, and will.
 
 When it comes to Aquinas, the importance of analogy in his thinking cannot be
 overemphasized (see Phelan 1941); it is through the principle of analogy that

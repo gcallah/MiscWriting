@@ -6,7 +6,7 @@ first line within 80 columns, and don't follow a list with a plain paragraph
 unless a heading comes first. -->
 
 Review notes on the draft by Gene Callahan and Joel Duwai. Last reviewed against
-`TrinitarianMeditation.md` in this repo on 5 December 2026. Line numbers refer
+`TrinitarianMeditation.md` in this repo on 10 December 2026. Line numbers refer
 to that version.
 
 **Verification status:** The Jefferson quotes were checked against a scan of the
@@ -25,37 +25,32 @@ None open.
 
 ## 2. Weak arguments, roughly in order of importance
 
--   **1. Augustine is missing** (lines 122–139, 253–254). *De Trinitate* and
-    its mind–knowledge–love analogy are the classic precedent for exactly this
-    project. Without them, the conclusion's claim of a "long tradition" looks
-    thin. One paragraph would fix that.
-
--   **2. The Plato/Aristotle paragraph is shaky** (lines 201–208). Tighten it,
+-   **1. The Plato/Aristotle paragraph is shaky** (lines 206–213). Tighten it,
     add citations, or cut it to one sentence.
 
     -   Plato's demiurge in the *Timaeus* is good. The evil demiurge is a
         Gnostic idea, so "leading to" overstates the line from Plato (lines
-        203–206).
+        208–211).
 
     -   Aristotle's God does not know the world because God is thought thinking
         itself (*Metaphysics* Λ.9). That does not follow from Aristotle
-        "emphasizing the particular" (lines 206–208).
+        "emphasizing the particular" (lines 211–213).
 
     -   The next paragraph opens "The problem is that each view… treats the
-        algorithm and its implementations…" (lines 210–211). It blends the
+        algorithm and its implementations…" (lines 215–216). It blends the
         ancient positions into the algorithm example without a transition.
 
--   **3. The Son conflated with the Incarnation** (lines 231–236). Lines
-    214–216 no longer say "that idea made flesh". They give the Son's role to
+-   **2. The Son conflated with the Incarnation** (lines 236–241). Lines
+    219–221 no longer say "that idea made flesh". They give the Son's role to
     the idea's self-expression, which fits the eternally begotten Son. But lines
-    231–236 still map the form "fleshed out" in an implementation onto "the Word
+    236–241 still map the form "fleshed out" in an implementation onto "the Word
     made flesh" and John 14:6, which refer to the incarnate Christ. And the
     implementations are now things made *through* the Son. One sentence
     distinguishing the two would fix this: the self-expression corresponds to
     the eternal Son (God's inner life), and our meeting the form in a concrete
     implementation corresponds to the Incarnation (God revealed in history).
 
--   **4. Overclaims** (lines 74–80, 85–86).
+-   **3. Overclaims** (lines 74–80, 85–86).
 
     -   **"Only"** (lines 85–86). The original point was that "analogy is the
         only logical process by which we can speak of God" ignores the apophatic
@@ -65,7 +60,7 @@ None open.
         lines 85–86 still say "It is only through analogy, therefore, that we
         can speak meaningfully about God", and negation is meaningful speech
         too. "Speak positively" there would match. Geisler's "only answer"
-        (lines 137–138) is a quotation, so it can stay.
+        (lines 142–143) is a quotation, so it can stay.
 
     -   "Christian theology affirms…" analogia entis (lines 74–80) ignores Karl
         Barth's famous rejection of it as "the invention of Antichrist." A brief
@@ -89,12 +84,12 @@ None open.
             -   Thomas Joseph White, ed., *The Analogy of Being: Invention of
             the Antichrist or the Wisdom of God?* (Eerdmans, 2011).
 
--   **5. The via negativa passage pulls against itself** (lines 90–99).
+-   **4. The via negativa passage pulls against itself** (lines 90–99).
 
     -   It says "the apophatic way shall not be employed" (lines 93–94), then
         ends "the apophatic method opens the way to the cataphatic" (line 99).
         And the essay does use negation: footnote 3 and the modalism caveat
-        (lines 246–249) say the unlikeness is greater than the likeness, which
+        (lines 251–254) say the unlikeness is greater than the likeness, which
         is the apophatic check on any analogy. Something like "We do not take
         the apophatic way here, though it remains a check on our analogy (see
         note 3)" would square the two.
@@ -128,18 +123,44 @@ None open.
     right after "analogies", so it seems to mean the analogies. "Which may open
     such readers to faithful assent" fixes it.
 
--   **"The idea" twice** (lines 228–229). "The self-differentiating nature of
+-   **"The idea" twice** (lines 233–234). "The self-differentiating nature of
     the idea that was inherent in the idea all along" repeats "the idea". "The
     self-differentiating nature that was inherent in the idea all along" says it
     once. This is minor.
 
--   **The Lateran IV citation** (footnote 3, lines 332–334; bibliography,
-    lines 312–314). The quote comes from the Papal Encyclicals Online text,
+-   **The Lateran IV citation** (footnote 3, lines 340–342; bibliography,
+    lines 320–322). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
     add the volume and page, e.g. "(Tanner 1990, 1:…)".
 
 
 ## Fixed with qualifications
+
+-   **Augustine** (lines 122–126; was weak argument 1).
+
+    -   **Now:** the analogy section names *De Trinitate* and its three
+        analogies: lover, beloved and love (Book VIII); mind, knowledge and love
+        (Book IX); and memory, understanding and will (Book X). The book numbers
+        are right. With Augustine beside Aquinas, the conclusion's "long
+        tradition" (lines 258–259) now has its classic precedent.
+
+    -   **Still open:**
+
+        -   **The bibliography entry** (lines 275–276) has no place of
+        publication and doesn't say the translation is old. Haddan's translation
+        was first published by T&T Clark in Edinburgh in 1873, and W.G.T. Shedd
+        revised it for the *Nicene and Post-Nicene Fathers* (1887). Adding
+        "(First published Edinburgh: T&T Clark, 1873.)" would match the
+        Collingwood and Sayers entries. "Rev." can go.
+
+        -   **Optional: tie Augustine to your own analogy.** The paragraph lists
+        his analogies but doesn't connect them to the algorithm. Two points from
+        Book XV would. The mind's knowledge of itself is an inner word
+        (*verbum*) that the mind begets (XV.10.19–11.20), which is close to your
+        "self-expression" of the idea. And Augustine warns that memory,
+        understanding and will belong to one person, while the Trinity is three
+        persons (XV.7.11, XV.22.42), which backs your modalism caveat.  These
+        locations are from memory.
 
 -   **Collingwood's argument** (lines 15–29; was a smaller improvement, plus
     the typo row on his quote).
@@ -192,7 +213,7 @@ None open.
         now has the self-differentiation, but the Father sentence still borrows
         the "distinct gods" contrast. This is minor.
 
-        -   **Page numbers** (lines 15, 29; bibliography, lines 276–277). The
+        -   **Page numbers** (lines 15, 29; bibliography, lines 284–285). The
         essay now cites "(1984, p. 227)", but p. 227 is the page in the 1940
         Clarendon edition, and I haven't checked the 1984 reprint's pagination.
         Either cite the 1940 edition or confirm that the reprint's pages match.
@@ -205,7 +226,7 @@ None open.
 
     -   **Still open:**
 
-        -   The bibliography cites Founders Online (lines 294–295), but the
+        -   The bibliography cites Founders Online (lines 302–303), but the
         quote was checked only against the 1857 Washington edition, which tidied
         the manuscript.  Either cite Washington vol. 7, p. 210, or check the
         wording on Founders Online and add the URL.
@@ -240,17 +261,17 @@ None open.
         thing. That is the univocal reading the analogy section explains, so one
         sentence could tie the two together.
 
--   **Source of the Sayers passage** (lines 146–172; was a smaller
+-   **Source of the Sayers passage** (lines 151–177; was a smaller
     improvement).
 
     -   **Now:** "She begins by quoting her play, *The Zeal of Thy House*."
 
     -   **Still open:** it is still unclear whether the bracketed glosses ("[or
-        act]", "[not in time…]", "[or Activity]"; lines 149, 154, 160) are
+        act]", "[not in time…]", "[or Activity]"; lines 154, 159, 165) are
         Sayers' or the authors'.  Check the 2004 edition, p. 28, and mark them,
         e.g. "(brackets in the original)".
 
--   **Related work to position against** (footnote 4, lines 337–340; was
+-   **Related work to position against** (footnote 4, lines 345–348; was
     section 5).
 
     -   **Now:** footnote 4 claims the analogy is new and cites Lethen 2022 and
@@ -264,7 +285,7 @@ None open.
         sharpen it.
 
         -   Poythress gives execution to the Son, where the essay gives it to
-        the Spirit (lines 238–249). That is worth a footnote.
+        the Spirit (lines 243–254). That is worth a footnote.
 
         -   **Correction to my earlier note on Haecker:** I said it "argues the
         opposite: that computational consistency collapses the Trinity." The
@@ -345,8 +366,9 @@ None open.
 -   **Typos and grammar** (was section 2). "Draft" means you had already fixed
     it. "Typo pass" means it was fixed in `TrinitarianMeditation.md` on 29
     November 2026, "Second pass" on 30 November 2026, "Third pass", "Fourth
-    pass" and "Fifth pass" on 1 December 2026, and "Sixth pass" on 5 December
-    2026 (the Anselm and via negativa revision).
+    pass" and "Fifth pass" on 1 December 2026, "Sixth pass" on 5 December 2026
+    (the Anselm and via negativa revision), and "Seventh pass" on 10 December
+    2026 (the Augustine revision).
 
     -   ¶1: "Janson 1988" → "Hanson 1988". *Typo pass.*
 
@@ -483,6 +505,11 @@ None open.
     -   Bibliography, Anselm: "Guanilo" → "Gaunilo" (twice). The APA-style entry
         is recast in the house style ("Anselm (1979).", then title, translator,
         place and publisher), with a blank line after the heading. *Sixth pass.*
+
+    -   Augustine ¶: "Book X, Memory, understanding, and will" → "Book X, that
+        of memory, understanding, and will", matching "that of" in the other
+        two. The commas between the three analogies → semicolons, since each
+        analogy contains commas. *Seventh pass.*
 
 -   **"Begotten, not made" is asserted, not earned** (was a weak argument).
     The paragraph now says the idea is not different from "its self-expression
