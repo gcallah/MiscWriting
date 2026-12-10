@@ -403,15 +403,6 @@ aspects of the Trinity might give sceptics pause to consider whether they have
 unduly dismissed a concept that, as Collingwood saw it, was a significant
 metaphysical breakthrough.
 
-<figure class="illustration wide diagram">
-<a href="graphics/lovelace-note-g.jpg"><img src="graphics/lovelace-note-g.jpg" alt="A large printed table with numbered rows of operations and columns for the variables they act on and the results." width="1400" height="980" loading="lazy"></a>
-<figcaption>
-
-Ada Lovelace's table of the steps by which Charles Babbage's Analytical Engine would compute the Bernoulli numbers, from her Note G to Menabrea's *Sketch of the Analytical Engine* (1843), often called the first published computer program. <span class="credit">[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diagram_for_the_computation_of_Bernoulli_numbers.jpg), public domain.</span>
-
-</figcaption>
-</figure>
-
 It should not surprise us that, as human life proceeds, history might offer up
 entirely new ways to understand eternal verities. The Logos is complete in
 eternity, but unfolds gradually in time through the action of the Holy Spirit.

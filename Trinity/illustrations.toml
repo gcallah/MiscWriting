@@ -264,6 +264,7 @@ public domain."""
 line = 267
 anchor = "the fairly modern idea of an algorithm"
 file = "graphics/lovelace-note-g.jpg"
+omit = true  # set aside for now
 layout = "wide"
 diagram = true
 alt = """A large printed table with numbered rows of operations and columns for the
