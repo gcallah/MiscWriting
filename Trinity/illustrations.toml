@@ -5,6 +5,8 @@
 # `make github`) calls ../bin/illustrate.py (bin/ is at the top of the repo,
 # beside docs/), which reads it with this file and writes
 # TrinitarianMeditationIllustrated.md, then builds ../docs/Trinity/ from that.
+# GitHub runs the same build on every push to main
+# (../.github/workflows/pages.yml) and commits any files that change.
 #
 # Each [[figure]] is placed by its `anchor`, a phrase copied from the essay: it
 # goes after the paragraph containing the phrase (or before it, with
