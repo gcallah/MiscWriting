@@ -429,7 +429,7 @@ Gaunilo and The Author's Reply to Gaunilo*. Trans. M.J. Charlesworth. Notre
 Dame: University of Notre Dame Press. (Written 1077–1078.)
 
 Augustine (2012). *On the Trinity*. Trans. Rev. Arthur West Haddan. Veritatis
-Splendor Publications.
+Splendor Publications. (First published Edinburgh: T&T Clark, 1873.)
 
 Ayres, Lewis (2004). *Nicaea and Its Legacy: An Approach to Fourth-Century
 Trinitarian Theology*. Oxford: Oxford University Press.
