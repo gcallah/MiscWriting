@@ -96,7 +96,8 @@ statements about God, they are still limited in grasping who God is. According
 to Aquinas, "Because we cannot know what God is, but rather what He is not, we
 have no means for considering how God is, but rather how He is not" (*S.Th*, I.
 q.3, prologue). Thus, we know more of who God is not than of who He is.
-Nonetheless, the apophatic method can lead us to the cataphatic.
+Nonetheless, the apophatic method can lead us to the cataphatic way (that of
+affirmation).
 
 Analogy allows the theologian to avoid the pitfalls of univocality and
 equivocality when making statements about God. Univocal terms are predicated of
