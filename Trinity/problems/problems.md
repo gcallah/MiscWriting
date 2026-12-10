@@ -84,15 +84,7 @@ None open.
             -   Thomas Joseph White, ed., *The Analogy of Being: Invention of
             the Antichrist or the Wisdom of God?* (Eerdmans, 2011).
 
--   **4. The via negativa passage pulls against itself** (lines 90–99).
-
-    -   It says "the apophatic way shall not be employed" (lines 93–94), then
-        ends "the apophatic method opens the way to the cataphatic" (line 99).
-        And the essay does use negation: footnote 3 and the modalism caveat
-        (lines 251–254) say the unlikeness is greater than the likeness, which
-        is the apophatic check on any analogy. Something like "We do not take
-        the apophatic way here, though it remains a check on our analogy (see
-        note 3)" would square the two.
+-   **4. The via negativa passage and its sources** (lines 93–98).
 
     -   Aquinas says we cannot know *what* God is, meaning His essence. Lines
         93–98 turn this into *who* God is, but revelation does tell us who God
@@ -109,9 +101,6 @@ None open.
         overlooks that the apophatic tradition applied negation to the Trinity
         too. Pseudo-Dionysius, *Mystical Theology* ch. 5, denies that the Cause
         of all is sonship or fatherhood in any sense we know.
-
-    -   "Cataphatic" (line 99) is not defined, though "apophatic" is. "The way
-        of affirmation" would do.
 
 ## 3. Smaller improvements
 
@@ -543,6 +532,15 @@ None open.
     citation fits too: §234 calls the Trinity the central mystery of Christian
     faith, and §§253–255 set out the dogma. I haven't checked "pp. 104–105" or
     the title's wording against Charlesworth's edition.
+
+-   **The via negativa passage contradicting itself** (was under weak argument
+    4). "The apophatic way shall not be employed" is now "our focus is not on
+    the apophatic way", and the last sentence says the apophatic method "can
+    lead us to the cataphatic way". The passage no longer rules out the negation
+    that footnote 3 and the modalism caveat rely on.
+
+-   **"Cataphatic" undefined** (was under weak argument 4). Now "the cataphatic
+    way (that of affirmation)".
 
 -   **Many implementations versus one Son** (was weak argument 1). The Son
     sentence now says "the idea's self-expression is analogous to the Son, and

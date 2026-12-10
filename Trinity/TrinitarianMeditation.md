@@ -83,7 +83,7 @@ beyond human comprehension. Our knowledge of Him is limited, not because He has
 not fully revealed Himself, but because of our finite ability to comprehend His
 totality.  As such, our language about Him is also limited (cf. *Catechism of
 the Catholic Church* 1997, §40). It is only through analogy, therefore, that we
-can speak meaningfully about God.
+can speak positively about God.
 
 Analogy is the gateway to a deeper understanding of metaphysical realities, of
 which God is the summit, the first cause and final end of all things. In
@@ -91,13 +91,12 @@ addition to what we know of God through divine revelation, analogy is the only
 logical process by which we can positively speak of God, especially as a
 Trinity. The *via negativa*, which states what God is not, is the apophatic way.
 Since the Trinity speaks of who God is, rather than what He is not, our focus is
-not on the apophatic way. Although analogies allow for positive
-statements about God, they are still limited in grasping who God is. According
-to Aquinas, "Because we cannot know what God is, but rather what He is not, we
-have no means for considering how God is, but rather how He is not" (*S.Th*, I.
-q.3, prologue). Thus, we know more of who God is not than of who He is.
-Nonetheless, the apophatic method can lead us to the cataphatic way (that of
-affirmation).
+not on the apophatic way. Although analogies allow for positive statements about
+God, they are still limited in grasping who God is. According to Aquinas,
+"Because we cannot know what God is, but rather what He is not, we have no means
+for considering how God is, but rather how He is not" (*S.Th*, I.  q.3,
+prologue). Thus, we know more of who God is not than of who He is.  Nonetheless,
+the apophatic method can lead us to the cataphatic way (that of affirmation).
 
 Analogy allows the theologian to avoid the pitfalls of univocality and
 equivocality when making statements about God. Univocal terms are predicated of
