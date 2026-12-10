@@ -52,11 +52,6 @@ None open.
 
 ## 3. Smaller improvements
 
--   **The *intellectus quaerens fidem* paragraph** (lines 58–63). "Analogy is
-    one of these critical inquiries" (line 61) has no plural antecedent, since
-    "reason and critical inquiry" names one activity. "Analogy is one form of
-    such inquiry" fixes it.
-
 -   **The Lateran IV citation** (footnote 3, lines 352–354; bibliography,
     lines 332–334). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
@@ -646,11 +641,13 @@ None open.
 -   **Eratosthenes** (was a smaller improvement). Now "attributed to
     Eratosthenes." (The earliest description is in Nicomachus, 2nd c. AD.)
 
--   **"Which may open them to faithful assent"** (was under a smaller
-    improvement). In the *intellectus quaerens fidem* paragraph, "them" came
-    three sentences after "those who lack faith" and right after "analogies",
-    so it seemed to mean the analogies. The clause is gone: the paragraph now
-    ends "as a way to grope towards an understanding of the Trinity."
+-   **The *intellectus quaerens fidem* paragraph** (was a smaller
+    improvement). "Analogy is one of these critical inquiries" had no plural
+    antecedent, since "reason and critical inquiry" names one activity. It now
+    reads "Analogy is one form of such inquiry, one through which the
+    reasonableness of faith is explored." And "which may open them to faithful
+    assent", where "them" seemed to mean the analogies, is gone: the paragraph
+    now ends "as a way to grope towards an understanding of the Trinity."
 
 -   **"The idea" twice** (was a smaller improvement). "The self-differentiating
     nature of the idea that was inherent in the idea all along" is now "the
