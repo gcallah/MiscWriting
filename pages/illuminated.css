@@ -80,12 +80,22 @@ a { color: var(--accent); }
     background: url("illuminated/kells-roundel.jpg") center / cover;
 }
 
-/* painted initials: the essay's first paragraph and each section's first,
-   drawn in lapis on a field of red dots, as in the Lindisfarne Gospels */
-.essay > p:first-of-type::first-letter,
-.essay h2:not(#bibliography) + p::first-letter,
-.essay h2 + figure + p::first-letter,
-.essay h2 + figure + figure + p::first-letter {
+/* opening words drawn as in the Book of Kells (made by bin/illustrate.py when
+   an essay asks for decorated_words); the word itself stays in the text */
+.essay .kells-word { float: left; margin: 0 0.7rem 0.1rem -0.4rem; line-height: 0; }
+.essay .kells-word svg { display: block; height: 8.6rem; width: auto; }
+.essay .kells-text {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap;
+}
+
+/* painted initials, where there is no drawn word: the essay's first paragraph
+   and each section's first, in lapis on a field of red dots, as in the
+   Lindisfarne Gospels */
+.essay > p:first-of-type:not(:has(.kells-word))::first-letter,
+.essay h2:not(#bibliography) + p:not(:has(.kells-word))::first-letter,
+.essay h2 + figure + p:not(:has(.kells-word))::first-letter,
+.essay h2 + figure + figure + p:not(:has(.kells-word))::first-letter {
     float: left;
     font-family: var(--uncial);
     font-size: 3.5em;
@@ -137,6 +147,9 @@ a { color: var(--accent); }
 .essay .illustration.center { max-width: var(--fig-width, 66%); }
 .essay .illustration.center.portrait { max-width: var(--fig-width, 50%); }
 .essay .illustration.center img { width: auto; max-width: 100%; max-height: 60vh; }
+/* diagrams are exempt from the 66% limit: a wide one takes the whole column
+   and a little of its margins, so that its lettering stays legible */
+.essay .illustration.wide.diagram { width: auto; margin-left: -1.5rem; margin-right: -1.5rem; }
 
 .essay .illustration.left,
 .essay .illustration.right { width: var(--fig-width, var(--float)); clear: both; margin-top: 0.4rem; margin-bottom: 1rem; }
@@ -162,4 +175,6 @@ a { color: var(--accent); }
     .essay .illustration.right figcaption { text-align: center; }
     /* the opening picture mustn't fill a phone's first screen */
     .essay > figure.illustration:first-child img { max-height: 35vh; }
+    .essay .kells-word svg { height: 6.4rem; }
+    .essay .illustration.wide.diagram { margin-left: 0; margin-right: 0; }
 }

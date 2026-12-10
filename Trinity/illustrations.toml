@@ -20,7 +20,8 @@
 #         "left" / "right" (floats beside the following text: 38% of the
 #         column, 30% for tall pictures).
 # width = "36%" sets a figure's own width (at most 66%).
-# diagram = true puts the picture on a light card (for line drawings).
+# diagram = true marks a diagram or table: it is exempt from the 66% limit (a
+# wide one fills the column) and sits on a light card.
 # Pictures live in graphics/; captions and credits are markdown.
 
 source = "TrinitarianMeditation.md"
@@ -28,6 +29,9 @@ output = "TrinitarianMeditationIllustrated.md"
 
 [front]
 css = "illuminated.css"
+# Draw the first word of the essay and of each section like the opening of a
+# Gospel in the Book of Kells (an inline SVG made by bin/illustrate.py).
+decorated_words = true
 colophon = """Background: carpet page from the Book of Kells (folio 33r, c. 800),
 Trinity College Dublin, via
 [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KellsFol033rCarpetPage.jpg),
@@ -241,6 +245,7 @@ line = 267
 anchor = "the fairly modern idea of an algorithm"
 file = "graphics/lovelace-note-g.jpg"
 layout = "wide"
+diagram = true
 alt = """A large printed table with numbered rows of operations and columns for the
 variables they act on and the results."""
 caption = """Ada Lovelace's table of the steps by which Charles Babbage's Analytical

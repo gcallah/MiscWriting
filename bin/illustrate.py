@@ -22,12 +22,15 @@ in the header, the bibliography or the footnotes: fix the data file then.
 
 The essay must start with "# Title", a blank line, and a one-paragraph byline.
 They are copied unchanged (bin/build_pages.sh turns them into the page header).
-The [front] settings (css, colophon) go to a YAML file named like the output
+With decorated_words = true in [front], the first word of the essay and of
+each section is drawn as an inline SVG in the manner of the Book of Kells (see
+kells_word below). The [front] settings (css, colophon) go to a YAML file named like the output
 (e.g. TrinitarianMeditationIllustrated.yaml), which bin/build_pages.sh hands
 to pandoc; kept out of the markdown, they don't clutter GitHub's view of it.
 """
 
 import html
+import math
 import re
 import sys
 import tomllib
@@ -35,7 +38,7 @@ from pathlib import Path
 
 LAYOUTS = ("wide", "center", "left", "right")
 ANCHOR_WORDS = 10  # words copied into a new anchor (more if not unique)
-MAX_WIDTH = 66  # no picture wider than this share of the text column
+MAX_WIDTH = 66  # no picture wider than this share of the text column (diagrams excepted)
 
 
 def die(msg):
@@ -159,6 +162,207 @@ def figure_html(fig, size, eager):
             caption, "", "</figcaption>", "</figure>"]
 
 
+# --- Book of Kells opening words -------------------------------------------
+#
+# The first word of the essay and of each section is drawn as an inline SVG in
+# the manner of an insular manuscript: a great first letter filled with gold
+# interlace, the rest of the word in coloured display capitals, a halo of red
+# dots (as in the Lindisfarne Gospels), and a few beasts — a serpent, a bird, a
+# monkey — with a triquetra, the Celtic Trinity knot. The letters are set in
+# the page's Uncial Antiqua; the advance widths and bounding boxes below are
+# that font's (in units of 1/2048 em), so the drawing needs no font at build
+# time. The word itself stays in the text for screen readers and copying.
+
+UNCIAL = {  # letter: (xMin, xMax, yMax)
+    "A": (-4, 1741, 1452), "B": (68, 1509, 1434), "C": (98, 1417, 1438),
+    "D": (90, 1731, 2019), "E": (98, 1417, 1438), "F": (68, 1335, 1434),
+    "G": (98, 1659, 1438), "H": (68, 1726, 1841), "I": (80, 750, 1434),
+    "J": (-57, 737, 1434), "K": (68, 1700, 1841), "L": (68, 1288, 1841),
+    "M": (102, 2519, 1470), "N": (82, 1608, 1434), "O": (96, 1665, 1454),
+    "P": (68, 1616, 1434), "Q": (100, 1649, 1434), "R": (80, 1567, 1434),
+    "S": (104, 1362, 1458), "T": (2, 1470, 1434), "U": (94, 1753, 1499),
+    "V": (-68, 1622, 1434), "W": (-63, 2257, 1434), "X": (-10, 1548, 1466),
+    "Y": (-78, 1530, 1434), "Z": (59, 1374, 1434),
+}
+INK, GOLD, PALE, RED = "#1c120a", "#d4a537", "#f3d98a", "#b1321f"
+COLOURS = ["#26457a", "#3f6f52", "#a3301f", "#7a3f8a"]  # lapis, verdigris, vermilion, purple
+BEASTS = [("serpent", "bird", "knot"), ("monkey", "bird"), ("serpent", "monkey"),
+          ("bird", "serpent", "knot"), ("monkey", "bird", "knot")]
+
+
+def _f(x):
+    return f"{x:.1f}".rstrip("0").rstrip(".")
+
+
+def _interlace(pid):
+    """A 40-unit tile of gold plait on black, the strands passing alternately
+    over and under one another."""
+    t = 40
+    strands = [((0, 0), (t, t)), ((t, 0), (0, t)), ((t / 2, 0), (t, t / 2)),
+               ((0, t / 2), (t / 2, t)), ((t / 2, 0), (0, t / 2)), ((t, t / 2), (t / 2, t))]
+    out = [f'<pattern id="{pid}" width="{t}" height="{t}" patternUnits="userSpaceOnUse">',
+           f'<rect width="{t}" height="{t}" fill="{INK}"/>']
+
+    def band(a, b):
+        return (f'<path d="M{_f(a[0])},{_f(a[1])}L{_f(b[0])},{_f(b[1])}" stroke="{INK}" stroke-width="9"/>'
+                f'<path d="M{_f(a[0])},{_f(a[1])}L{_f(b[0])},{_f(b[1])}" stroke="{GOLD}" stroke-width="5"/>')
+    out += [band(a, b) for a, b in strands]
+    # at each crossing, redraw a short piece of the strand that passes over
+    for cx, cy, down in ((t / 2, t / 2, True), (t / 4, t / 4, False), (3 * t / 4, 3 * t / 4, False),
+                         (3 * t / 4, t / 4, True), (t / 4, 3 * t / 4, True)):
+        d = 5
+        a, b = ((cx - d, cy - d), (cx + d, cy + d)) if down else ((cx + d, cy - d), (cx - d, cy + d))
+        out.append(band(a, b).replace('stroke-width="9"', 'stroke-width="9" stroke-linecap="butt"'))
+    out.append("</pattern>")
+    return "".join(out)
+
+
+def _serpent(x0, x1, y):
+    """A serpent along the foot of the word, tail at the left, head raised at
+    the right, its body banded in green and gold."""
+    n = max(2, round((x1 - x0) / 34))
+    step = (x1 - x0) / n
+    d = f"M{_f(x0)},{_f(y - 3)}"
+    for k in range(n):
+        dy = 7 if k % 2 == 0 else -7
+        d += f" q{_f(step / 2)},{_f(dy * 2)} {_f(step)},0"
+    hx, hy = x1 + 10, y - 9
+    d += f" q8,0 {_f(hx - x1)},{_f(hy - y)}"
+    body = (f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="11" stroke-linecap="round"/>'
+            f'<path d="{d}" fill="none" stroke="#3f6f52" stroke-width="7" stroke-linecap="round"/>'
+            f'<path d="{d}" fill="none" stroke="{GOLD}" stroke-width="3" stroke-dasharray="3 6"/>')
+    tail = (f'<path d="M{_f(x0)},{_f(y - 3)} q-9,-2 -12,-12" fill="none" stroke="{INK}" '
+            f'stroke-width="4" stroke-linecap="round"/>'
+            f'<path d="M{_f(x0)},{_f(y - 3)} q-9,-2 -12,-12" fill="none" stroke="#3f6f52" '
+            f'stroke-width="2" stroke-linecap="round"/>')
+    head = (f'<g transform="translate({_f(hx)},{_f(hy)}) rotate(-35) scale(1.35)">'
+            f'<path d="M10,0 l7,-3 M10,0 l7,3" stroke="{RED}" stroke-width="1.4" fill="none"/>'
+            f'<ellipse cx="2" cy="0" rx="9" ry="6" fill="#3f6f52" stroke="{INK}" stroke-width="2"/>'
+            f'<circle cx="4" cy="-2" r="2.2" fill="{PALE}" stroke="{INK}" stroke-width="0.8"/>'
+            f'<circle cx="4.5" cy="-2" r="1" fill="{INK}"/></g>')
+    return tail + body + head
+
+
+def _bird(x, y, flip=False):
+    """A long-necked bird perched with its feet at (x, y)."""
+    s = ' scale(-1,1)' if flip else ''
+    return (f'<g transform="translate({_f(x)},{_f(y)}) scale(1.55){s}">'
+            f'<path d="M-3,0 l1,-7 M3,0 l-1,-7" stroke="{INK}" stroke-width="1.6"/>'
+            f'<path d="M-5,0 h4 M1,0 h5" stroke="{INK}" stroke-width="1.6" stroke-linecap="round"/>'
+            # tail feathers
+            f'<path d="M-10,-12 l-16,-2 l14,6 l-14,3 z" fill="{RED}" stroke="{INK}" stroke-width="1.2"/>'
+            # body
+            f'<path d="M-12,-10 C-10,-22 8,-24 13,-14 C10,-6 -4,-4 -12,-10 z" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/>'
+            # wing, scaled like feathers
+            f'<path d="M-9,-13 C-4,-20 6,-20 8,-14 C2,-10 -4,-10 -9,-13 z" fill="#26457a" stroke="{INK}" stroke-width="1.2"/>'
+            f'<path d="M-4,-14 q2,2 4,0 M1,-15 q2,2 4,0" stroke="{PALE}" stroke-width="0.9" fill="none"/>'
+            # neck and head, looking back over the word
+            f'<path d="M9,-17 C14,-24 14,-30 8,-33" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>'
+            f'<path d="M9,-17 C14,-24 14,-30 8,-33" fill="none" stroke="{GOLD}" stroke-width="2.6" stroke-linecap="round"/>'
+            f'<circle cx="7" cy="-34" r="4.6" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/>'
+            f'<path d="M3,-35 l-8,1.5 l8,1.8 z" fill="{RED}" stroke="{INK}" stroke-width="0.9"/>'
+            f'<circle cx="6.4" cy="-35" r="1.3" fill="{INK}"/>'
+            f'<path d="M9,-38 q4,-4 8,-2" stroke="{RED}" stroke-width="1.4" fill="none"/>'
+            '</g>')
+
+
+def _monkey(x, y):
+    """A monkey squatting on the letter at (x, y), its tail coiled in a spiral."""
+    spiral = "M-6,-6 C-16,-2 -18,10 -10,14 C-3,17 2,9 -3,6 C-7,4 -9,9 -6,10"
+    return (f'<g transform="translate({_f(x)},{_f(y)}) scale(1.5)">'
+            f'<path d="{spiral}" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>'
+            f'<path d="{spiral}" fill="none" stroke="#9a5b2c" stroke-width="2" stroke-linecap="round"/>'
+            # haunches and body
+            f'<ellipse cx="0" cy="-9" rx="9" ry="10" fill="#9a5b2c" stroke="{INK}" stroke-width="1.6"/>'
+            f'<ellipse cx="-6" cy="-2" rx="5" ry="3" fill="#9a5b2c" stroke="{INK}" stroke-width="1.3"/>'
+            f'<ellipse cx="6" cy="-2" rx="5" ry="3" fill="#9a5b2c" stroke="{INK}" stroke-width="1.3"/>'
+            # arms hugging the knees
+            f'<path d="M-6,-14 q-3,8 2,10 M6,-14 q3,8 -2,10" fill="none" stroke="{INK}" stroke-width="1.4"/>'
+            # head
+            f'<circle cx="-8" cy="-25" r="3" fill="#9a5b2c" stroke="{INK}" stroke-width="1.2"/>'
+            f'<circle cx="8" cy="-25" r="3" fill="#9a5b2c" stroke="{INK}" stroke-width="1.2"/>'
+            f'<circle cx="0" cy="-24" r="8" fill="#9a5b2c" stroke="{INK}" stroke-width="1.6"/>'
+            f'<ellipse cx="0" cy="-22.5" rx="5.6" ry="5" fill="{PALE}" stroke="{INK}" stroke-width="0.9"/>'
+            f'<circle cx="-2.2" cy="-24.5" r="1.1" fill="{INK}"/><circle cx="2.2" cy="-24.5" r="1.1" fill="{INK}"/>'
+            f'<path d="M-2,-20.5 q2,1.6 4,0" stroke="{INK}" stroke-width="0.9" fill="none"/>'
+            f'<circle cx="0" cy="-34" r="1.6" fill="{RED}"/>'
+            '</g>')
+
+
+def _knot(cx, cy, r):
+    """A triquetra interlaced with a circle: the Trinity knot."""
+    pts = [(cx + r * math.cos(math.radians(a)), cy + r * math.sin(math.radians(a))) for a in (-90, 30, 150)]
+    d = ""
+    for k in range(3):
+        a, b, far = pts[k], pts[(k + 1) % 3], pts[(k + 2) % 3]
+        # the arc from tip a to tip b bows across the centre towards the far tip
+        ccx, ccy = cx - 0.65 * (far[0] - cx), cy - 0.65 * (far[1] - cy)
+        rho = math.hypot(a[0] - ccx, a[1] - ccy)
+        d += (f"M{_f(a[0])},{_f(a[1])} " if k == 0 else "") + \
+             f"A{_f(rho)},{_f(rho)} 0 0 0 {_f(b[0])},{_f(b[1])} "
+    ring = f'<circle cx="{_f(cx)}" cy="{_f(cy)}" r="{_f(r * 0.58)}" fill="none" stroke="{{c}}" stroke-width="{{w}}"/>'
+    return (ring.format(c=INK, w=6) + f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="6" stroke-linejoin="round"/>'
+            + ring.format(c=RED, w=2.6) + f'<path d="{d}" fill="none" stroke="{GOLD}" stroke-width="3.2" stroke-linejoin="round"/>')
+
+
+def kells_word(word, n):
+    """The SVG for `word`, the n-th decorated word on the page."""
+    letters = [c for c in word.upper() if c in UNCIAL]
+    if not letters:
+        return None
+    big, small = 150 / 2048, 74 / 2048  # scale of the great letter and the rest
+    top_pad, left_pad = 64, 26
+    base = top_pad + 1434 * big
+    pid = f"kw{n}"
+    beasts = BEASTS[n % len(BEASTS)]
+    glyphs, x = [], left_pad
+    for k, c in enumerate(letters):
+        s = big if k == 0 else small
+        x0, x1, ymax = UNCIAL[c]
+        w = (x1 - x0) * s
+        glyphs.append((c, s, x - x0 * s, x, w, base - ymax * s, k))
+        x += w + (6 if k == 0 else 3)
+    end = x
+    width = end + (62 if "knot" in beasts else 14) + 12
+    height = base + 34
+
+    def text(c, s, tx, extra):
+        return (f'<text x="{_f(tx)}" y="{_f(base)}" font-family="Uncial Antiqua, serif" '
+                f'font-size="{_f(2048 * s)}" {extra}>{c}</text>')
+    letters_svg = "".join(text(c, s, tx, "") for c, s, tx, *_ in glyphs)
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {_f(width)} {_f(height)}" '
+           f'width="{_f(width)}" height="{_f(height)}" aria-hidden="true" focusable="false">',
+           "<defs>", _interlace(f"{pid}i"),
+           f'<pattern id="{pid}d" width="7" height="7" patternUnits="userSpaceOnUse">'
+           f'<circle cx="3.5" cy="3.5" r="1.25" fill="{RED}"/></pattern>',
+           f'<mask id="{pid}m"><rect width="{_f(width)}" height="{_f(height)}" fill="black"/>'
+           f'<g fill="white" stroke="white" stroke-width="20" stroke-linejoin="round">{letters_svg}</g>'
+           f'<g fill="black" stroke="black" stroke-width="8" stroke-linejoin="round">{letters_svg}</g></mask>',
+           "</defs>",
+           f'<rect width="{_f(width)}" height="{_f(height)}" fill="url(#{pid}d)" mask="url(#{pid}m)"/>']
+    for c, s, tx, gx, w, gtop, k in glyphs:
+        fill = f"url(#{pid}i)" if k == 0 else COLOURS[(n + k) % len(COLOURS)]
+        out.append(text(c, s, tx, f'fill="{fill}" stroke="{INK}" stroke-width="{5 if k == 0 else 3.5}" '
+                                  f'stroke-linejoin="round" paint-order="stroke"'))
+        out.append(text(c, s, tx, f'fill="none" stroke="{GOLD}" stroke-width="{1.4 if k == 0 else 0.9}"'))
+    c0, s0, tx0, gx0, w0, top0, _ = glyphs[0]
+    last = glyphs[-1]
+    if "serpent" in beasts:
+        out.append(_serpent(left_pad + 6, end - 4, base + 14))
+    if "monkey" in beasts:
+        out.append(_monkey(gx0 + w0 * 0.42, top0 + 3))
+    if "bird" in beasts:
+        if len(glyphs) > 1:
+            perch = 0.18 if last[0] in "HKLD" else 0.5  # on an ascender, or mid-letter
+            out.append(_bird(last[3] + last[4] * perch, last[5] + 2))
+        else:
+            out.append(_bird(gx0 + w0 * 0.8, top0 + 2))
+    if "knot" in beasts:
+        out.append(_knot(end + 32, base - 40, 23))
+    out.append("</svg>")
+    return "".join(out)
+
+
 # --- main -------------------------------------------------------------------
 
 def main():
@@ -201,9 +405,10 @@ def main():
         if fig["layout"] not in LAYOUTS:
             errors.append(f"{name}: layout must be one of {', '.join(LAYOUTS)}")
         width = fig.get("width")
+        limit = 100 if fig.get("diagram") else MAX_WIDTH  # diagrams are exempt
         if width is not None and not (re.fullmatch(r"\d+(\.\d+)?%", str(width))
-                                      and 0 < float(str(width)[:-1]) <= MAX_WIDTH):
-            errors.append(f'{name}: width must be a percentage of the column, at most {MAX_WIDTH}%')
+                                      and 0 < float(str(width)[:-1]) <= limit):
+            errors.append(f'{name}: width must be a percentage of the column, at most {limit}%')
         where = fig.get("where", "after")
         if where not in ("after", "before"):
             errors.append(f'{name}: where must be "after" or "before"')
@@ -254,6 +459,14 @@ def main():
     if errors:
         die("\n  ".join([f"{data_path}: {len(errors)} problem(s):"] + errors))
 
+    # the opening word of the essay and of each section, drawn as in the Book of Kells
+    openings = {}
+    if front.get("decorated_words"):
+        starts = [first] + [next((b[0] for b in body_blocks if b[0] > h), None)
+                            for h in range(first, last + 1) if lines[h - 1].startswith("#")]
+        for n, start in enumerate(s for s in starts if s):
+            openings[start] = n
+
     # the illustrated copy: header, settings, then the body with its figures
     out = lines[:first - 1]
     out += [f"<!-- GENERATED by bin/illustrate.py from {data['source']} and "
@@ -264,7 +477,13 @@ def main():
     for fig_lines in inserts.get(first - 1, []):  # before the first body paragraph
         out += fig_lines + [""]
     for i in range(first, len(lines) + 1):
-        out.append(lines[i - 1])
+        line = lines[i - 1]
+        m = re.match(r"([A-Za-z]+)(.*)$", line) if i in openings else None
+        svg = kells_word(m[1], openings[i]) if m else None
+        if svg:
+            line = (f'<span class="kells-word">{svg}<span class="kells-text">{m[1]}</span></span>'
+                    f'{m[2]}')
+        out.append(line)
         for fig_lines in inserts.get(i, []):
             if out[-1].strip():
                 out.append("")
