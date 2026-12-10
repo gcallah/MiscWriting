@@ -38,9 +38,7 @@ None open.
         than in a separate realm, nothing of the world's intelligible order is
         left in God's thought. Augustine, by contrast, put the forms in God's
         mind as His ideas (*De diversis quaestionibus* 83, q. 46). A clause
-        saying that, with a citation to Λ.9, would carry the claim. Also, a
-        minor point: "the transitory world of the worldly phenomena" (line 217)
-        says "world" twice; "the transitory world of phenomena" says it once.
+        saying that, with a citation to Λ.9, would carry the claim.
 
 -   **2. The via negativa passage and its sources** (lines 92–93).
 
@@ -525,6 +523,7 @@ None open.
         the parenthesis is a sentence of its own. *Twelfth pass.*
 
     -   Aristotle sentence: "the wordly phenomena" → "the worldly phenomena".
+        You then rewrote the phrase as "the world of transitory phenomena".
         *Thirteenth pass.*
 
 -   **"Begotten, not made" is asserted, not earned** (was a weak argument).
@@ -592,8 +591,7 @@ None open.
 
 -   **"The incarnate world of change"** (was under weak argument 1,
     Aristotle). It could make readers think of the Incarnation, which the essay
-    brings in later. It is now "the transitory world of the worldly
-    phenomena".
+    brings in later. It is now "the world of transitory phenomena".
 
 -   **Aquinas made to sound more apophatic than he is** (was under weak
     argument 2, the via negativa). The q.3 prologue was quoted alone. After
