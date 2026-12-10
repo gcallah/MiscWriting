@@ -287,7 +287,7 @@ Ayres, Lewis (2004). *Nicaea and Its Legacy: An Approach to Fourth-Century
 Trinitarian Theology*. Oxford: Oxford University Press.
 
 Barth, Karl (1975). *Church Dogmatics* I/1, 2nd ed. Trans. G.W. Bromiley.
-Edinburgh: T&T Clark.
+Edinburgh: T&T Clark. (First published Munich: Chr. Kaiser, 1932.)
 
 *Catechism of the Catholic Church*. 2nd edition (1997). Vatican City: Libreria
 Editrice Vaticana.
@@ -353,8 +353,8 @@ footnote after the first. -->
     cannot be seen between them" (Tanner 1990, constitution 2).
 
 
-[^4]: Notably, Karl Barth disagreed here, calling this use of analogy "the
-    invention of Antichrist" (1975, p. xiii).
+[^4]: Notably, Karl Barth disagreed here, calling the use of *analogia entis*
+    "the invention of Antichrist" (1975, p. xiii).
 
 
 [^5]: As far as we can determine, no one has yet published the analogy we are
