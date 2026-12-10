@@ -211,9 +211,10 @@ grappled with, on the relation of the forms to their particulars. Plato's
 approach was to regard a particular instance of a form as an inferior "copy" of
 that form. That understanding tended to lead to a contempt for the world of
 particulars, and Gnostic ideas such as the belief that the sensible world was
-created by an evil demiurge. On the other hand, Aristotle emphasized the
-particular, leading him to posit a God who was so totally removed from the world
-that He did not even know it existed.
+created by an evil demiurge. On the other hand, Aristotle gave the particular a
+true independent status from the universal, but at the cost of removing God so
+completely from the incarnate world of change that He did not even know it
+existed.
 
 The problem is that each view is one-sided, and treats the algorithm and its
 implementations as though they could be pulled apart. But the implementations
