@@ -96,9 +96,9 @@ statements about God, they are still severely limited in grasping who God is.
 According to Aquinas, "Because we cannot know what God is, but rather what He is
 not, we have no means for considering how God is, but rather how He is not"
 (*S.Th*, I.  q.3, prologue). Aquinas is speaking of *what* God is, His essence,
-which remains hidden from us. (Though even of the divine essence, Aquinas holds
+which remains hidden from us. (Even of the divine essence, though, Aquinas holds
 that names such as 'good' and 'wise' signify it truly, if imperfectly: see
-*S.Th*, I. q.13, a.2) The Trinity concerns *who* God is, and that God has
+*S.Th*, I. q.13, a.2.) The Trinity concerns *who* God is, and that God has
 revealed: Father, Son, and Holy Spirit. Even so, we know more of who God is not
 than of who He is. Nonetheless, the apophatic method can be a doorway to the
 cataphatic way (that of affirmation).
@@ -238,7 +238,7 @@ individual programmers literally *make* a computer program, but if they are to
 write code that accurately implements an algorithm, they must conform their
 minds, as much as they can, with the idea of the algorithm. To the extent that
 they succeed, their code will be an expression of the self-differentiating
-nature of the idea that was inherent in the idea all along.
+nature that was inherent in the idea all along.
 
 Furthermore, we finite beings are only able to perceive the form itself through
 its implementations. There is simply no way to convey to anyone else what the

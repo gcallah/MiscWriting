@@ -25,10 +25,10 @@ None open.
 
 ## 2. Weak arguments, roughly in order of importance
 
--   **1. The Plato/Aristotle paragraph is shaky** (lines 209–217). Tighten it,
+-   **1. The Plato/Aristotle paragraph is shaky** (lines 211–219). Tighten it,
     add citations, or cut it to one sentence.
 
-    -   **Aristotle** (lines 214–217). The sentence now says Aristotle gave the
+    -   **Aristotle** (lines 216–219). The sentence now says Aristotle gave the
         particular "a true independent status from the universal", which names
         his actual move better than "emphasized the particular" did. But "at the
         cost of" still presents God's not knowing the world as the price of that
@@ -40,23 +40,14 @@ None open.
         mind as His ideas (*De diversis quaestionibus* 83, q. 46). A clause
         saying that, with a citation to Λ.9, would carry the claim. Also, "the
         incarnate world of change" may make readers think of the Incarnation,
-        which the essay brings in at lines 241–249; "the material world of
+        which the essay brings in at lines 243–251; "the material world of
         change" avoids that.
 
--   **2. The via negativa passage and its sources** (lines 93–99).
+-   **2. The via negativa passage and its sources** (lines 93–94).
 
-    -   The q.3 prologue (lines 96–99), quoted alone, makes Aquinas sound more
-        apophatic than he is. In *ST* I q.13 a.2 he argues, against Maimonides,
-        that names like "good" and "wise" signify the divine substance, though
-        imperfectly.  Citing that article would support the paragraph's own
-        point that analogy allows positive statements. One way: after "which
-        remains hidden from us" (line 99), add "(though even of the divine
-        essence, Aquinas holds that names such as 'good' and 'wise' signify it
-        truly, if imperfectly; *S.Th*, I. q.13, a.2)".
-
-    -   "The Trinity speaks of who God is, rather than what He is not" (line 93)
-        overlooks that the apophatic tradition applied negation to the Trinity
-        too. Pseudo-Dionysius, *Mystical Theology* ch. 5, denies that the Cause
+    -   "Since the Trinity speaks of *who* God is, rather than *what* He is not"
+        (lines 93–94) overlooks that the apophatic tradition applied negation to
+        the Trinity too. Pseudo-Dionysius, *Mystical Theology* ch. 5, denies that the Cause
         of all is sonship or fatherhood in any sense we know.
 
 ## 3. Smaller improvements
@@ -69,13 +60,13 @@ None open.
     right after "analogies", so it seems to mean the analogies. "Which may open
     such readers to faithful assent" fixes it.
 
--   **"The idea" twice** (lines 238–239). "The self-differentiating nature of
+-   **"The idea" twice** (lines 240–241). "The self-differentiating nature of
     the idea that was inherent in the idea all along" repeats "the idea". "The
     self-differentiating nature that was inherent in the idea all along" says it
     once. This is minor.
 
--   **The Lateran IV citation** (footnote 3, lines 351–353; bibliography,
-    lines 331–333). The quote comes from the Papal Encyclicals Online text,
+-   **The Lateran IV citation** (footnote 3, lines 353–355; bibliography,
+    lines 333–335). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
     add the volume and page, e.g. "(Tanner 1990, 1:…)".
 
@@ -83,7 +74,7 @@ None open.
 ## Fixed with qualifications
 
 -   **Barth on the *analogia entis*** (lines 78–80, footnote 4 at lines
-    356–357; was weak argument 2, Overclaims).
+    358–359; was weak argument 2, Overclaims).
 
     -   **Now:** "Christian theology affirms… analogical predication" carries
         footnote 4: "Notably, Karl Barth disagreed here, calling the use of
@@ -124,7 +115,7 @@ None open.
             -   Thomas Joseph White, ed., *The Analogy of Being: Invention of
             the Antichrist or the Wisdom of God?* (Eerdmans, 2011).
 
--   **The Son conflated with the Incarnation** (lines 241–249; was weak
+-   **The Son conflated with the Incarnation** (lines 243–251; was weak
     argument 2).
 
     -   **Now:** after John 14:6 the paragraph adds "(Here, it is useful to
@@ -135,29 +126,29 @@ None open.
 
     -   **Still open:**
 
-        -   "Which is the eternal Son" (lines 247–248) says the self-expression
+        -   "Which is the eternal Son" (lines 249–250) says the self-expression
         *is* the Son. Elsewhere the essay says it is "analogous to the Son"
-        (lines 224–225), and the Holy Spirit paragraph ends by saying that the
+        (lines 226–227), and the Holy Spirit paragraph ends by saying that the
         idea, its self-expression and its execution "are not persons" (line
-        260). "Which corresponds to the eternal Son" would match "which
+        262). "Which corresponds to the eternal Son" would match "which
         corresponds to the Incarnation" later in the same sentence.
 
         -   A reader may object that an algorithm has "infinitely many"
-        implementations (line 204), but there was only one Incarnation. The
-        parenthetical at lines 225–229 answers the same worry about Sons, and a
+        implementations (line 206), but there was only one Incarnation. The
+        parenthetical at lines 227–231 answers the same worry about Sons, and a
         clause could answer it here. This is minor.
 
--   **Augustine** (lines 125–129; was weak argument 1).
+-   **Augustine** (lines 127–131; was weak argument 1).
 
     -   **Now:** the analogy section names *De Trinitate* and its three
         analogies: lover, beloved and love (Book VIII); mind, knowledge and love
         (Book IX); and memory, understanding and will (Book X). The book numbers
         are right. With Augustine beside Aquinas, the conclusion's "long
-        tradition" (lines 266–267) now has its classic precedent.
+        tradition" (lines 268–269) now has its classic precedent.
 
     -   **Still open:**
 
-        -   **The bibliography entry** (lines 283–284) has no place of
+        -   **The bibliography entry** (lines 285–286) has no place of
         publication and doesn't say the translation is old. Haddan's translation
         was first published by T&T Clark in Edinburgh in 1873, and W.G.T. Shedd
         revised it for the *Nicene and Post-Nicene Fathers* (1887). Adding
@@ -224,7 +215,7 @@ None open.
         now has the self-differentiation, but the Father sentence still borrows
         the "distinct gods" contrast. This is minor.
 
-        -   **Page numbers** (lines 15, 29; bibliography, lines 295–296). The
+        -   **Page numbers** (lines 15, 29; bibliography, lines 297–298). The
         essay now cites "(1984, p. 227)", but p. 227 is the page in the 1940
         Clarendon edition, and I haven't checked the 1984 reprint's pagination.
         Either cite the 1940 edition or confirm that the reprint's pages match.
@@ -237,14 +228,14 @@ None open.
 
     -   **Still open:**
 
-        -   The bibliography cites Founders Online (lines 313–314), but the
+        -   The bibliography cites Founders Online (lines 315–316), but the
         quote was checked only against the 1857 Washington edition, which tidied
         the manuscript.  Either cite Washington vol. 7, p. 210, or check the
         wording on Founders Online and add the URL.
 
         -   Optional: the sentence tying the sceptic's charge to the univocal
         reading (below) is not in the draft. It could follow line 13 or the
-        definition of "univocal" at lines 105–106.
+        definition of "univocal" at lines 107–108.
 
     -   **Original note:** these were verified against H.A. Washington, ed.,
         *The Writings of Thomas Jefferson*, vol. 7 (New York: John C. Riker,
@@ -272,17 +263,17 @@ None open.
         thing. That is the univocal reading the analogy section explains, so one
         sentence could tie the two together.
 
--   **Source of the Sayers passage** (lines 154–180; was a smaller
+-   **Source of the Sayers passage** (lines 156–182; was a smaller
     improvement).
 
     -   **Now:** "She begins by quoting her play, *The Zeal of Thy House*."
 
     -   **Still open:** it is still unclear whether the bracketed glosses ("[or
-        act]", "[not in time…]", "[or Activity]"; lines 157, 162, 168) are
+        act]", "[not in time…]", "[or Activity]"; lines 159, 164, 170) are
         Sayers' or the authors'.  Check the 2004 edition, p. 28, and mark them,
         e.g. "(brackets in the original)".
 
--   **Related work to position against** (footnote 5, lines 360–363; was
+-   **Related work to position against** (footnote 5, lines 362–365; was
     section 5).
 
     -   **Now:** footnote 5 claims the analogy is new and cites Lethen 2022 and
@@ -296,7 +287,7 @@ None open.
         sharpen it.
 
         -   Poythress gives execution to the Son, where the essay gives it to
-        the Spirit (lines 251–262). That is worth a footnote.
+        the Spirit (lines 253–264). That is worth a footnote.
 
         -   **Correction to my earlier note on Haecker:** I said it "argues the
         opposite: that computational consistency collapses the Trinity." The
@@ -378,9 +369,9 @@ None open.
     it. "Typo pass" means it was fixed in `TrinitarianMeditation.md` on 29
     November 2026, "Second pass" on 30 November 2026, "Third pass", "Fourth
     pass" and "Fifth pass" on 1 December 2026, "Sixth pass" on 5 December 2026
-    (the Anselm and via negativa revision), and "Seventh pass" to "Eleventh
+    (the Anselm and via negativa revision), and "Seventh pass" to "Twelfth
     pass" on 10 December 2026 (the Augustine, *what*/*who*, Plato/Aristotle,
-    Incarnation and Barth revisions).
+    Incarnation, Barth and Aquinas revisions).
 
     -   ¶1: "Janson 1988" → "Hanson 1988". *Typo pass.*
 
@@ -543,6 +534,11 @@ None open.
         Karl (1975). *Church Dogmatics*", and "G. W. Bromiley" → "G.W.
         Bromiley", matching "M.J. Charlesworth". *Eleventh pass.*
 
+    -   Via negativa passage: "(Though even of the divine essence, Aquinas
+        holds…" had no main clause for "Though" → "(Even of the divine essence,
+        though, Aquinas holds…". "a.2) The Trinity" → "a.2.) The Trinity", since
+        the parenthesis is a sentence of its own. *Twelfth pass.*
+
 -   **"Begotten, not made" is asserted, not earned** (was a weak argument).
     The paragraph now says the idea is not different from "its self-expression
     (analogous to the Son), through which the many implementations are made",
@@ -605,6 +601,14 @@ None open.
     the evil demiurge, but the essay has always said that Plato's view "tended
     to lead to" Gnostic ideas such as the evil demiurge, not that the demiurge
     was Plato's.
+
+-   **Aquinas made to sound more apophatic than he is** (was under weak
+    argument 2, the via negativa). The q.3 prologue was quoted alone. After
+    "which remains hidden from us" the passage now adds "(Even of the divine
+    essence, though, Aquinas holds that names such as 'good' and 'wise' signify
+    it truly, if imperfectly: see *S.Th*, I. q.13, a.2.)" That is his answer to
+    Maimonides, and it backs the paragraph's own point that analogy allows
+    positive statements.
 
 -   **The jump from Plato and Aristotle to the algorithm** (was under weak
     argument 1). The next paragraph used to open "each view… treats the
