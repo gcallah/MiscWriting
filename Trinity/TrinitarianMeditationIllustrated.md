@@ -319,13 +319,16 @@ Plato, pointing to the heavens, and Aristotle, gesturing to the earth: detail of
 
 This of course is but one more version of the problem that Plato and Aristotle
 grappled with, on the relation of the forms to their particulars. Plato's
-approach was to regard a particular instance of a form as an inferior "copy" of
-that form. That understanding tended to lead to a contempt for the world of
+approach was to regard a particular instance of a form as a knockoff "copy" of
+that form, like fake Gucci bags imitating real ones.
+That view tended to lead to a contempt for the world of
 particulars, and Gnostic ideas such as the belief that the sensible world was
-created by an evil demiurge. On the other hand, Aristotle gave the particular a
-true independent status from the universal, but at the cost of removing God so
-completely from the world of transitory phenomena that He did not even know it
-existed.
+created by an evil demiurge.
+
+On the other hand, for Aristotle the forms have no independent existence: they
+just exist in the things in the world themselves, and therefore are not in God.
+Thus God's connection to the world is severed; indeed, for him, God's being
+consists in thought thinking itself. (See *Metaphysics*, Λ.9.)
 
 The problem is that each view is one-sided, and treats the idea and its
 manifestations as though they could be pulled apart. But, for example, in the
@@ -426,6 +429,9 @@ eternity, but unfolds gradually in time through the action of the Holy Spirit.
 Anselm (1979). *St Anselm's Proslogion: With A Reply on Behalf of the Fool by
 Gaunilo and The Author's Reply to Gaunilo*. Trans. M.J. Charlesworth. Notre
 Dame: University of Notre Dame Press. (Written 1077–1078.)
+
+Aristotle (1941). *Metaphysics* in *The Basic Works of Aristotle*. Ed. Richard
+McKeon. New York: Random House.
 
 Augustine (2012). *On the Trinity*. Trans. Rev. Arthur West Haddan. Veritatis
 Splendor Publications. (First published Edinburgh: T&T Clark, 1873.)
