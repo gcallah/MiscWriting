@@ -68,10 +68,6 @@ None open.
         he is good and makes the world as an image of an eternal model
         (28a–29e). These locations are from memory.
 
-        -   **Optional: the register.** "A knockoff 'copy'… like fake Gucci bags
-        imitating real ones" (lines 212–213) is more colloquial than the rest of
-        the essay. That is your call.
-
     -   **Unused but available:** Augustine put the forms in God's mind as His
         ideas (*De diversis quaestionibus* 83, q. 46). That is where the
         Christian tradition put the forms that Aristotle took out of God.
