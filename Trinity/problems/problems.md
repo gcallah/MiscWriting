@@ -6,7 +6,7 @@ first line within 80 columns, and don't follow a list with a plain paragraph
 unless a heading comes first. -->
 
 Review notes on the draft by Gene Callahan and Joel Duwai. Last reviewed against
-`TrinitarianMeditation.md` in this repo on 10 December 2026. Line numbers refer
+`TrinitarianMeditation.md` in this repo on 11 December 2026. Line numbers refer
 to that version.
 
 **Verification status:** The Jefferson quotes were checked against a scan of the
@@ -25,22 +25,7 @@ None open.
 
 ## 2. Weak arguments, roughly in order of importance
 
--   **1. The Plato/Aristotle paragraph is shaky** (lines 210–218). Tighten it,
-    add citations, or cut it to one sentence.
-
-    -   **Aristotle** (lines 215–218). The sentence now says Aristotle gave the
-        particular "a true independent status from the universal", which names
-        his actual move better than "emphasized the particular" did. But "at the
-        cost of" still presents God's not knowing the world as the price of that
-        move, and Aristotle's own reason is different: God is thought thinking
-        itself, because the best mind thinks only the best object (*Metaphysics*
-        Λ.9). The link can be made, though. Once the forms are in things rather
-        than in a separate realm, nothing of the world's intelligible order is
-        left in God's thought. Augustine, by contrast, put the forms in God's
-        mind as His ideas (*De diversis quaestionibus* 83, q. 46). A clause
-        saying that, with a citation to Λ.9, would carry the claim.
-
--   **2. The via negativa passage and its sources** (lines 92–93).
+-   **1. The via negativa passage and its sources** (lines 92–93).
 
     -   "Since the Trinity speaks of *who* God is, rather than *what* He is not"
         (line 92) overlooks that the apophatic tradition applied negation to the
@@ -49,16 +34,59 @@ None open.
 
 ## 3. Smaller improvements
 
--   **The Lateran IV citation** (footnote 3, lines 352–354; bibliography,
-    lines 332–334). The quote comes from the Papal Encyclicals Online text,
+-   **The Lateran IV citation** (footnote 3, lines 357–359; bibliography,
+    lines 337–339). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
     add the volume and page, e.g. "(Tanner 1990, 1:…)".
 
 
 ## Fixed with qualifications
 
+-   **The Plato/Aristotle paragraph** (lines 210–220; was weak argument 1).
+
+    -   **Now:** Aristotle has a paragraph of his own (lines 217–220): "for
+        Aristotle the forms have no independent existence: they just exist in
+        the things in the world themselves, and therefore are not in God." It
+        then gives God's being as "thought thinking itself" and cites
+        *Metaphysics* Λ.9, which the bibliography lists in McKeon's *Basic
+        Works* (lines 286–287). That makes the link my note asked for: once the
+        forms are in things, nothing of the world's order is left in God's
+        thought. "At the cost of", which made God's ignorance of the world the
+        price of Aristotle's move, is gone.
+
+    -   **Still open:**
+
+        -   **"Severed"** (line 219). "Thus God's connection to the world is
+        severed" says more than Aristotle does. In Λ.7 God moves the heavens as
+        an object of love, that is, as their final cause (1072b3). In Λ.10 the
+        good is in the world's order as well as apart from it, as a general is
+        in an army (1075a11–15). What Aristotle cuts off is God's knowledge of
+        the world, which the old sentence said ("He did not even know it
+        existed"). "Thus God's knowledge of the world is severed" would be
+        accurate. These locations are from memory.
+
+        -   **The bibliography entry** (lines 286–287) names no translator,
+        though the other translated works do ("Trans. M.J. Charlesworth"). The
+        *Basic Works* reprints the Oxford translations, so its *Metaphysics* is
+        presumably W.D. Ross's. Check the contents page, then add "Trans. W.D.
+        Ross."
+
+        -   **Optional: a citation for Plato.** Aristotle now has one, and Plato
+        doesn't. For "copy", *Republic* X (596–598): the painter's bed imitates
+        the carpenter's, which imitates the form. The *Timaeus* would cover the
+        demiurge too, since there a good craftsman makes the world as an image
+        of an eternal model (28a–29e). These locations are from memory.
+
+        -   **Optional: the register.** "A knockoff 'copy'… like fake Gucci bags
+        imitating real ones" (lines 212–213) is more colloquial than the rest of
+        the essay. That is your call.
+
+    -   **Unused but available:** Augustine put the forms in God's mind as His
+        ideas (*De diversis quaestionibus* 83, q. 46). That is where the
+        Christian tradition put the forms that Aristotle took out of God.
+
 -   **Barth on the *analogia entis*** (lines 77–79, footnote 4 at lines
-    357–358; was weak argument 2, Overclaims).
+    362–363; was weak argument 2, Overclaims).
 
     -   **Now:** "Christian theology affirms… analogical predication" carries
         footnote 4: "Notably, Karl Barth disagreed here, calling the use of
@@ -99,7 +127,7 @@ None open.
             -   Thomas Joseph White, ed., *The Analogy of Being: Invention of
             the Antichrist or the Wisdom of God?* (Eerdmans, 2011).
 
--   **The Son conflated with the Incarnation** (lines 242–250; was weak
+-   **The Son conflated with the Incarnation** (lines 244–252; was weak
     argument 2).
 
     -   **Now:** after John 14:6 the paragraph adds "(Here, it is useful to
@@ -110,16 +138,16 @@ None open.
 
     -   **Still open:**
 
-        -   "Which is the eternal Son" (lines 248–249) says the self-expression
+        -   "Which is the eternal Son" (lines 250–251) says the self-expression
         *is* the Son. Elsewhere the essay says it is "analogous to the Son"
-        (lines 225–226), and the Holy Spirit paragraph ends by saying that the
+        (lines 227–228), and the Holy Spirit paragraph ends by saying that the
         idea, its self-expression and its execution "are not persons" (line
-        261). "Which corresponds to the eternal Son" would match "which
+        263). "Which corresponds to the eternal Son" would match "which
         corresponds to the Incarnation" later in the same sentence.
 
         -   A reader may object that an algorithm has "infinitely many"
         implementations (line 205), but there was only one Incarnation. The
-        parenthetical at lines 226–230 answers the same worry about Sons, and a
+        parenthetical at lines 228–232 answers the same worry about Sons, and a
         clause could answer it here. This is minor.
 
 -   **Augustine** (lines 126–130; was weak argument 1).
@@ -128,11 +156,11 @@ None open.
         analogies: lover, beloved and love (Book VIII); mind, knowledge and love
         (Book IX); and memory, understanding and will (Book X). The book numbers
         are right. With Augustine beside Aquinas, the conclusion's "long
-        tradition" (lines 267–268) now has its classic precedent.
+        tradition" (lines 269–270) now has its classic precedent.
 
     -   **Still open:**
 
-        -   **The bibliography entry** (lines 284–285) now ends "(First
+        -   **The bibliography entry** (lines 289–290) now ends "(First
         published Edinburgh: T&T Clark, 1873.)", like the Collingwood and Sayers
         entries. Two small points remain. The 2012 reprint still has no place of
         publication. And "Rev." can go, since no other translator is given a
@@ -198,7 +226,7 @@ None open.
         now has the self-differentiation, but the Father sentence still borrows
         the "distinct gods" contrast. This is minor.
 
-        -   **Page numbers** (lines 15, 29; bibliography, lines 296–297). The
+        -   **Page numbers** (lines 15, 29; bibliography, lines 301–302). The
         essay now cites "(1984, p. 227)", but p. 227 is the page in the 1940
         Clarendon edition, and I haven't checked the 1984 reprint's pagination.
         Either cite the 1940 edition or confirm that the reprint's pages match.
@@ -211,7 +239,7 @@ None open.
 
     -   **Still open:**
 
-        -   The bibliography cites Founders Online (lines 314–315), but the
+        -   The bibliography cites Founders Online (lines 319–320), but the
         quote was checked only against the 1857 Washington edition, which tidied
         the manuscript.  Either cite Washington vol. 7, p. 210, or check the
         wording on Founders Online and add the URL.
@@ -256,7 +284,7 @@ None open.
         Sayers' or the authors'.  Check the 2004 edition, p. 28, and mark them,
         e.g. "(brackets in the original)".
 
--   **Related work to position against** (footnote 5, lines 361–364; was
+-   **Related work to position against** (footnote 5, lines 366–369; was
     section 5).
 
     -   **Now:** footnote 5 claims the analogy is new and cites Lethen 2022 and
@@ -270,7 +298,7 @@ None open.
         sharpen it.
 
         -   Poythress gives execution to the Son, where the essay gives it to
-        the Spirit (lines 252–263). That is worth a footnote.
+        the Spirit (lines 254–265). That is worth a footnote.
 
         -   **Correction to my earlier note on Haecker:** I said it "argues the
         opposite: that computational consistency collapses the Trinity." The
@@ -591,7 +619,9 @@ None open.
 
 -   **"The incarnate world of change"** (was under weak argument 1,
     Aristotle). It could make readers think of the Incarnation, which the essay
-    brings in later. It is now "the world of transitory phenomena".
+    brings in later. It became "the world of transitory phenomena", and the
+    sentence has since been rewritten (see the Plato/Aristotle paragraph under
+    Fixed with qualifications).
 
 -   **Aquinas made to sound more apophatic than he is** (was under weak
     argument 2, the via negativa). The q.3 prologue was quoted alone. After
