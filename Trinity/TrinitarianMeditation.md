@@ -216,7 +216,7 @@ that the sensible world was created by an evil demiurge.
 
 On the other hand, for Aristotle the forms have no independent existence: they
 just exist in the things in the world themselves, and therefore are not in God.
-Thus God's connection to the world is severed; indeed, for him, God's being
+Thus God has no knowledge of the world of phenomena; indeed, for him, God's being
 consists in thought thinking itself. (See *Metaphysics*, Λ.9.)
 
 The problem is that each view is one-sided, and treats the idea and its
@@ -283,8 +283,8 @@ Anselm (1979). *St Anselm's Proslogion: With A Reply on Behalf of the Fool by
 Gaunilo and The Author's Reply to Gaunilo*. Trans. M.J. Charlesworth. Notre
 Dame: University of Notre Dame Press. (Written 1077–1078.)
 
-Aristotle (1941). *Metaphysics* in *The Basic Works of Aristotle*. Ed. Richard
-McKeon. New York: Random House.
+Aristotle (1941). *Metaphysics* in *The Basic Works of Aristotle*. Trans. W.D.
+Ross. New York: Random House.
 
 Augustine (2012). *On the Trinity*. Trans. Rev. Arthur West Haddan. Veritatis
 Splendor Publications. (First published Edinburgh: T&T Clark, 1873.)
