@@ -21,7 +21,8 @@ for example, Ayres 2004, Hanson 1988, and Kelly 1977.) On the other hand, Jewish
 and Muslim monotheists often view it as a re-admission of pagan polytheism into
 polite, Abrahamic society. (See Lasker 2007 or Thomas 1992.) To many sceptics,
 it simply says something ridiculous like 1 = 3, what Thomas Jefferson derided as
-"Trinitarian arithmetic, that three are one, and one is three" (Jefferson 1821).
+"Trinitarian arithmetic, that three are one, and one is three" (Jefferson 1904,
+p. 323).
 
 <figure class="illustration left diagram">
 <a href="graphics/shield-of-the-trinity.svg"><img src="graphics/shield-of-the-trinity.svg" alt="A triangular diagram: the words Father, Son and Holy Spirit at the corners are joined to one another by lines marked &quot;is not&quot;, and to the word God at the centre by lines marked &quot;is&quot;." width="520" height="468" loading="lazy"></a>
@@ -465,8 +466,9 @@ Computers in Charles Babbage's Analytical Engine." *Religions*, 13:8, article
 Hanson, R.P.C. (1988). *The Search for the Christian Doctrine of God: The Arian
 Controversy, 318–381*. Edinburgh: T&T Clark.
 
-Jefferson, Thomas (1821). Letter to Timothy Pickering, 27 February 1821.
-Founders Online, National Archives.
+Jefferson, Thomas (1904). Letter to Timothy Pickering, 27 February 1821, in *The
+Writings of Thomas Jefferson*, Vol. XV. Ed. Andrew A. Lipscomb and Albert Ellery
+Bergh. Washington, DC: The Thomas Jefferson Memorial Association.
 
 Kelly, J.N.D. (1977). *Early Christian Doctrines*, 5th rev. ed. London: A&C
 Black.

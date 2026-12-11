@@ -9,15 +9,16 @@ Review notes on the draft by Gene Callahan and Joel Duwai. Last reviewed against
 `TrinitarianMeditation.md` in this repo on 11 December 2026. Line numbers refer
 to that version.
 
-**Verification status:** The Jefferson quotes were checked against a scan of the
-1857 Washington edition. The Barth location matches several secondary sources.
-Web searches on 29 November 2026 confirmed the bibliographic details for Lethen,
-Haecker and the 2004 Sayers edition. The Collingwood passages were checked on 30
-November 2026 against a scan of the 1940 Clarendon edition on archive.org. The
-Aquinas quote in the via negativa passage was checked on 5 December 2026 against
-the Benziger translation on CCEL: it is in the prologue to *ST* I q.3.
-Everything else was supplied from memory, so confirm editions, page numbers and
-exact wording before citing.
+**Verification status:** The Jefferson quotes were checked against a scan of
+the 1857 Washington edition, and the authors checked the Pickering quote in the
+1904 Memorial edition, vol. XV, p. 323, on 11 December 2026. The Barth location
+matches several secondary sources. Web searches on 29 November 2026 confirmed
+the bibliographic details for Lethen, Haecker and the 2004 Sayers edition. The
+Collingwood passages were checked on 30 November 2026 against a scan of the
+1940 Clarendon edition on archive.org. The Aquinas quote in the via negativa
+passage was checked on 5 December 2026 against the Benziger translation on
+CCEL: it is in the prologue to *ST* I q.3. Everything else was supplied from
+memory, so confirm editions, page numbers and exact wording before citing.
 
 ## 1. Typos and grammar
 
@@ -25,25 +26,25 @@ None open.
 
 ## 2. Weak arguments, roughly in order of importance
 
--   **1. The via negativa passage and its sources** (lines 92–93).
+-   **1. The via negativa passage and its sources** (lines 93–94).
 
     -   "Since the Trinity speaks of *who* God is, rather than *what* He is not"
-        (line 92) overlooks that the apophatic tradition applied negation to the
+        (line 93) overlooks that the apophatic tradition applied negation to the
         Trinity too. Pseudo-Dionysius, *Mystical Theology* ch. 5, denies that
         the Cause of all is sonship or fatherhood in any sense we know.
 
 ## 3. Smaller improvements
 
--   **The Lateran IV citation** (footnote 3, lines 366–368; bibliography,
-    lines 346–348). The quote comes from the Papal Encyclicals Online text,
+-   **The Lateran IV citation** (footnote 3, lines 368–370; bibliography,
+    lines 348–350). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
     add the volume and page, e.g. "(Tanner 1990, 1:…)".
 
 
 ## Fixed with qualifications
 
--   **Barth on the *analogia entis*** (lines 77–79, footnote 4 at lines
-    371–372; was weak argument 2, Overclaims).
+-   **Barth on the *analogia entis*** (lines 78–80, footnote 4 at lines
+    373–374; was weak argument 2, Overclaims).
 
     -   **Now:** "Christian theology affirms… analogical predication" carries
         footnote 4: "Notably, Karl Barth disagreed here, calling the use of
@@ -61,7 +62,7 @@ None open.
         clause saying so, e.g. "though he allowed an analogy of faith
         (*analogia fidei*)", would stop readers taking him to reject analogy
         altogether. The footnote might also sit better on "analogy of being
-        (*analogia entis*)" (line 73) than on "analogical predication".
+        (*analogia entis*)" (line 74) than on "analogical predication".
 
     -   **Original note:** "Christian theology affirms…" ignored Barth's famous
         rejection of the *analogia entis*. A brief mention would show awareness.
@@ -84,7 +85,7 @@ None open.
             -   Thomas Joseph White, ed., *The Analogy of Being: Invention of
             the Antichrist or the Wisdom of God?* (Eerdmans, 2011).
 
--   **The Son conflated with the Incarnation** (lines 247–255; was weak
+-   **The Son conflated with the Incarnation** (lines 248–256; was weak
     argument 2).
 
     -   **Now:** after John 14:6 the paragraph adds "(Here, it is useful to
@@ -95,25 +96,25 @@ None open.
 
     -   **Still open:**
 
-        -   "Which is the eternal Son" (lines 253–254) says the self-expression
+        -   "Which is the eternal Son" (lines 254–255) says the self-expression
         *is* the Son. Elsewhere the essay says it is "analogous to the Son"
-        (lines 230–231), and the Holy Spirit paragraph ends by saying that the
+        (lines 231–232), and the Holy Spirit paragraph ends by saying that the
         idea, its self-expression and its execution "are not persons" (line
-        266). "Which corresponds to the eternal Son" would match "which
+        267). "Which corresponds to the eternal Son" would match "which
         corresponds to the Incarnation" later in the same sentence.
 
         -   A reader may object that an algorithm has "infinitely many"
-        implementations (line 207), but there was only one Incarnation. The
-        parenthetical at lines 231–235 answers the same worry about Sons, and a
+        implementations (line 208), but there was only one Incarnation. The
+        parenthetical at lines 232–236 answers the same worry about Sons, and a
         clause could answer it here. This is minor.
 
--   **Augustine** (lines 126–130; was weak argument 1).
+-   **Augustine** (lines 127–131; was weak argument 1).
 
     -   **Now:** the analogy section names *De Trinitate* and its three
         analogies: lover, beloved and love (Book VIII); mind, knowledge and love
         (Book IX); and memory, understanding and will (Book X). The book numbers
         are right. With Augustine beside Aquinas, the conclusion's "long
-        tradition" (lines 272–273) now has its classic precedent.
+        tradition" (lines 273–274) now has its classic precedent.
 
     -   **Still open:**
 
@@ -126,7 +127,7 @@ None open.
         persons (XV.7.11, XV.22.42), which backs your modalism caveat.  These
         locations are from memory.
 
--   **Collingwood's argument** (lines 15–29; was a smaller improvement, plus
+-   **Collingwood's argument** (lines 16–30; was a smaller improvement, plus
     the typo row on his quote).
 
     -   **Now:** the opening paragraph explains his triad. Belief in the Father
@@ -150,7 +151,7 @@ None open.
     -   **Still open.** Page numbers below are from the 1940 Clarendon edition,
         chapter XXI, "Quicunque Vult", pp. 213–227.
 
-        -   **The Holy Spirit sentence isn't his argument** (lines 25–27).
+        -   **The Holy Spirit sentence isn't his argument** (lines 26–28).
 
             -   For Collingwood, belief in the Holy Ghost meant presupposing
             "that the world of nature, throughout its entire fabric, is a world
@@ -168,7 +169,7 @@ None open.
             no longer implies this was the Greek problem. But the sentence is
             still offered as Collingwood's account of the Holy Spirit.
 
-        -   **Departmental gods** (line 20). Collingwood uses the
+        -   **Departmental gods** (line 21). Collingwood uses the
         anti-polytheism point for the Son, not the Father. Diversity in nature
         comes not from "a diversity, however harmonious, of departmental gods"
         but from "the one activity of the one God as a self-differentiating
@@ -177,27 +178,23 @@ None open.
         now has the self-differentiation, but the Father sentence still borrows
         the "distinct gods" contrast. This is minor.
 
-        -   **Page numbers** (lines 15, 29; bibliography, lines 304–305). The
+        -   **Page numbers** (lines 16, 30; bibliography, lines 305–306). The
         essay now cites "(1984, p. 227)", but p. 227 is the page in the 1940
         Clarendon edition, and I haven't checked the 1984 reprint's pagination.
         Either cite the 1940 edition or confirm that the reprint's pages match.
 
--   **"1 = 3" needs a source** (lines 11–13; was a smaller improvement).
+-   **"1 = 3" needs a source** (lines 11–14; was a smaller improvement).
 
     -   **Now:** the opening paragraph quotes Jefferson's "Trinitarian
-        arithmetic, that three are one, and one is three" (Jefferson 1821), and
-        the bibliography has the Pickering letter.
+        arithmetic, that three are one, and one is three" and cites "(Jefferson
+        1904, p. 323)". The bibliography (lines 323–325) gives the Pickering
+        letter in vol. XV of the 1904 Memorial edition, edited by Lipscomb and
+        Bergh, where you have checked the quote. That replaces the Founders
+        Online entry, whose wording had never been checked.
 
-    -   **Still open:**
-
-        -   The bibliography cites Founders Online (lines 322–323), but the
-        quote was checked only against the 1857 Washington edition, which tidied
-        the manuscript.  Either cite Washington vol. 7, p. 210, or check the
-        wording on Founders Online and add the URL.
-
-        -   Optional: the sentence tying the sceptic's charge to the univocal
-        reading (below) is not in the draft. It could follow line 13 or the
-        definition of "univocal" at lines 106–107.
+    -   **Still open:** optional. The sentence tying the sceptic's charge to
+        the univocal reading (below) is not in the draft. It could follow line
+        14 or the definition of "univocal" at lines 107–108.
 
     -   **Original note:** these were verified against H.A. Washington, ed.,
         *The Writings of Thomas Jefferson*, vol. 7 (New York: John C. Riker,
@@ -225,7 +222,7 @@ None open.
         thing. That is the univocal reading the analogy section explains, so one
         sentence could tie the two together.
 
--   **Related work to position against** (footnote 5, lines 375–378; was
+-   **Related work to position against** (footnote 5, lines 377–380; was
     section 5).
 
     -   **Now:** footnote 5 claims the analogy is new and cites Lethen 2022 and
@@ -239,7 +236,7 @@ None open.
         sharpen it.
 
         -   Poythress gives execution to the Son, where the essay gives it to
-        the Spirit (lines 257–268). That is worth a footnote.
+        the Spirit (lines 258–269). That is worth a footnote.
 
         -   **Correction to my earlier note on Haecker:** I said it "argues the
         opposite: that computational consistency collapses the Trinity." The
