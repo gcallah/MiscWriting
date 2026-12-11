@@ -179,6 +179,7 @@ Finally, she argues that these three aspects are all "one in being":
 
 "And these three are one, each equally in itself the whole work, whereof none
 can exist without other: and this is the image of the Trinity." (2004: 28).
+(Brackets in the original.)
 
 It was the illumination provided by the above analogy that inspired our own
 analogy, using the now ubiquitous concept of an "algorithm."
