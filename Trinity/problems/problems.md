@@ -17,8 +17,11 @@ the bibliographic details for Lethen, Haecker and the 2004 Sayers edition. The
 Collingwood passages were checked on 30 November 2026 against a scan of the
 1940 Clarendon edition on archive.org. The Aquinas quote in the via negativa
 passage was checked on 5 December 2026 against the Benziger translation on
-CCEL: it is in the prologue to *ST* I q.3. Everything else was supplied from
-memory, so confirm editions, page numbers and exact wording before citing.
+CCEL: it is in the prologue to *ST* I q.3. On 11 December 2026 the Sayers
+speech was checked against a scan of the 1937 Harcourt edition of *The Zeal of
+Thy House*, and the Pseudo-Dionysius quotations against a scan of Rolt's 1920
+translation, both on archive.org. Everything else was supplied from memory, so
+confirm editions, page numbers and exact wording before citing.
 
 ## 1. Typos and grammar
 
@@ -26,17 +29,12 @@ None open.
 
 ## 2. Weak arguments, roughly in order of importance
 
--   **1. The via negativa passage and its sources** (lines 93–94).
-
-    -   "Since the Trinity speaks of *who* God is, rather than *what* He is not"
-        (line 93) overlooks that the apophatic tradition applied negation to the
-        Trinity too. Pseudo-Dionysius, *Mystical Theology* ch. 5, denies that
-        the Cause of all is sonship or fatherhood in any sense we know.
+None open.
 
 ## 3. Smaller improvements
 
--   **The Lateran IV citation** (footnote 3, lines 368–370; bibliography,
-    lines 348–350). The quote comes from the Papal Encyclicals Online text,
+-   **The Lateran IV citation** (footnote 3, lines 373–375; bibliography,
+    lines 353–355). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
     add the volume and page, e.g. "(Tanner 1990, 1:…)".
 
@@ -44,7 +42,7 @@ None open.
 ## Fixed with qualifications
 
 -   **Barth on the *analogia entis*** (lines 78–80, footnote 4 at lines
-    373–374; was weak argument 2, Overclaims).
+    378–379; was weak argument 2, Overclaims).
 
     -   **Now:** "Christian theology affirms… analogical predication" carries
         footnote 4: "Notably, Karl Barth disagreed here, calling the use of
@@ -222,10 +220,10 @@ None open.
         thing. That is the univocal reading the analogy section explains, so one
         sentence could tie the two together.
 
--   **Related work to position against** (footnote 5, lines 377–380; was
+-   **Related work to position against** (footnote 6, lines 387–390; was
     section 5).
 
-    -   **Now:** footnote 5 claims the analogy is new and cites Lethen 2022 and
+    -   **Now:** footnote 6 claims the analogy is new and cites Lethen 2022 and
         Haecker 2022. Both are in the bibliography.
 
     -   **Still open:**
@@ -561,6 +559,17 @@ None open.
     sentence has since been rewritten (see the Plato/Aristotle paragraph
     below).
 
+-   **Pseudo-Dionysius and the via negativa** (was weak argument 1). My note
+    said that "Since the Trinity speaks of *who* God is, rather than *what* He
+    is not" overlooked the apophatic treatment of the Trinity, citing *Mystical
+    Theology* ch. 5. That oversimplified him: in the same chapter he says that
+    negation no more applies to the Cause of all than affirmation does ("nor can
+    any affirmation or negation apply to it", Rolt, p. 201). Footnote 5 now says
+    that he treats the Trinity from within the apophatic tradition, quoting "It
+    is not Sonship or Fatherhood" (*The Mystical Theology*, ch. V; Rolt, p.
+    200). The bibliography adds Rolt's translation, filed under the author like
+    Anselm, Aristotle, Augustine and Plato.
+
 -   **Aquinas made to sound more apophatic than he is** (was under weak
     argument 2, the via negativa). The q.3 prologue was quoted alone. After
     "which remains hidden from us" the passage now adds "(Even of the divine
@@ -614,7 +623,7 @@ None open.
     sentence now says "the idea's self-expression is analogous to the Son, and
     through it, the implementations are made", which follows the Creed's
     "begotten, not made… through him all things were made". The parenthetical
-    now says all things "were made through the Son", and footnote 6 cites John
+    now says all things "were made through the Son", and footnote 7 cites John
     1:3.
 
     -   **Unused but available:**
@@ -629,7 +638,7 @@ None open.
         -   Aquinas, *ST* I q.34 a.3: in knowing Himself, God knows every
         creature, so the one Word expresses both the Father and all creatures.
 
--   **The Filioque** (was weak argument 6). Footnote 7 now flags execution
+-   **The Filioque** (was weak argument 6). Footnote 8 now flags execution
     "proceeding" from form and implementation as the Catholic position that
     Orthodox readers might object to.
 

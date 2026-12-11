@@ -91,7 +91,7 @@ addition to what we know of God through divine revelation, analogy is the only
 logical process by which we can positively speak of God, especially as a
 Trinity. The *via negativa*, which states *what* God is not, is the apophatic
 way.  Since the Trinity speaks of *who* God is, rather than *what* He is not,
-our focus is not on the apophatic way. Although analogies allow for positive
+our focus is not on the apophatic way.[^5] Although analogies allow for positive
 statements about God, they are still severely limited in grasping who God is.
 According to Aquinas, "Because we cannot know what God is, but rather what He is
 not, we have no means for considering how God is, but rather how He is not"
@@ -186,7 +186,7 @@ can exist without other: and this is the image of the Trinity." (2004: 28).
 It was the illumination provided by the above analogy that inspired our own
 analogy, using the now ubiquitous concept of an "algorithm."
 
-## The Analogy with Algorithms[^5]
+## The Analogy with Algorithms[^6]
 
 An algorithm is a series of precisely and formally specified steps that can be
 taken to achieve some result. Often the intention is to run the algorithm on a
@@ -232,7 +232,7 @@ analogous to God the Father. And the idea's self-expression is analogous to the
 Son, and through it, the implementations are made.  (Of course, the possibility
 of infinitely many implementations does not mean that there are infinitely many
 Sons, just as the fact that all things in the created world were made through
-the Son[^6] does not mean there are as many Sons as there are entities in
+the Son[^7] does not mean there are as many Sons as there are entities in
 creation.)
 
 It is important to see that the "idea itself" is not something different from
@@ -261,7 +261,7 @@ the algorithm, until we give it life by executing it, on paper, or in our head,
 or on a computer. The generative form is made fully real through its
 implementations by the power of executing it. But that power is also one in
 being with the form and the implementations: we might say the execution of an
-algorithm *proceeds* from its generative form and its implementation.[^7] And
+algorithm *proceeds* from its generative form and its implementation.[^8] And
 this aspect of algorithms is, of course, analogous to the Holy Spirit. And it,
 too, is "one in being" with the idea of the algorithm and its implementation. Of
 course, the idea, its self-expression and its execution are not persons, as the
@@ -272,7 +272,7 @@ Father, the Son and the Holy Spirit are; here, as the Lateran Council warned
 
 We believe that we have shown that our use of analogy for helping us to
 understand better the Trinity is in keeping with a long tradition. Furthermore,
-the fact that the fairly modern idea of an algorithm[^8] displays central
+the fact that the fairly modern idea of an algorithm[^9] displays central
 aspects of the Trinity might give sceptics pause to consider whether they have
 unduly dismissed a concept that, as Collingwood saw it, was a significant
 metaphysical breakthrough.
@@ -339,6 +339,11 @@ Press.
 Plato (1985). *The Republic*. Trans. Richard W. Sterling and William C. Scott.
 New York and London: W.W. Norton & Company.
 
+Pseudo-Dionysius the Areopagite (1920). *The Mystical Theology* in *Dionysius
+the Areopagite on the Divine Names and the Mystical Theology*. Trans. C.E.
+Rolt. London: Society for Promoting Christian Knowledge; New York: The Macmillan
+Company.
+
 Sayers, Dorothy L. (1937). *The Zeal of Thy House*. London: Victor Gollancz
 Limited.
 
@@ -374,21 +379,26 @@ footnote after the first. -->
     "the invention of Antichrist" (1975, p. xiii).
 
 
-[^5]: As far as we can determine, no one has yet published the analogy we are
+[^5]: Pseudo-Dionysius, by contrast, treats the Trinity from within the
+    apophatic tradition: of the Cause of all things he says, "It is not Sonship
+    or Fatherhood" (*The Mystical Theology*, ch. V).
+
+
+[^6]: As far as we can determine, no one has yet published the analogy we are
     using here. There has been other work done in this area (see, for instance,
     Lethen 2022, or Haecker 2022), but nothing appears to overlap with our
     example.
 
 
-[^6]: See John 1:3: "All things were made through him, and without him was not
+[^7]: See John 1:3: "All things were made through him, and without him was not
     any thing made that was made."
 
 
-[^7]: This is, of course, the Catholic position. Orthodox readers might object
+[^8]: This is, of course, the Catholic position. Orthodox readers might object
     here.
 
 
-[^8]: The ancient Greeks had devised a number of algorithms, such as the Sieve
+[^9]: The ancient Greeks had devised a number of algorithms, such as the Sieve
     of Eratosthenes previously mentioned, or "Euclid's Algorithm" for
     calculating greatest common divisors, but they had not formulated the notion
     of an algorithm itself.

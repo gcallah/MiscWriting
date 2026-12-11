@@ -120,7 +120,7 @@ addition to what we know of God through divine revelation, analogy is the only
 logical process by which we can positively speak of God, especially as a
 Trinity. The *via negativa*, which states *what* God is not, is the apophatic
 way.  Since the Trinity speaks of *who* God is, rather than *what* He is not,
-our focus is not on the apophatic way. Although analogies allow for positive
+our focus is not on the apophatic way.[^5] Although analogies allow for positive
 statements about God, they are still severely limited in grasping who God is.
 According to Aquinas, "Because we cannot know what God is, but rather what He is
 not, we have no means for considering how God is, but rather how He is not"
@@ -260,7 +260,7 @@ can exist without other: and this is the image of the Trinity." (2004: 28).
 It was the illumination provided by the above analogy that inspired our own
 analogy, using the now ubiquitous concept of an "algorithm."
 
-## The Analogy with Algorithms[^5]
+## The Analogy with Algorithms[^6]
 
 <span class="kells-word"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 291.9 203" width="291.9" height="203" aria-hidden="true" focusable="false"><defs><pattern id="kw3i" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#1c120a"/><path d="M0,0L40,40" stroke="#1c120a" stroke-width="9"/><path d="M0,0L40,40" stroke="#d4a537" stroke-width="5"/><path d="M40,0L0,40" stroke="#1c120a" stroke-width="9"/><path d="M40,0L0,40" stroke="#d4a537" stroke-width="5"/><path d="M20,0L40,20" stroke="#1c120a" stroke-width="9"/><path d="M20,0L40,20" stroke="#d4a537" stroke-width="5"/><path d="M0,20L20,40" stroke="#1c120a" stroke-width="9"/><path d="M0,20L20,40" stroke="#d4a537" stroke-width="5"/><path d="M20,0L0,20" stroke="#1c120a" stroke-width="9"/><path d="M20,0L0,20" stroke="#d4a537" stroke-width="5"/><path d="M40,20L20,40" stroke="#1c120a" stroke-width="9"/><path d="M40,20L20,40" stroke="#d4a537" stroke-width="5"/><path d="M15,15L25,25" stroke="#1c120a" stroke-width="9" stroke-linecap="butt"/><path d="M15,15L25,25" stroke="#d4a537" stroke-width="5"/><path d="M15,5L5,15" stroke="#1c120a" stroke-width="9" stroke-linecap="butt"/><path d="M15,5L5,15" stroke="#d4a537" stroke-width="5"/><path d="M35,25L25,35" stroke="#1c120a" stroke-width="9" stroke-linecap="butt"/><path d="M35,25L25,35" stroke="#d4a537" stroke-width="5"/><path d="M25,5L35,15" stroke="#1c120a" stroke-width="9" stroke-linecap="butt"/><path d="M25,5L35,15" stroke="#d4a537" stroke-width="5"/><path d="M5,25L15,35" stroke="#1c120a" stroke-width="9" stroke-linecap="butt"/><path d="M5,25L15,35" stroke="#d4a537" stroke-width="5"/></pattern><pattern id="kw3d" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.25" fill="#b1321f"/></pattern><mask id="kw3m"><rect width="291.9" height="203" fill="black"/><g fill="white" stroke="white" stroke-width="20" stroke-linejoin="round"><text x="26.3" y="169" font-family="Uncial Antiqua, serif" font-size="150" >A</text><text x="156.8" y="169" font-family="Uncial Antiqua, serif" font-size="74" >N</text></g><g fill="black" stroke="black" stroke-width="8" stroke-linejoin="round"><text x="26.3" y="169" font-family="Uncial Antiqua, serif" font-size="150" >A</text><text x="156.8" y="169" font-family="Uncial Antiqua, serif" font-size="74" >N</text></g></mask></defs><rect width="291.9" height="203" fill="url(#kw3d)" mask="url(#kw3m)"/><text x="26.3" y="169" font-family="Uncial Antiqua, serif" font-size="150" fill="url(#kw3i)" stroke="#1c120a" stroke-width="5" stroke-linejoin="round" paint-order="stroke">A</text><text x="26.3" y="169" font-family="Uncial Antiqua, serif" font-size="150" fill="none" stroke="#d4a537" stroke-width="1.4">A</text><text x="156.8" y="169" font-family="Uncial Antiqua, serif" font-size="74" fill="#26457a" stroke="#1c120a" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">N</text><text x="156.8" y="169" font-family="Uncial Antiqua, serif" font-size="74" fill="none" stroke="#d4a537" stroke-width="0.9">N</text><path d="M32,180 q-9,-2 -12,-12" fill="none" stroke="#1c120a" stroke-width="4" stroke-linecap="round"/><path d="M32,180 q-9,-2 -12,-12" fill="none" stroke="#3f6f52" stroke-width="2" stroke-linecap="round"/><path d="M32,180 q18.2,14 36.4,0 q18.2,-14 36.4,0 q18.2,14 36.4,0 q18.2,-14 36.4,0 q18.2,14 36.4,0 q8,0 10,-9" fill="none" stroke="#1c120a" stroke-width="11" stroke-linecap="round"/><path d="M32,180 q18.2,14 36.4,0 q18.2,-14 36.4,0 q18.2,14 36.4,0 q18.2,-14 36.4,0 q18.2,14 36.4,0 q8,0 10,-9" fill="none" stroke="#3f6f52" stroke-width="7" stroke-linecap="round"/><path d="M32,180 q18.2,14 36.4,0 q18.2,-14 36.4,0 q18.2,14 36.4,0 q18.2,-14 36.4,0 q18.2,14 36.4,0 q8,0 10,-9" fill="none" stroke="#d4a537" stroke-width="3" stroke-dasharray="3 6"/><g transform="translate(223.9,174) rotate(-35) scale(1.35)"><path d="M10,0 l7,-3 M10,0 l7,3" stroke="#b1321f" stroke-width="1.4" fill="none"/><ellipse cx="2" cy="0" rx="9" ry="6" fill="#3f6f52" stroke="#1c120a" stroke-width="2"/><circle cx="4" cy="-2" r="2.2" fill="#f3d98a" stroke="#1c120a" stroke-width="0.8"/><circle cx="4.5" cy="-2" r="1" fill="#1c120a"/></g><g transform="translate(187.4,119.2) scale(1.55)"><path d="M-3,0 l1,-7 M3,0 l-1,-7" stroke="#1c120a" stroke-width="1.6"/><path d="M-5,0 h4 M1,0 h5" stroke="#1c120a" stroke-width="1.6" stroke-linecap="round"/><path d="M-10,-12 l-16,-2 l14,6 l-14,3 z" fill="#b1321f" stroke="#1c120a" stroke-width="1.2"/><path d="M-12,-10 C-10,-22 8,-24 13,-14 C10,-6 -4,-4 -12,-10 z" fill="#d4a537" stroke="#1c120a" stroke-width="1.6"/><path d="M-9,-13 C-4,-20 6,-20 8,-14 C2,-10 -4,-10 -9,-13 z" fill="#26457a" stroke="#1c120a" stroke-width="1.2"/><path d="M-4,-14 q2,2 4,0 M1,-15 q2,2 4,0" stroke="#f3d98a" stroke-width="0.9" fill="none"/><path d="M9,-17 C14,-24 14,-30 8,-33" fill="none" stroke="#1c120a" stroke-width="5" stroke-linecap="round"/><path d="M9,-17 C14,-24 14,-30 8,-33" fill="none" stroke="#d4a537" stroke-width="2.6" stroke-linecap="round"/><circle cx="7" cy="-34" r="4.6" fill="#d4a537" stroke="#1c120a" stroke-width="1.4"/><path d="M3,-35 l-8,1.5 l8,1.8 z" fill="#b1321f" stroke="#1c120a" stroke-width="0.9"/><circle cx="6.4" cy="-35" r="1.3" fill="#1c120a"/><path d="M9,-38 q4,-4 8,-2" stroke="#b1321f" stroke-width="1.4" fill="none"/></g><circle cx="249.9" cy="129" r="13.3" fill="none" stroke="#1c120a" stroke-width="6"/><path d="M249.9,106 A20.2,20.2 0 0 0 269.9,140.5 A20.2,20.2 0 0 0 230,140.5 A20.2,20.2 0 0 0 249.9,106 " fill="none" stroke="#1c120a" stroke-width="6" stroke-linejoin="round"/><circle cx="249.9" cy="129" r="13.3" fill="none" stroke="#b1321f" stroke-width="2.6"/><path d="M249.9,106 A20.2,20.2 0 0 0 269.9,140.5 A20.2,20.2 0 0 0 230,140.5 A20.2,20.2 0 0 0 249.9,106 " fill="none" stroke="#d4a537" stroke-width="3.2" stroke-linejoin="round"/></svg><span class="kells-text">An</span></span> algorithm is a series of precisely and formally specified steps that can be
 taken to achieve some result. Often the intention is to run the algorithm on a
@@ -342,7 +342,7 @@ analogous to God the Father. And the idea's self-expression is analogous to the
 Son, and through it, the implementations are made.  (Of course, the possibility
 of infinitely many implementations does not mean that there are infinitely many
 Sons, just as the fact that all things in the created world were made through
-the Son[^6] does not mean there are as many Sons as there are entities in
+the Son[^7] does not mean there are as many Sons as there are entities in
 creation.)
 
 <figure class="illustration center portrait" style="--fig-width: 40%">
@@ -389,7 +389,7 @@ the algorithm, until we give it life by executing it, on paper, or in our head,
 or on a computer. The generative form is made fully real through its
 implementations by the power of executing it. But that power is also one in
 being with the form and the implementations: we might say the execution of an
-algorithm *proceeds* from its generative form and its implementation.[^7] And
+algorithm *proceeds* from its generative form and its implementation.[^8] And
 this aspect of algorithms is, of course, analogous to the Holy Spirit. And it,
 too, is "one in being" with the idea of the algorithm and its implementation. Of
 course, the idea, its self-expression and its execution are not persons, as the
@@ -409,7 +409,7 @@ Piero della Francesca, *The Baptism of Christ*, 1450s: the Spirit descends as a 
 
 <span class="kells-word"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 326.6 203" width="326.6" height="203" aria-hidden="true" focusable="false"><defs><pattern id="kw4i" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#1c120a"/><path d="M0,0L40,40" stroke="#1c120a" stroke-width="9"/><path d="M0,0L40,40" stroke="#d4a537" stroke-width="5"/><path d="M40,0L0,40" stroke="#1c120a" stroke-width="9"/><path d="M40,0L0,40" stroke="#d4a537" stroke-width="5"/><path d="M20,0L40,20" stroke="#1c120a" stroke-width="9"/><path d="M20,0L40,20" stroke="#d4a537" stroke-width="5"/><path d="M0,20L20,40" stroke="#1c120a" stroke-width="9"/><path d="M0,20L20,40" stroke="#d4a537" stroke-width="5"/><path d="M20,0L0,20" stroke="#1c120a" stroke-width="9"/><path d="M20,0L0,20" stroke="#d4a537" stroke-width="5"/><path d="M40,20L20,40" stroke="#1c120a" stroke-width="9"/><path d="M40,20L20,40" stroke="#d4a537" stroke-width="5"/><path d="M15,15L25,25" stroke="#1c120a" stroke-width="9" stroke-linecap="butt"/><path d="M15,15L25,25" stroke="#d4a537" stroke-width="5"/><path d="M15,5L5,15" stroke="#1c120a" stroke-width="9" stroke-linecap="butt"/><path d="M15,5L5,15" stroke="#d4a537" stroke-width="5"/><path d="M35,25L25,35" stroke="#1c120a" stroke-width="9" stroke-linecap="butt"/><path d="M35,25L25,35" stroke="#d4a537" stroke-width="5"/><path d="M25,5L35,15" stroke="#1c120a" stroke-width="9" stroke-linecap="butt"/><path d="M25,5L35,15" stroke="#d4a537" stroke-width="5"/><path d="M5,25L15,35" stroke="#1c120a" stroke-width="9" stroke-linecap="butt"/><path d="M5,25L15,35" stroke="#d4a537" stroke-width="5"/></pattern><pattern id="kw4d" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.25" fill="#b1321f"/></pattern><mask id="kw4m"><rect width="326.6" height="203" fill="black"/><g fill="white" stroke="white" stroke-width="20" stroke-linejoin="round"><text x="30.6" y="169" font-family="Uncial Antiqua, serif" font-size="150" >W</text><text x="198.4" y="169" font-family="Uncial Antiqua, serif" font-size="74" >E</text></g><g fill="black" stroke="black" stroke-width="8" stroke-linejoin="round"><text x="30.6" y="169" font-family="Uncial Antiqua, serif" font-size="150" >W</text><text x="198.4" y="169" font-family="Uncial Antiqua, serif" font-size="74" >E</text></g></mask></defs><rect width="326.6" height="203" fill="url(#kw4d)" mask="url(#kw4m)"/><text x="30.6" y="169" font-family="Uncial Antiqua, serif" font-size="150" fill="url(#kw4i)" stroke="#1c120a" stroke-width="5" stroke-linejoin="round" paint-order="stroke">W</text><text x="30.6" y="169" font-family="Uncial Antiqua, serif" font-size="150" fill="none" stroke="#d4a537" stroke-width="1.4">W</text><text x="198.4" y="169" font-family="Uncial Antiqua, serif" font-size="74" fill="#3f6f52" stroke="#1c120a" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">E</text><text x="198.4" y="169" font-family="Uncial Antiqua, serif" font-size="74" fill="none" stroke="#d4a537" stroke-width="0.9">E</text><g transform="translate(97.4,67) scale(1.5)"><path d="M-6,-6 C-16,-2 -18,10 -10,14 C-3,17 2,9 -3,6 C-7,4 -9,9 -6,10" fill="none" stroke="#1c120a" stroke-width="4" stroke-linecap="round"/><path d="M-6,-6 C-16,-2 -18,10 -10,14 C-3,17 2,9 -3,6 C-7,4 -9,9 -6,10" fill="none" stroke="#9a5b2c" stroke-width="2" stroke-linecap="round"/><ellipse cx="0" cy="-9" rx="9" ry="10" fill="#9a5b2c" stroke="#1c120a" stroke-width="1.6"/><ellipse cx="-6" cy="-2" rx="5" ry="3" fill="#9a5b2c" stroke="#1c120a" stroke-width="1.3"/><ellipse cx="6" cy="-2" rx="5" ry="3" fill="#9a5b2c" stroke="#1c120a" stroke-width="1.3"/><path d="M-6,-14 q-3,8 2,10 M6,-14 q3,8 -2,10" fill="none" stroke="#1c120a" stroke-width="1.4"/><circle cx="-8" cy="-25" r="3" fill="#9a5b2c" stroke="#1c120a" stroke-width="1.2"/><circle cx="8" cy="-25" r="3" fill="#9a5b2c" stroke="#1c120a" stroke-width="1.2"/><circle cx="0" cy="-24" r="8" fill="#9a5b2c" stroke="#1c120a" stroke-width="1.6"/><ellipse cx="0" cy="-22.5" rx="5.6" ry="5" fill="#f3d98a" stroke="#1c120a" stroke-width="0.9"/><circle cx="-2.2" cy="-24.5" r="1.1" fill="#1c120a"/><circle cx="2.2" cy="-24.5" r="1.1" fill="#1c120a"/><path d="M-2,-20.5 q2,1.6 4,0" stroke="#1c120a" stroke-width="0.9" fill="none"/><circle cx="0" cy="-34" r="1.6" fill="#b1321f"/></g><g transform="translate(225.8,119.1) scale(1.55)"><path d="M-3,0 l1,-7 M3,0 l-1,-7" stroke="#1c120a" stroke-width="1.6"/><path d="M-5,0 h4 M1,0 h5" stroke="#1c120a" stroke-width="1.6" stroke-linecap="round"/><path d="M-10,-12 l-16,-2 l14,6 l-14,3 z" fill="#b1321f" stroke="#1c120a" stroke-width="1.2"/><path d="M-12,-10 C-10,-22 8,-24 13,-14 C10,-6 -4,-4 -12,-10 z" fill="#d4a537" stroke="#1c120a" stroke-width="1.6"/><path d="M-9,-13 C-4,-20 6,-20 8,-14 C2,-10 -4,-10 -9,-13 z" fill="#26457a" stroke="#1c120a" stroke-width="1.2"/><path d="M-4,-14 q2,2 4,0 M1,-15 q2,2 4,0" stroke="#f3d98a" stroke-width="0.9" fill="none"/><path d="M9,-17 C14,-24 14,-30 8,-33" fill="none" stroke="#1c120a" stroke-width="5" stroke-linecap="round"/><path d="M9,-17 C14,-24 14,-30 8,-33" fill="none" stroke="#d4a537" stroke-width="2.6" stroke-linecap="round"/><circle cx="7" cy="-34" r="4.6" fill="#d4a537" stroke="#1c120a" stroke-width="1.4"/><path d="M3,-35 l-8,1.5 l8,1.8 z" fill="#b1321f" stroke="#1c120a" stroke-width="0.9"/><circle cx="6.4" cy="-35" r="1.3" fill="#1c120a"/><path d="M9,-38 q4,-4 8,-2" stroke="#b1321f" stroke-width="1.4" fill="none"/></g><circle cx="284.6" cy="129" r="13.3" fill="none" stroke="#1c120a" stroke-width="6"/><path d="M284.6,106 A20.2,20.2 0 0 0 304.5,140.5 A20.2,20.2 0 0 0 264.7,140.5 A20.2,20.2 0 0 0 284.6,106 " fill="none" stroke="#1c120a" stroke-width="6" stroke-linejoin="round"/><circle cx="284.6" cy="129" r="13.3" fill="none" stroke="#b1321f" stroke-width="2.6"/><path d="M284.6,106 A20.2,20.2 0 0 0 304.5,140.5 A20.2,20.2 0 0 0 264.7,140.5 A20.2,20.2 0 0 0 284.6,106 " fill="none" stroke="#d4a537" stroke-width="3.2" stroke-linejoin="round"/></svg><span class="kells-text">We</span></span> believe that we have shown that our use of analogy for helping us to
 understand better the Trinity is in keeping with a long tradition. Furthermore,
-the fact that the fairly modern idea of an algorithm[^8] displays central
+the fact that the fairly modern idea of an algorithm[^9] displays central
 aspects of the Trinity might give sceptics pause to consider whether they have
 unduly dismissed a concept that, as Collingwood saw it, was a significant
 metaphysical breakthrough.
@@ -485,6 +485,11 @@ Press.
 Plato (1985). *The Republic*. Trans. Richard W. Sterling and William C. Scott.
 New York and London: W.W. Norton & Company.
 
+Pseudo-Dionysius the Areopagite (1920). *The Mystical Theology* in *Dionysius
+the Areopagite on the Divine Names and the Mystical Theology*. Trans. C.E.
+Rolt. London: Society for Promoting Christian Knowledge; New York: The Macmillan
+Company.
+
 Sayers, Dorothy L. (1937). *The Zeal of Thy House*. London: Victor Gollancz
 Limited.
 
@@ -520,21 +525,26 @@ footnote after the first. -->
     "the invention of Antichrist" (1975, p. xiii).
 
 
-[^5]: As far as we can determine, no one has yet published the analogy we are
+[^5]: Pseudo-Dionysius, by contrast, treats the Trinity from within the
+    apophatic tradition: of the Cause of all things he says, "It is not Sonship
+    or Fatherhood" (*The Mystical Theology*, ch. V).
+
+
+[^6]: As far as we can determine, no one has yet published the analogy we are
     using here. There has been other work done in this area (see, for instance,
     Lethen 2022, or Haecker 2022), but nothing appears to overlap with our
     example.
 
 
-[^6]: See John 1:3: "All things were made through him, and without him was not
+[^7]: See John 1:3: "All things were made through him, and without him was not
     any thing made that was made."
 
 
-[^7]: This is, of course, the Catholic position. Orthodox readers might object
+[^8]: This is, of course, the Catholic position. Orthodox readers might object
     here.
 
 
-[^8]: The ancient Greeks had devised a number of algorithms, such as the Sieve
+[^9]: The ancient Greeks had devised a number of algorithms, such as the Sieve
     of Eratosthenes previously mentioned, or "Euclid's Algorithm" for
     calculating greatest common divisors, but they had not formulated the notion
     of an algorithm itself.
