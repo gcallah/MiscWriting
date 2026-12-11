@@ -34,46 +34,16 @@ None open.
 
 ## 3. Smaller improvements
 
--   **The Lateran IV citation** (footnote 3, lines 360–362; bibliography,
-    lines 340–342). The quote comes from the Papal Encyclicals Online text,
+-   **The Lateran IV citation** (footnote 3, lines 361–363; bibliography,
+    lines 341–343). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
     add the volume and page, e.g. "(Tanner 1990, 1:…)".
 
 
 ## Fixed with qualifications
 
--   **The Plato/Aristotle paragraph** (lines 210–220; was weak argument 1).
-
-    -   **Now:** Aristotle has a paragraph of his own (lines 217–220): the
-        forms "just exist in the things in the world themselves, and therefore
-        are not in God. Thus God has no knowledge of the world of phenomena;
-        indeed, for him, God's being consists in thought thinking itself. (See
-        *Metaphysics*, Λ.9.)" That makes the link my note asked for. "No
-        knowledge of the world" claims no more than Λ.9 does, where the earlier
-        "God's connection to the world is severed" overlooked God as the final
-        cause that moves the heavens (Λ.7). Plato now has a citation too, "(See
-        *Republic*, X.)" (line 215). The bibliography gives the *Metaphysics*
-        with its editor and its translator ("Ed. Richard McKeon.  Trans. W.D.
-        Ross.", lines 286–287) and adds Sterling and Scott's *Republic* (lines
-        334–335).
-
-    -   **Still open:**
-
-        -   **Where the *Republic* citation sits** (line 215). It follows the
-        sentence about the Gnostics' evil demiurge, but *Republic* X supports
-        the "copy" sentence before it: the painter's bed imitates the
-        carpenter's, which imitates the form (596–598). Moving it to follow
-        "imitating real ones" (line 213) would keep readers from looking for the
-        demiurge in the *Republic*. Plato's demiurge is in the *Timaeus*, where
-        he is good and makes the world as an image of an eternal model
-        (28a–29e). These locations are from memory.
-
-    -   **Unused but available:** Augustine put the forms in God's mind as His
-        ideas (*De diversis quaestionibus* 83, q. 46). That is where the
-        Christian tradition put the forms that Aristotle took out of God.
-
 -   **Barth on the *analogia entis*** (lines 77–79, footnote 4 at lines
-    365–366; was weak argument 2, Overclaims).
+    366–367; was weak argument 2, Overclaims).
 
     -   **Now:** "Christian theology affirms… analogical predication" carries
         footnote 4: "Notably, Karl Barth disagreed here, calling the use of
@@ -114,7 +84,7 @@ None open.
             -   Thomas Joseph White, ed., *The Analogy of Being: Invention of
             the Antichrist or the Wisdom of God?* (Eerdmans, 2011).
 
--   **The Son conflated with the Incarnation** (lines 244–252; was weak
+-   **The Son conflated with the Incarnation** (lines 245–253; was weak
     argument 2).
 
     -   **Now:** after John 14:6 the paragraph adds "(Here, it is useful to
@@ -125,16 +95,16 @@ None open.
 
     -   **Still open:**
 
-        -   "Which is the eternal Son" (lines 250–251) says the self-expression
+        -   "Which is the eternal Son" (lines 251–252) says the self-expression
         *is* the Son. Elsewhere the essay says it is "analogous to the Son"
-        (lines 227–228), and the Holy Spirit paragraph ends by saying that the
+        (lines 228–229), and the Holy Spirit paragraph ends by saying that the
         idea, its self-expression and its execution "are not persons" (line
-        263). "Which corresponds to the eternal Son" would match "which
+        264). "Which corresponds to the eternal Son" would match "which
         corresponds to the Incarnation" later in the same sentence.
 
         -   A reader may object that an algorithm has "infinitely many"
         implementations (line 205), but there was only one Incarnation. The
-        parenthetical at lines 228–232 answers the same worry about Sons, and a
+        parenthetical at lines 229–233 answers the same worry about Sons, and a
         clause could answer it here. This is minor.
 
 -   **Augustine** (lines 126–130; was weak argument 1).
@@ -143,11 +113,11 @@ None open.
         analogies: lover, beloved and love (Book VIII); mind, knowledge and love
         (Book IX); and memory, understanding and will (Book X). The book numbers
         are right. With Augustine beside Aquinas, the conclusion's "long
-        tradition" (lines 269–270) now has its classic precedent.
+        tradition" (lines 270–271) now has its classic precedent.
 
     -   **Still open:**
 
-        -   **The bibliography entry** (lines 289–290) now ends "(First
+        -   **The bibliography entry** (lines 290–291) now ends "(First
         published Edinburgh: T&T Clark, 1873.)", like the Collingwood and Sayers
         entries. Two small points remain. The 2012 reprint still has no place of
         publication. And "Rev." can go, since no other translator is given a
@@ -213,7 +183,7 @@ None open.
         now has the self-differentiation, but the Father sentence still borrows
         the "distinct gods" contrast. This is minor.
 
-        -   **Page numbers** (lines 15, 29; bibliography, lines 301–302). The
+        -   **Page numbers** (lines 15, 29; bibliography, lines 302–303). The
         essay now cites "(1984, p. 227)", but p. 227 is the page in the 1940
         Clarendon edition, and I haven't checked the 1984 reprint's pagination.
         Either cite the 1940 edition or confirm that the reprint's pages match.
@@ -226,7 +196,7 @@ None open.
 
     -   **Still open:**
 
-        -   The bibliography cites Founders Online (lines 319–320), but the
+        -   The bibliography cites Founders Online (lines 320–321), but the
         quote was checked only against the 1857 Washington edition, which tidied
         the manuscript.  Either cite Washington vol. 7, p. 210, or check the
         wording on Founders Online and add the URL.
@@ -271,7 +241,7 @@ None open.
         Sayers' or the authors'.  Check the 2004 edition, p. 28, and mark them,
         e.g. "(brackets in the original)".
 
--   **Related work to position against** (footnote 5, lines 369–372; was
+-   **Related work to position against** (footnote 5, lines 370–373; was
     section 5).
 
     -   **Now:** footnote 5 claims the analogy is new and cites Lethen 2022 and
@@ -285,7 +255,7 @@ None open.
         sharpen it.
 
         -   Poythress gives execution to the Son, where the essay gives it to
-        the Spirit (lines 254–265). That is worth a footnote.
+        the Spirit (lines 255–266). That is worth a footnote.
 
         -   **Correction to my earlier note on Haecker:** I said it "argues the
         opposite: that computational consistency collapses the Trinity." The
@@ -607,8 +577,8 @@ None open.
 -   **"The incarnate world of change"** (was under weak argument 1,
     Aristotle). It could make readers think of the Incarnation, which the essay
     brings in later. It became "the world of transitory phenomena", and the
-    sentence has since been rewritten (see the Plato/Aristotle paragraph under
-    Fixed with qualifications).
+    sentence has since been rewritten (see the Plato/Aristotle paragraph
+    below).
 
 -   **Aquinas made to sound more apophatic than he is** (was under weak
     argument 2, the via negativa). The q.3 prologue was quoted alone. After
@@ -625,6 +595,27 @@ None open.
     general terms: each view "treats the idea and its manifestations as though
     they could be pulled apart". Then it turns to the algorithm "for example".
     "The idea" suits Plato, whose own word for a form was *idea*.
+
+-   **The Plato/Aristotle paragraph** (was weak argument 1). Aristotle now
+    has a paragraph of his own: the forms "just exist in the things in the
+    world themselves, and therefore are not in God. Thus God has no knowledge
+    of the world of phenomena; indeed, for him, God's being consists in thought
+    thinking itself. (See *Metaphysics*, Λ.9.)" That links Aristotle's forms to
+    God's ignorance of the world, and claims no more than Λ.9 does. (A
+    passing "God's connection to the world is severed" overlooked God as the
+    final cause that moves the heavens, Λ.7.) Plato's "copy" now cites
+    *Republic* X, right after the "copy" sentence rather than the demiurge one.
+    The bibliography gives the *Metaphysics* with its editor and its translator
+    (McKeon, Ross) and adds Sterling and Scott's *Republic*.
+
+    -   **Unused but available:**
+
+        -   The *Timaeus* for the demiurge, who for Plato is good and makes the
+        world as an image of an eternal model (28a–29e, from memory).
+
+        -   Augustine put the forms in God's mind as His ideas (*De diversis
+        quaestionibus* 83, q. 46). That is where the Christian tradition put
+        the forms that Aristotle took out of God.
 
 -   **"Cataphatic" undefined** (was under weak argument 4). Now "the cataphatic
     way (that of affirmation)".
