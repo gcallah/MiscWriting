@@ -225,7 +225,7 @@ credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sanzio_0
 public domain."""
 
 [[figure]]
-line = 232
+line = 233
 anchor = "does not mean there are as many Sons as there are entities in creation"
 file = "graphics/nicaea-icon.jpg"
 layout = "center"
@@ -239,7 +239,7 @@ credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nicaea_i
 public domain."""
 
 [[figure]]
-line = 242
+line = 243
 anchor = "begotten, not made, by it"
 file = "graphics/sinai-pantocrator.jpg"
 layout = "right"
@@ -251,7 +251,7 @@ credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spas_vse
 public domain."""
 
 [[figure]]
-line = 265
+line = 266
 anchor = "the unlikeness is greater than the likeness"
 file = "graphics/piero-baptism.jpg"
 layout = "center"
@@ -264,7 +264,7 @@ credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Piero_de
 public domain."""
 
 [[figure]]
-line = 274
+line = 275
 anchor = "the fairly modern idea of an algorithm"
 file = "graphics/lovelace-note-g.jpg"
 omit = true  # set aside for now
@@ -280,7 +280,7 @@ credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diagram_
 public domain."""
 
 [[figure]]
-line = 278
+line = 279
 anchor = "The Logos is complete in eternity"
 file = "graphics/kells-in-principio-292r.jpg"
 layout = "center"

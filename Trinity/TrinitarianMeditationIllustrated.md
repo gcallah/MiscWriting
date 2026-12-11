@@ -320,9 +320,10 @@ Plato, pointing to the heavens, and Aristotle, gesturing to the earth: detail of
 This of course is but one more version of the problem that Plato and Aristotle
 grappled with, on the relation of the forms to their particulars. Plato's
 approach was to regard a particular instance of a form as a knockoff "copy" of
-that form, like fake Gucci bags imitating real ones.  That view tended to lead
-to a contempt for the world of particulars, and Gnostic ideas such as the belief
-that the sensible world was created by an evil demiurge. (See *Republic*, X.)
+that form, like fake Gucci bags imitating real ones. (See *Republic*, X.) That
+view tended to lead to a contempt for the world of particulars, and Gnostic
+ideas such as the belief that the sensible world was created by an evil
+demiurge.
 
 On the other hand, for Aristotle the forms have no independent existence: they
 just exist in the things in the world themselves, and therefore are not in God.
