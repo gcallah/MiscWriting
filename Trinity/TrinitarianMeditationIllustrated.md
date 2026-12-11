@@ -322,7 +322,7 @@ grappled with, on the relation of the forms to their particulars. Plato's
 approach was to regard a particular instance of a form as a knockoff "copy" of
 that form, like fake Gucci bags imitating real ones.  That view tended to lead
 to a contempt for the world of particulars, and Gnostic ideas such as the belief
-that the sensible world was created by an evil demiurge.
+that the sensible world was created by an evil demiurge. (See *Republic*, X.)
 
 On the other hand, for Aristotle the forms have no independent existence: they
 just exist in the things in the world themselves, and therefore are not in God.
@@ -429,8 +429,8 @@ Anselm (1979). *St Anselm's Proslogion: With A Reply on Behalf of the Fool by
 Gaunilo and The Author's Reply to Gaunilo*. Trans. M.J. Charlesworth. Notre
 Dame: University of Notre Dame Press. (Written 1077–1078.)
 
-Aristotle (1941). *Metaphysics* in *The Basic Works of Aristotle*. Trans. W.D.
-Ross. New York: Random House.
+Aristotle (1941). *Metaphysics* in *The Basic Works of Aristotle*. Ed. Richard McKeon.
+Trans. W.D.  Ross. New York: Random House.
 
 Augustine (2012). *On the Trinity*. Trans. Rev. Arthur West Haddan. Veritatis
 Splendor Publications. (First published Edinburgh: T&T Clark, 1873.)
@@ -476,6 +476,9 @@ of Models of Generalised Trinitarian Logic." *TheoLogica*, 6:2, pp. 136-161.
 
 Phelan, G.B. (1941). *Saint Thomas and Analogy*. Milwaukee: Marquette University
 Press.
+
+Plato (1985). *The Republic*. Trans. Richard W. Sterling and William C. Scott. New
+York and London: W.W. Norton & Company.
 
 Sayers, Dorothy L. (2004). *The Mind of the Maker*. London: Continuum.  (First
 published London: Methuen, 1941.)
