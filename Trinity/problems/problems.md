@@ -34,8 +34,8 @@ None open.
 
 ## 3. Smaller improvements
 
--   **The Lateran IV citation** (footnote 3, lines 361–363; bibliography,
-    lines 341–343). The quote comes from the Papal Encyclicals Online text,
+-   **The Lateran IV citation** (footnote 3, lines 364–366; bibliography,
+    lines 344–346). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
     add the volume and page, e.g. "(Tanner 1990, 1:…)".
 
@@ -43,7 +43,7 @@ None open.
 ## Fixed with qualifications
 
 -   **Barth on the *analogia entis*** (lines 77–79, footnote 4 at lines
-    366–367; was weak argument 2, Overclaims).
+    369–370; was weak argument 2, Overclaims).
 
     -   **Now:** "Christian theology affirms… analogical predication" carries
         footnote 4: "Notably, Karl Barth disagreed here, calling the use of
@@ -228,14 +228,15 @@ None open.
 -   **Source of the Sayers passage** (lines 155–181; was a smaller
     improvement).
 
-    -   **Now:** "She begins by quoting her play, *The Zeal of Thy House*."
+    -   **Now:** "She begins by quoting her play, *The Zeal of Thy House*." The
+        play is in the bibliography too (Gollancz, 1937; lines 338–339).
 
     -   **Still open:** it is still unclear whether the bracketed glosses ("[or
         act]", "[not in time…]", "[or Activity]"; lines 158, 163, 169) are
         Sayers' or the authors'.  Check the 2004 edition, p. 28, and mark them,
         e.g. "(brackets in the original)".
 
--   **Related work to position against** (footnote 5, lines 370–373; was
+-   **Related work to position against** (footnote 5, lines 373–376; was
     section 5).
 
     -   **Now:** footnote 5 claims the analogy is new and cites Lethen 2022 and

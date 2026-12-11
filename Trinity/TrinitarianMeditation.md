@@ -335,6 +335,9 @@ Press.
 Plato (1985). *The Republic*. Trans. Richard W. Sterling and William C. Scott.
 New York and London: W.W. Norton & Company.
 
+Sayers, Dorothy L. (1937). *The Zeal of Thy House*. London: Victor Gollancz
+Limited.
+
 Sayers, Dorothy L. (2004). *The Mind of the Maker*. London: Continuum.  (First
 published London: Methuen, 1941.)
 
