@@ -230,19 +230,21 @@ but it can convey a sense of what she was up to. She begins by quoting her play,
 *The Zeal of Thy House*:
 
 "For every work \[or act\] of creation is threefold, an earthly trinity to match
-the heavenly."
+the heavenly." (Brackets in the original.)
 
 She then turns to the aspect of art that is analogous to the Father:
 
 "First, \[not in time, but merely in order of enumeration\] there is the
 Creative Idea, passionless, timeless, beholding the whole work complete at once,
-the end in the beginning: and this is the image of the Father."
+the end in the beginning: and this is the image of the Father." (Brackets in the
+original.)
 
 Naturally, she next finds the analogy for the Son:
 
 "Second: there is the Creative Energy \[or Activity\] begotten of that idea,
 working in time from the beginning to the end, with sweat and passion, being
-incarnate in the bonds of matter: and this is the image of the Word."
+incarnate in the bonds of matter: and this is the image of the Word." (Brackets
+in the original.)
 
 Then she describes the analogy for the Holy Spirit as follows:
 
@@ -253,7 +255,6 @@ Finally, she argues that these three aspects are all "one in being":
 
 "And these three are one, each equally in itself the whole work, whereof none
 can exist without other: and this is the image of the Trinity." (2004: 28).
-(Brackets in the original.)
 
 It was the illumination provided by the above analogy that inspired our own
 analogy, using the now ubiquitous concept of an "algorithm."

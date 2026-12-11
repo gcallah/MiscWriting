@@ -34,8 +34,8 @@ None open.
 
 ## 3. Smaller improvements
 
--   **The Lateran IV citation** (footnote 3, lines 365–367; bibliography,
-    lines 345–347). The quote comes from the Papal Encyclicals Online text,
+-   **The Lateran IV citation** (footnote 3, lines 366–368; bibliography,
+    lines 346–348). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
     add the volume and page, e.g. "(Tanner 1990, 1:…)".
 
@@ -43,7 +43,7 @@ None open.
 ## Fixed with qualifications
 
 -   **Barth on the *analogia entis*** (lines 77–79, footnote 4 at lines
-    370–371; was weak argument 2, Overclaims).
+    371–372; was weak argument 2, Overclaims).
 
     -   **Now:** "Christian theology affirms… analogical predication" carries
         footnote 4: "Notably, Karl Barth disagreed here, calling the use of
@@ -84,7 +84,7 @@ None open.
             -   Thomas Joseph White, ed., *The Analogy of Being: Invention of
             the Antichrist or the Wisdom of God?* (Eerdmans, 2011).
 
--   **The Son conflated with the Incarnation** (lines 246–254; was weak
+-   **The Son conflated with the Incarnation** (lines 247–255; was weak
     argument 2).
 
     -   **Now:** after John 14:6 the paragraph adds "(Here, it is useful to
@@ -95,16 +95,16 @@ None open.
 
     -   **Still open:**
 
-        -   "Which is the eternal Son" (lines 252–253) says the self-expression
+        -   "Which is the eternal Son" (lines 253–254) says the self-expression
         *is* the Son. Elsewhere the essay says it is "analogous to the Son"
-        (lines 229–230), and the Holy Spirit paragraph ends by saying that the
+        (lines 230–231), and the Holy Spirit paragraph ends by saying that the
         idea, its self-expression and its execution "are not persons" (line
-        265). "Which corresponds to the eternal Son" would match "which
+        266). "Which corresponds to the eternal Son" would match "which
         corresponds to the Incarnation" later in the same sentence.
 
         -   A reader may object that an algorithm has "infinitely many"
-        implementations (line 206), but there was only one Incarnation. The
-        parenthetical at lines 230–234 answers the same worry about Sons, and a
+        implementations (line 207), but there was only one Incarnation. The
+        parenthetical at lines 231–235 answers the same worry about Sons, and a
         clause could answer it here. This is minor.
 
 -   **Augustine** (lines 126–130; was weak argument 1).
@@ -113,7 +113,7 @@ None open.
         analogies: lover, beloved and love (Book VIII); mind, knowledge and love
         (Book IX); and memory, understanding and will (Book X). The book numbers
         are right. With Augustine beside Aquinas, the conclusion's "long
-        tradition" (lines 271–272) now has its classic precedent.
+        tradition" (lines 272–273) now has its classic precedent.
 
     -   **Still open:**
 
@@ -177,7 +177,7 @@ None open.
         now has the self-differentiation, but the Father sentence still borrows
         the "distinct gods" contrast. This is minor.
 
-        -   **Page numbers** (lines 15, 29; bibliography, lines 303–304). The
+        -   **Page numbers** (lines 15, 29; bibliography, lines 304–305). The
         essay now cites "(1984, p. 227)", but p. 227 is the page in the 1940
         Clarendon edition, and I haven't checked the 1984 reprint's pagination.
         Either cite the 1940 edition or confirm that the reprint's pages match.
@@ -190,7 +190,7 @@ None open.
 
     -   **Still open:**
 
-        -   The bibliography cites Founders Online (lines 321–322), but the
+        -   The bibliography cites Founders Online (lines 322–323), but the
         quote was checked only against the 1857 Washington edition, which tidied
         the manuscript.  Either cite Washington vol. 7, p. 210, or check the
         wording on Founders Online and add the URL.
@@ -225,7 +225,7 @@ None open.
         thing. That is the univocal reading the analogy section explains, so one
         sentence could tie the two together.
 
--   **Related work to position against** (footnote 5, lines 374–377; was
+-   **Related work to position against** (footnote 5, lines 375–378; was
     section 5).
 
     -   **Now:** footnote 5 claims the analogy is new and cites Lethen 2022 and
@@ -239,7 +239,7 @@ None open.
         sharpen it.
 
         -   Poythress gives execution to the Son, where the essay gives it to
-        the Spirit (lines 256–267). That is worth a footnote.
+        the Spirit (lines 257–268). That is worth a footnote.
 
         -   **Correction to my earlier note on Haecker:** I said it "argues the
         opposite: that computational consistency collapses the Trinity." The
@@ -582,12 +582,12 @@ None open.
 
 -   **Source of the Sayers passage** (was a smaller improvement). "She begins
     by quoting her play, *The Zeal of Thy House*", which is now in the
-    bibliography (Gollancz, 1937). The quotation ends "(2004: 28). (Brackets in
-    the original.)" The passage is the Archangel Michael's closing speech, at
-    the end of scene IV (Harcourt, New York, 1937, pp. 114–115). The play text
-    has none of the bracketed glosses and uses semicolons where the essay has
-    colons, so the essay rightly quotes *The Mind of the Maker*, where Sayers
-    added them.
+    bibliography (Gollancz, 1937). Each of the three quoted paragraphs with
+    brackets is followed by "(Brackets in the original.)" The passage is the
+    Archangel Michael's closing speech, at the end of scene IV (Harcourt, New
+    York, 1937, pp. 114–115). The play text has none of the bracketed glosses
+    and uses semicolons where the essay has colons, so the essay rightly quotes
+    *The Mind of the Maker*, where Sayers added them.
 
 -   **The Plato/Aristotle paragraph** (was weak argument 1). Aristotle now
     has a paragraph of his own: the forms "just exist in the things in the

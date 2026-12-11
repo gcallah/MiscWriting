@@ -156,7 +156,7 @@ credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Masaccio
 public domain."""
 
 [[figure]]
-line = 196
+line = 197
 anchor = "An algorithm is a series of precisely and formally specified steps"
 file = "graphics/long-division.svg"
 layout = "center"
@@ -173,7 +173,7 @@ credit = "Diagram drawn for this essay."  # by diagrams/long_division.py
 # Set aside for now (omit = true): kept here, and its line kept up to date,
 # but left out of the illustrated copy.
 [[figure]]
-line = 196
+line = 197
 anchor = "An algorithm is a series of precisely and formally specified steps"
 file = "graphics/al-khwarizmi-algebra.jpg"
 omit = true
@@ -187,7 +187,7 @@ credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bodleian
 public domain."""
 
 [[figure]]
-line = 196
+line = 197
 anchor = "An algorithm is a series of precisely and formally specified steps"
 file = "graphics/strozzi-eratosthenes.jpg"
 layout = "right"
@@ -199,7 +199,7 @@ credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eratosth
 public domain."""
 
 [[figure]]
-line = 209
+line = 210
 anchor = "That led him to ask"
 file = "graphics/sieve-three-implementations.svg"
 layout = "wide"
@@ -212,7 +212,7 @@ words, on paper, and in Python."""
 credit = "Diagram drawn for this essay."
 
 [[figure]]
-line = 209
+line = 210
 anchor = "That led him to ask"
 file = "graphics/raphael-plato-aristotle.jpg"
 layout = "right"
@@ -225,7 +225,7 @@ credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sanzio_0
 public domain."""
 
 [[figure]]
-line = 234
+line = 235
 anchor = "does not mean there are as many Sons as there are entities in creation"
 file = "graphics/nicaea-icon.jpg"
 layout = "center"
@@ -239,7 +239,7 @@ credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nicaea_i
 public domain."""
 
 [[figure]]
-line = 244
+line = 245
 anchor = "begotten, not made, by it"
 file = "graphics/sinai-pantocrator.jpg"
 layout = "right"
@@ -251,7 +251,7 @@ credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spas_vse
 public domain."""
 
 [[figure]]
-line = 267
+line = 268
 anchor = "the unlikeness is greater than the likeness"
 file = "graphics/piero-baptism.jpg"
 layout = "center"
@@ -264,7 +264,7 @@ credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Piero_de
 public domain."""
 
 [[figure]]
-line = 276
+line = 277
 anchor = "the fairly modern idea of an algorithm"
 file = "graphics/lovelace-note-g.jpg"
 omit = true  # set aside for now
@@ -280,7 +280,7 @@ credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diagram_
 public domain."""
 
 [[figure]]
-line = 280
+line = 281
 anchor = "The Logos is complete in eternity"
 file = "graphics/kells-in-principio-292r.jpg"
 layout = "center"
