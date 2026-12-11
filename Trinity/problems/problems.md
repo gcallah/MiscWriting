@@ -34,8 +34,8 @@ None open.
 
 ## 3. Smaller improvements
 
--   **The Lateran IV citation** (footnote 3, lines 357–359; bibliography,
-    lines 337–339). The quote comes from the Papal Encyclicals Online text,
+-   **The Lateran IV citation** (footnote 3, lines 360–362; bibliography,
+    lines 340–342). The quote comes from the Papal Encyclicals Online text,
     which follows Tanner's translation. Check it against the print edition and
     add the volume and page, e.g. "(Tanner 1990, 1:…)".
 
@@ -44,38 +44,29 @@ None open.
 
 -   **The Plato/Aristotle paragraph** (lines 210–220; was weak argument 1).
 
-    -   **Now:** Aristotle has a paragraph of his own (lines 217–220): "for
-        Aristotle the forms have no independent existence: they just exist in
-        the things in the world themselves, and therefore are not in God." It
-        then gives God's being as "thought thinking itself" and cites
-        *Metaphysics* Λ.9, which the bibliography lists in McKeon's *Basic
-        Works* (lines 286–287). That makes the link my note asked for: once the
-        forms are in things, nothing of the world's order is left in God's
-        thought. "At the cost of", which made God's ignorance of the world the
-        price of Aristotle's move, is gone.
+    -   **Now:** Aristotle has a paragraph of his own (lines 217–220): the
+        forms "just exist in the things in the world themselves, and therefore
+        are not in God. Thus God has no knowledge of the world of phenomena;
+        indeed, for him, God's being consists in thought thinking itself. (See
+        *Metaphysics*, Λ.9.)" That makes the link my note asked for. "No
+        knowledge of the world" claims no more than Λ.9 does, where the earlier
+        "God's connection to the world is severed" overlooked God as the final
+        cause that moves the heavens (Λ.7). Plato now has a citation too, "(See
+        *Republic*, X.)" (line 215). The bibliography gives the *Metaphysics*
+        with its editor and its translator ("Ed. Richard McKeon.  Trans. W.D.
+        Ross.", lines 286–287) and adds Sterling and Scott's *Republic* (lines
+        334–335).
 
     -   **Still open:**
 
-        -   **"Severed"** (line 219). "Thus God's connection to the world is
-        severed" says more than Aristotle does. In Λ.7 God moves the heavens as
-        an object of love, that is, as their final cause (1072b3). In Λ.10 the
-        good is in the world's order as well as apart from it, as a general is
-        in an army (1075a11–15). What Aristotle cuts off is God's knowledge of
-        the world, which the old sentence said ("He did not even know it
-        existed"). "Thus God's knowledge of the world is severed" would be
-        accurate. These locations are from memory.
-
-        -   **The bibliography entry** (lines 286–287) names no translator,
-        though the other translated works do ("Trans. M.J. Charlesworth"). The
-        *Basic Works* reprints the Oxford translations, so its *Metaphysics* is
-        presumably W.D. Ross's. Check the contents page, then add "Trans. W.D.
-        Ross."
-
-        -   **Optional: a citation for Plato.** Aristotle now has one, and Plato
-        doesn't. For "copy", *Republic* X (596–598): the painter's bed imitates
-        the carpenter's, which imitates the form. The *Timaeus* would cover the
-        demiurge too, since there a good craftsman makes the world as an image
-        of an eternal model (28a–29e). These locations are from memory.
+        -   **Where the *Republic* citation sits** (line 215). It follows the
+        sentence about the Gnostics' evil demiurge, but *Republic* X supports
+        the "copy" sentence before it: the painter's bed imitates the
+        carpenter's, which imitates the form (596–598). Moving it to follow
+        "imitating real ones" (line 213) would keep readers from looking for the
+        demiurge in the *Republic*. Plato's demiurge is in the *Timaeus*, where
+        he is good and makes the world as an image of an eternal model
+        (28a–29e). These locations are from memory.
 
         -   **Optional: the register.** "A knockoff 'copy'… like fake Gucci bags
         imitating real ones" (lines 212–213) is more colloquial than the rest of
@@ -86,7 +77,7 @@ None open.
         Christian tradition put the forms that Aristotle took out of God.
 
 -   **Barth on the *analogia entis*** (lines 77–79, footnote 4 at lines
-    362–363; was weak argument 2, Overclaims).
+    365–366; was weak argument 2, Overclaims).
 
     -   **Now:** "Christian theology affirms… analogical predication" carries
         footnote 4: "Notably, Karl Barth disagreed here, calling the use of
@@ -284,7 +275,7 @@ None open.
         Sayers' or the authors'.  Check the 2004 edition, p. 28, and mark them,
         e.g. "(brackets in the original)".
 
--   **Related work to position against** (footnote 5, lines 366–369; was
+-   **Related work to position against** (footnote 5, lines 369–372; was
     section 5).
 
     -   **Now:** footnote 5 claims the analogy is new and cites Lethen 2022 and
