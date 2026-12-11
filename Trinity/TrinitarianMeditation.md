@@ -287,7 +287,7 @@ Dame: University of Notre Dame Press. (Written 1077–1078.)
 Aristotle (1941). *Metaphysics* in *The Basic Works of Aristotle*. Ed. Richard
 McKeon.  Trans. W.D. Ross. New York: Random House.
 
-Augustine (2012). *On the Trinity*. Trans. Rev. Arthur West Haddan. Veritatis
+Augustine (2012). *On the Trinity*. Trans. Arthur West Haddan. Veritatis
 Splendor Publications. (First published Edinburgh: T&T Clark, 1873.)
 
 Ayres, Lewis (2004). *Nicaea and Its Legacy: An Approach to Fourth-Century

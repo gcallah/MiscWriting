@@ -117,12 +117,6 @@ None open.
 
     -   **Still open:**
 
-        -   **The bibliography entry** (lines 290–291) now ends "(First
-        published Edinburgh: T&T Clark, 1873.)", like the Collingwood and Sayers
-        entries. Two small points remain. The 2012 reprint still has no place of
-        publication. And "Rev." can go, since no other translator is given a
-        title.
-
         -   **Optional: tie Augustine to your own analogy.** The paragraph lists
         his analogies but doesn't connect them to the algorithm. Two points from
         Book XV would. The mind's knowledge of itself is an inner word
