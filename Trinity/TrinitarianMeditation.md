@@ -37,10 +37,15 @@ analogy.
 ## The Use of Analogy in Theology
 
 The Trinity is a divine mystery: being a mystery, it is impossible to completely
-comprehend or explain it. This difficulty leads to two approaches to the
-question of the Trinity. The first is outright denial of such a reality, a
+comprehend or explain it. This difficulty leads to three approaches 
+to the question of the Trinity. The first is outright denial of such a reality, a
 position often taken by non-Christians. For them, there is no need to waste time
-trying to comprehend the (non-existent) Trinity. The second is the assent of
+trying to comprehend the (non-existent) Trinity. The second is indifference. 
+According to Kant, "the doctrine of the Trinity, taken literally, has no practical 
+relevance at all, even if we think we understand it; and it is even more clearly 
+irrelevant if we realize that it transcends all our concepts” (1979, p. 65,67). 
+Kant concludes that it makes no difference whether we worship 
+three or ten persons in the Divinity. The third is the assent of
 faith, followed by theology, which is a human attempt to better understand that
 to which we have assented by faith. We will follow the latter path.
 
@@ -128,7 +133,12 @@ For example, extensive use of analogy is found in the works of both Augustine
 and Thomas Aquinas. In *De Trinitate* (*On the Trinity*), Augustine, in fact,
 offers no fewer than three analogies for the Trinity: in Book VIII, that of
 lover, beloved, and love; in Book IX, that of mind, knowledge, and love; and in
-Book X, that of memory, understanding, and will.
+Book X, that of memory, understanding, and will. While the triad in Book VII 
+is interpersonal and relational, those in Books IX and X are psychological 
+and occur within the individual. As regards the psychological development, 
+Augustine argues that if God is to be confessed as threefold, this truth must 
+be reflected somewhere within Christian consciousness, within the psyche 
+of man as imago Dei (cf. Hill 1982, p. 55).
 
 When it comes to Aquinas, the importance of analogy in his thinking cannot be
 overemphasized (see Phelan 1941); it is through the principle of analogy that
@@ -320,9 +330,15 @@ Computers in Charles Babbage's Analytical Engine." *Religions*, 13:8, article
 Hanson, R.P.C. (1988). *The Search for the Christian Doctrine of God: The Arian
 Controversy, 318–381*. Edinburgh: T&T Clark.
 
+Hill, William J (1982). *The Three-Personed God: The Trinity as a Mystery of Salvation*. 
+Washington, D.C.: The Catholic University of America Press.
+
 Jefferson, Thomas (1904). Letter to Timothy Pickering, 27 February 1821, in *The
 Writings of Thomas Jefferson*, Vol. XV. Ed. Andrew A. Lipscomb and Albert Ellery
 Bergh. Washington, DC: The Thomas Jefferson Memorial Association.
+
+Kant, Emmanuel (1979). *The Conflict of Faculties (Der Streit der Facultäten)*. 
+Trans. Mary J. Gregor. Lincoln: University of Nebraska Press. (Written 1798). 
 
 Kelly, J.N.D. (1977). *Early Christian Doctrines*, 5th rev. ed. London: A&C
 Black.
