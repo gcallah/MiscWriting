@@ -518,7 +518,9 @@ footnote after the first. -->
 
 [^3]: As the Fourth Lateran Council (1215) put it, "between creator and creature
     there can be noted no similarity so great that a greater dissimilarity
-    cannot be seen between them" (Tanner 1990, constitution 2).
+    cannot be seen between them" (quia inter creatorem et creaturam non potest
+    tanta similitude notari, quin inter eos maior sit dissimilitudo notanda –
+    Tanner 1990, constitution 2, p. 231-232)
 
 
 [^4]: Notably, Karl Barth disagreed here, calling the use of *analogia entis*
