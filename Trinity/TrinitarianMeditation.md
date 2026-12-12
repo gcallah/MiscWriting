@@ -9,9 +9,9 @@ efforts to reconcile this mystery with the biblical claims of monotheism. (See,
 for example, Ayres 2004, Hanson 1988, and Kelly 1977.) On the other hand, Jewish
 and Muslim monotheists often view it as a re-admission of pagan polytheism into
 polite, Abrahamic society. (See Lasker 2007 or Thomas 1992.) To many sceptics,
-it simply says something ridiculous like 1 = 3, what Thomas Jefferson derided as
-"Trinitarian arithmetic, that three are one, and one is three" (Jefferson 1904,
-p. 323).
+it simply says something ridiculous like 1 = 3: what Thomas Jefferson derided as
+"the incomprehensible jargon of the Trinitarian arithmetic, that three are one,
+and one is three" (Jefferson 1904, p. 323).
 
 Nevertheless, as prominent a philosopher as R.G. Collingwood (1984) contended
 that the doctrine of the Trinity was the philosophical solution to the
@@ -153,7 +153,7 @@ two examples of analogies that can help us to gain understanding of the Trinity.
 The English novelist, translator, and theologian Dorothy Sayers found art
 offered an illuminating image of the Trinity. She devoted an entire book to the
 topic (*The Mind of the Maker*), so a short excerpt cannot do her work justice,
-but it can convey a sense of what she was up to. She begins by quoting her play,
+but it can convey a sense of what she was up to. In it, she quotes her play,
 *The Zeal of Thy House*:
 
 "For every work \[or act\] of creation is threefold, an earthly trinity to match

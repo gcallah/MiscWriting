@@ -36,6 +36,7 @@ clutter GitHub's view of it.
 
 import html
 import math
+import random
 import re
 import sys
 import tomllib
@@ -320,80 +321,265 @@ def _interlace(pid):
     return "".join(out)
 
 
-def _serpent(x0, x1, y):
-    """A serpent along the foot of the word, tail at the left, head raised at
-    the right, its body banded in green and gold."""
+# The beasts are drawn as by a careful hand that is not a trained one: each
+# shape is an irregular outline (a smooth curve through hand-placed points,
+# each nudged a little at random), its colour laid on in a second pass that
+# doesn't quite keep to the line, with a fine ink outline, heavier on the
+# shadow side, and short strokes for fur, feathers and scales. The random
+# nudges are seeded from the word's place on the page, so every build draws
+# the same beasts, but no two of them are drawn quite alike.
+
+def _pt(p):
+    return f"{_f(p[0])},{_f(p[1])}"
+
+
+def _curve(pts, closed=False, corners=()):
+    """The Bezier segments of a smooth curve through pts (a Catmull-Rom
+    spline); the curve comes to a point at each index in corners."""
+    n = len(pts)
+
+    def at(i):
+        return pts[i % n] if closed else pts[min(max(i, 0), n - 1)]
+
+    def tangent(i):
+        if i % n in corners:
+            return (0, 0)
+        (ax, ay), (bx, by) = at(i - 1), at(i + 1)
+        return ((bx - ax) / 6, (by - ay) / 6)
+    segs = []
+    for i in range(n if closed else n - 1):
+        (px, py), (qx, qy), (sx, sy), (tx, ty) = at(i), at(i + 1), tangent(i), tangent(i + 1)
+        segs.append(f"C{_pt((px + sx, py + sy))} {_pt((qx - tx, qy - ty))} {_pt((qx, qy))}")
+    return segs
+
+
+def _by_hand(rng, pts, wobble):
+    """pts, each nudged by up to `wobble` in x and y."""
+    return [(x + rng.uniform(-wobble, wobble), y + rng.uniform(-wobble, wobble)) for x, y in pts]
+
+
+def _shape(rng, pts, fill, ink=0.7, wobble=0.3, corners=(), heavy=None, open_end=False):
+    """A closed shape: a wash of colour, then its ink outline (left open
+    between the last point and the first if open_end), drawn over again more
+    heavily between the indices in `heavy` (the shadow side)."""
+    wash, line = _by_hand(rng, pts, wobble * 1.6), _by_hand(rng, pts, wobble)
+    segs = _curve(line, True, corners)
+    outline = "".join(segs[:-1]) if open_end else "".join(segs) + "Z"
+    out = [f'<path d="M{_pt(wash[0])}{"".join(_curve(wash, True, corners))}Z" fill="{fill}"/>',
+           f'<path d="M{_pt(line[0])}{outline}" fill="none" stroke="{INK}" '
+           f'stroke-width="{_f(ink)}" stroke-linejoin="round" stroke-linecap="round"/>']
+    if heavy:
+        a, b = heavy
+        out.append(f'<path d="M{_pt(line[a])}{"".join(segs[a:b])}" fill="none" stroke="{INK}" '
+                   f'stroke-width="{_f(ink * 1.5)}" stroke-linecap="round"/>')
+    return out
+
+
+def _strokes(rng, lines, width, colour=INK, wobble=0.15):
+    """Short pen strokes (for fur, feathers, scales), each a smooth curve
+    through its points; all in one path."""
+    d = ""
+    for pts in lines:
+        pts = _by_hand(rng, pts, wobble)
+        d += f"M{_pt(pts[0])}" + "".join(_curve(pts))
+    return [f'<path d="{d}" fill="none" stroke="{colour}" stroke-width="{_f(width)}" '
+            'stroke-linecap="round" stroke-linejoin="round"/>']
+
+
+def _dot(x, y, r, colour=INK):
+    return f'<circle cx="{_f(x)}" cy="{_f(y)}" r="{_f(r)}" fill="{colour}"/>'
+
+
+def _ribbon(centre, widths):
+    """The outline of a band along the line `centre`, `widths` wide at its
+    points: down one side and back up the other."""
+    left, right = [], []
+    for i, ((x, y), w) in enumerate(zip(centre, widths)):
+        (ax, ay), (bx, by) = centre[max(i - 1, 0)], centre[min(i + 1, len(centre) - 1)]
+        d = math.hypot(bx - ax, by - ay) or 1
+        nx, ny = -(by - ay) / d * w / 2, (bx - ax) / d * w / 2
+        left.append((x + nx, y + ny))
+        right.append((x - nx, y - ny))
+    return left + right[::-1]
+
+
+def _leaf(base, tip, w):
+    """A narrow leaf (or feather) shape from base to tip, w wide; its tip is
+    point 3."""
+    (bx, by), (tx, ty) = base, tip
+    d = math.hypot(tx - bx, ty - by)
+    nx, ny = -(ty - by) / d, (tx - bx) / d
+
+    def side(t, k):
+        return (bx + (tx - bx) * t + nx * k, by + (ty - by) * t + ny * k)
+    return [base, side(0.35, w / 2), side(0.75, w * 0.32), tip, side(0.75, -w * 0.32), side(0.35, -w / 2)]
+
+
+SNAKE, SNAKE_DARK = "#3f6f52", "#24402f"
+
+
+def _serpent_line(rng, x0, x1, y):
+    """The serpent's spine: the tail curling up at the left, a few uneven
+    waves along the foot of the word, the neck rising at the right."""
     n = max(2, round((x1 - x0) / 34))
-    step = (x1 - x0) / n
-    d = f"M{_f(x0)},{_f(y - 3)}"
+    cuts = [x0] + [x0 + (x1 - x0) * (k + rng.uniform(-0.12, 0.12)) / n for k in range(1, n)] + [x1]
+    pts = [(x0 - 11, y - 14), (x0 - 10, y - 8), (x0 - 6, y - 2.5)]
     for k in range(n):
-        dy = 7 if k % 2 == 0 else -7
-        d += f" q{_f(step / 2)},{_f(dy * 2)} {_f(step)},0"
-    hx, hy = x1 + 10, y - 9
-    d += f" q8,0 {_f(hx - x1)},{_f(hy - y)}"
-    body = (f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="11" stroke-linecap="round"/>'
-            f'<path d="{d}" fill="none" stroke="#3f6f52" stroke-width="7" stroke-linecap="round"/>'
-            f'<path d="{d}" fill="none" stroke="{GOLD}" stroke-width="3" stroke-dasharray="3 6"/>')
-    tail = (f'<path d="M{_f(x0)},{_f(y - 3)} q-9,-2 -12,-12" fill="none" stroke="{INK}" '
-            f'stroke-width="4" stroke-linecap="round"/>'
-            f'<path d="M{_f(x0)},{_f(y - 3)} q-9,-2 -12,-12" fill="none" stroke="#3f6f52" '
-            f'stroke-width="2" stroke-linecap="round"/>')
-    return tail + body + _serpent_head(hx, hy)
+        a, b, amp = cuts[k], cuts[k + 1], rng.uniform(5, 7.5) * (1 if k % 2 == 0 else -1)
+        pts += [(a + (b - a) * t / 5, y + amp * math.sin(math.pi * t / 5)) for t in range(5)]
+    return pts + [(x1, y), (x1 + 4, y - 2), (x1 + 7.5, y - 5)]
 
 
-def _serpent_head(x, y):
-    """The serpent's head, raised at (x, y), its forked tongue out."""
-    return (f'<g transform="translate({_f(x)},{_f(y)}) rotate(-35) scale(1.35)">'
-            f'<path d="M10,0 l7,-3 M10,0 l7,3" stroke="{RED}" stroke-width="1.4" fill="none"/>'
-            f'<ellipse cx="2" cy="0" rx="9" ry="6" fill="#3f6f52" stroke="{INK}" stroke-width="2"/>'
-            f'<circle cx="4" cy="-2" r="2.2" fill="{PALE}" stroke="{INK}" stroke-width="0.8"/>'
-            f'<circle cx="4.5" cy="-2" r="1" fill="{INK}"/></g>')
+def _serpent_widths(rng, spine):
+    """How thick the serpent is along its spine: a fine tail swelling over
+    the first third, then about 7 to the neck."""
+    run = [0.0]
+    for (ax, ay), (bx, by) in zip(spine, spine[1:]):
+        run.append(run[-1] + math.hypot(bx - ax, by - ay))
+    widths = [0.5 + 6.3 * min(1, s / (0.35 * run[-1])) ** 0.8 + rng.uniform(-0.25, 0.25) for s in run]
+    return widths[:-2] + [6, 5.6]
 
 
-def _bird(x, y, flip=False):
-    """A long-necked bird perched with its feet at (x, y)."""
-    s = ' scale(-1,1)' if flip else ''
-    return (f'<g transform="translate({_f(x)},{_f(y)}) scale(1.55){s}">'
-            f'<path d="M-3,0 l1,-7 M3,0 l-1,-7" stroke="{INK}" stroke-width="1.6"/>'
-            f'<path d="M-5,0 h4 M1,0 h5" stroke="{INK}" stroke-width="1.6" stroke-linecap="round"/>'
-            # tail feathers
-            f'<path d="M-10,-12 l-16,-2 l14,6 l-14,3 z" fill="{RED}" stroke="{INK}" stroke-width="1.2"/>'
-            # body
-            f'<path d="M-12,-10 C-10,-22 8,-24 13,-14 C10,-6 -4,-4 -12,-10 z" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/>'
-            # wing, scaled like feathers
-            f'<path d="M-9,-13 C-4,-20 6,-20 8,-14 C2,-10 -4,-10 -9,-13 z" fill="#26457a" stroke="{INK}" stroke-width="1.2"/>'
-            f'<path d="M-4,-14 q2,2 4,0 M1,-15 q2,2 4,0" stroke="{PALE}" stroke-width="0.9" fill="none"/>'
-            # neck and head, looking back over the word
-            f'<path d="M9,-17 C14,-24 14,-30 8,-33" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>'
-            f'<path d="M9,-17 C14,-24 14,-30 8,-33" fill="none" stroke="{GOLD}" stroke-width="2.6" stroke-linecap="round"/>'
-            f'<circle cx="7" cy="-34" r="4.6" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/>'
-            f'<path d="M3,-35 l-8,1.5 l8,1.8 z" fill="{RED}" stroke="{INK}" stroke-width="0.9"/>'
-            f'<circle cx="6.4" cy="-35" r="1.3" fill="{INK}"/>'
-            f'<path d="M9,-38 q4,-4 8,-2" stroke="{RED}" stroke-width="1.4" fill="none"/>'
-            '</g>')
+def _serpent_marks(rng, spine, widths):
+    """Scutes across its belly and dark chevrons down its back."""
+    belly, back = [], []
+    for i in range(3, len(spine) - 2):
+        (ax, ay), (bx, by), w = spine[i - 1], spine[i + 1], widths[i]
+        d = math.hypot(bx - ax, by - ay) or 1
+        ux, uy = (bx - ax) / d, (by - ay) / d
+        x, y = spine[i]
+        belly.append([(x - uy * w * 0.08, y + ux * w * 0.08), (x - uy * w * 0.44, y + ux * w * 0.44)])
+        if i % 2:  # a chevron on the upper half, pointing towards the head
+            cx, cy, k = x + uy * w * 0.2, y - ux * w * 0.2, w * 0.2
+            back.append([(cx - ux + uy * k, cy - uy - ux * k), (cx + ux * 1.4, cy + uy * 1.4),
+                         (cx - ux - uy * k, cy - uy + ux * k)])
+    return _strokes(rng, belly, 0.45) + _strokes(rng, back, 0.9, SNAKE_DARK)
 
 
-def _monkey(x, y):
-    """A monkey squatting on the letter at (x, y), its tail coiled in a spiral."""
-    spiral = "M-6,-6 C-16,-2 -18,10 -10,14 C-3,17 2,9 -3,6 C-7,4 -9,9 -6,10"
-    return (f'<g transform="translate({_f(x)},{_f(y)}) scale(1.5)">'
-            f'<path d="{spiral}" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>'
-            f'<path d="{spiral}" fill="none" stroke="#9a5b2c" stroke-width="2" stroke-linecap="round"/>'
-            # haunches and body
-            f'<ellipse cx="0" cy="-9" rx="9" ry="10" fill="#9a5b2c" stroke="{INK}" stroke-width="1.6"/>'
-            f'<ellipse cx="-6" cy="-2" rx="5" ry="3" fill="#9a5b2c" stroke="{INK}" stroke-width="1.3"/>'
-            f'<ellipse cx="6" cy="-2" rx="5" ry="3" fill="#9a5b2c" stroke="{INK}" stroke-width="1.3"/>'
-            # arms hugging the knees
-            f'<path d="M-6,-14 q-3,8 2,10 M6,-14 q3,8 -2,10" fill="none" stroke="{INK}" stroke-width="1.4"/>'
-            # head
-            f'<circle cx="-8" cy="-25" r="3" fill="#9a5b2c" stroke="{INK}" stroke-width="1.2"/>'
-            f'<circle cx="8" cy="-25" r="3" fill="#9a5b2c" stroke="{INK}" stroke-width="1.2"/>'
-            f'<circle cx="0" cy="-24" r="8" fill="#9a5b2c" stroke="{INK}" stroke-width="1.6"/>'
-            f'<ellipse cx="0" cy="-22.5" rx="5.6" ry="5" fill="{PALE}" stroke="{INK}" stroke-width="0.9"/>'
-            f'<circle cx="-2.2" cy="-24.5" r="1.1" fill="{INK}"/><circle cx="2.2" cy="-24.5" r="1.1" fill="{INK}"/>'
-            f'<path d="M-2,-20.5 q2,1.6 4,0" stroke="{INK}" stroke-width="0.9" fill="none"/>'
-            f'<circle cx="0" cy="-34" r="1.6" fill="{RED}"/>'
-            '</g>')
+def _serpent(rng, x0, x1, y):
+    """A serpent along the foot of the word, tail at the left, head raised at
+    the right."""
+    spine = _serpent_line(rng, x0, x1, y)
+    widths = _serpent_widths(rng, spine)
+    n = len(spine)
+    out = _shape(rng, _ribbon(spine, widths), SNAKE, ink=0.9, wobble=0.25, heavy=(4, n - 2))
+    out += _serpent_marks(rng, spine, widths)
+    (ax, ay), (bx, by) = spine[-2], spine[-1]
+    return "".join(out) + _serpent_head(rng, bx, by, math.degrees(math.atan2(by - ay, bx - ax)))
+
+
+def _serpent_head(rng, x, y, angle):
+    """The serpent's head, its neck at (x, y), pointing at `angle`: a flat
+    wedge with a heavy brow, a small eye and a forked tongue."""
+    head = [(-2, -2.2), (3, -3.8), (8, -4.1), (11.6, -2.7), (14.2, -0.5), (13.6, 1.3), (9, 2.5), (3, 3), (-2, 2.2)]
+    out = [f'<g transform="translate({_f(x)},{_f(y)}) rotate({_f(angle)}) scale(1.3)">']
+    out += _strokes(rng, [[(14, 0.4), (17, 0.5)], [(17, 0.5), (19.2, -1)], [(17, 0.5), (19.2, 2)]], 0.5, RED)
+    out += _shape(rng, head, SNAKE, ink=0.7, wobble=0.2, corners={4}, heavy=(5, 8), open_end=True)
+    out += _strokes(rng, [[(13.8, 0.5), (10.5, 1), (7.4, 0.7)], [(4.5, -3.4), (5.6, -1.6)]], 0.45)
+    out += _strokes(rng, [[(7.6, -3.1), (9.6, -3.3), (11.2, -2.5)]], 0.75)
+    out += [_dot(9.5, -1.7, 0.75), _dot(12.8, -1.1, 0.3), "</g>"]
+    return "".join(out)
+
+
+BIRD_BODY = [(-11, -14), (-5, -19), (2, -21), (6, -24.5), (6.2, -29), (4, -32.6), (1, -34.4), (-0.8, -35.4),
+             (-0.2, -37.4), (2.6, -38.8), (6.5, -37.6), (9.6, -33.5), (10.2, -28.5), (11.4, -23), (13, -17.5),
+             (11.5, -11.5), (6, -8), (-1, -7.4), (-6, -9), (-10, -11)]
+BIRD_WING = [(10, -19), (5, -21.2), (-2, -20), (-8, -17.5), (-14, -14), (-7, -12.4), (0, -11.4), (6, -12.5),
+             (9.5, -15)]
+BIRD_TAIL = [((-9, -13), (-27, -17), "#a3301f"), ((-9, -12), (-28, -10), SNAKE), ((-9, -11), (-25, -4), "#a3301f")]
+
+
+def _bird(rng, x, y):
+    """A long-necked bird perched with its feet at (x, y), looking back over
+    the word."""
+    out = [f'<g transform="translate({_f(x)},{_f(y)}) scale(1.5)">']
+    out += _bird_tail(rng) + _bird_legs(rng)
+    out += _shape(rng, [(-0.4, -37), (-9.5, -35.6), (-0.6, -35.3)], "#9c6b23", ink=0.5, wobble=0.1, corners={0, 1, 2})
+    out += _shape(rng, BIRD_BODY, GOLD, heavy=(14, 18))
+    out += _bird_wing(rng) + _bird_head(rng)
+    return "".join(out + ["</g>"])
+
+
+def _bird_tail(rng):
+    """Three long tail feathers, each with its shaft."""
+    out = []
+    for base, tip, colour in BIRD_TAIL:
+        out += _shape(rng, _leaf(base, tip, 3.6), colour, ink=0.6, wobble=0.2, corners={3})
+    shafts = [[base, ((base[0] + 4 * tip[0]) / 5, (base[1] + 4 * tip[1]) / 5)] for base, tip, _ in BIRD_TAIL]
+    return out + _strokes(rng, shafts, 0.4)
+
+
+def _bird_legs(rng):
+    """Thin legs, the toes gripping the letter."""
+    return _strokes(rng, [[(-1.5, -8), (-2, -4), (-2.5, -0.5)], [(2.5, -8), (2.6, -4), (2.2, -0.5)],
+                          [(-2.5, -0.5), (0, -0.2), (1.6, 0.4)], [(-2.5, -0.5), (-4.6, 0.2)],
+                          [(2.2, -0.5), (4.6, -0.2), (6.2, 0.4)], [(2.2, -0.5), (0.4, 0.3)]], 0.7)
+
+
+def _bird_wing(rng):
+    """The folded wing: the edge of the coverts, a few small feathers above
+    it, and the long primaries."""
+    out = _shape(rng, BIRD_WING, "#26457a", ink=0.6, corners={4})
+    coverts = [[(9, -16.4), (5, -15.6), (0.5, -16.8), (-2, -18.6)], [(7.6, -18.8), (7, -17.4)],
+               [(4.6, -19.4), (4, -17.8)], [(1.6, -19.2), (1, -17.8)]]
+    primaries = [[(-1, -18), (-7, -16), (-12, -14.2)], [(-1, -15.4), (-6.5, -14), (-11, -13.6)],
+                 [(0, -13), (-5, -12.6), (-9, -12.8)]]
+    return out + _strokes(rng, coverts + primaries, 0.45, PALE)
+
+
+def _bird_head(rng):
+    """Eye, eye-stripe, gape, a few crest feathers, and ticks for the
+    feathers of the breast and neck."""
+    out = _strokes(rng, [[(2.6, -36.4), (4.8, -36)], [(-0.5, -36.1), (-6, -35.7)]], 0.4)
+    out += _strokes(rng, [[(5.5, -38), (8, -41.5), (11, -42.5)], [(6.8, -37.6), (10, -40), (12.6, -40)]], 0.5)
+    out += _strokes(rng, [[(11.2, -19.5), (10.4, -18.6)], [(11.6, -15.8), (10.6, -15)], [(9.6, -12.2), (8.8, -11.3)],
+                          [(9, -28), (8.4, -27.2)], [(9.4, -24), (8.7, -23.1)]], 0.4)
+    return out + [_dot(1.8, -36.6, 0.75)]
+
+
+MONKEY, MONKEY_FACE = "#8a5530", "#c9a275"
+MONKEY_BODY = [(1, -23), (-4, -22), (-8, -18), (-10, -11), (-9.5, -5), (-6, -2), (0, -2), (5, -8), (6, -15),
+               (6, -20), (6, -22.5)]
+MONKEY_LEG = [(-7, -9), (0, -12.5), (6.5, -14.5), (8.8, -12.5), (6.5, -6), (4, -2.2), (7, -1.4), (10.5, -0.6),
+              (11.8, 0.2), (4, 0.4), (-1, 0), (-0.5, -2), (2, -6), (3, -10), (-4, -3), (-8, -4.5)]
+MONKEY_ARM = [(-2, -20), (1, -22), (4, -19), (6, -16), (9, -15.2), (11, -14.6), (13, -13), (13.2, -9.8),
+              (11.5, -10.5), (10, -12.6), (6, -12.4), (3, -12.5), (0, -15), (-2, -18)]
+MONKEY_HEAD = [(1, -23), (0, -27), (1.5, -31), (5, -33), (8.5, -32), (10, -30.2), (10.6, -29), (12.8, -27.8),
+               (13.6, -26.2), (13, -24.8), (11.6, -23.6), (8.5, -22.2), (6, -21.5)]
+
+
+def _monkey(rng, x, y):
+    """A monkey squatting on the letter at (x, y), in profile, an arm over
+    its knee and its tail hanging down over the letter."""
+    tail = [(-8, -4), (-12, -2.5), (-14.5, 1.5), (-14.6, 7), (-12, 11.5), (-8.4, 12.4), (-6.6, 9.6), (-8.4, 7.6)]
+    out = [f'<g transform="translate({_f(x)},{_f(y)}) scale(1.5)">']
+    out += _shape(rng, _ribbon(tail, [2.6 - 2 * k / 7 for k in range(8)]), MONKEY, ink=0.6, wobble=0.15)
+    out += _shape(rng, MONKEY_BODY, MONKEY, heavy=(1, 5))
+    out += _shape(rng, MONKEY_LEG, MONKEY, corners={8}, heavy=(8, 11))
+    out += _shape(rng, MONKEY_ARM, MONKEY, corners={7}, heavy=(7, 11))
+    out += _monkey_head(rng) + _monkey_fur(rng)
+    return "".join(out + ["</g>"])
+
+
+def _monkey_head(rng):
+    """The head in profile: a jutting muzzle, a paler bare face, a heavy brow
+    over a small eye, and an ear."""
+    head = _shape(rng, MONKEY_HEAD, MONKEY, heavy=(9, 12))
+    face = _shape(rng, [(8, -30.4), (10.4, -29.8), (13.2, -27.4), (13, -24.9), (10.6, -23.4), (8, -24.8),
+                        (7.4, -28)], MONKEY_FACE, wobble=0.15)
+    out = head[:1] + face[:1] + head[1:]  # the bare face washed in before the head is outlined
+    out += _shape(rng, [(2.2, -30), (4.4, -30.4), (5, -28.3), (3.6, -26.4), (2.2, -27.2)], MONKEY_FACE, ink=0.5,
+                  wobble=0.15)
+    out += _strokes(rng, [[(7.6, -30.3), (9, -30.6), (10.4, -29.8)]], 0.75)
+    out += _strokes(rng, [[(13, -24.9), (10.8, -24.6)], [(3, -29.4), (3.9, -28.2), (3.2, -27.2)]], 0.4)
+    return out + [_dot(9.2, -28.7, 0.7), _dot(13.1, -26.4, 0.3)]
+
+
+def _monkey_fur(rng):
+    """Short strokes for the fur, along the back, the haunch and the crown."""
+    return _strokes(rng, [[(-5, -21), (-6.3, -19.2)], [(-8, -16), (-8.8, -14)], [(-9, -10), (-9.2, -8)],
+                          [(-3, -9.4), (-1, -10.4)], [(1, -11.4), (3, -12.2)], [(3, -32), (4.5, -32.4)],
+                          [(0.2, -27), (0.9, -25.4)], [(2, -21), (2.6, -19.2)]], 0.4)
 
 
 def _knot(cx, cy, r):
@@ -459,19 +645,21 @@ def _painted_letters(pid, n, glyphs):
     return out
 
 
-def _menagerie(beasts, glyphs, end):
-    """The beasts named in `beasts`, on and around the letters."""
+def _menagerie(n, beasts, glyphs, end):
+    """The beasts named in `beasts`, on and around the letters of the n-th
+    decorated word."""
     first, last = glyphs[0], glyphs[-1]
+    rng = random.Random(n)  # the same hand on every build
     out = []
     if "serpent" in beasts:
-        out.append(_serpent(LEFT_PAD + 6, end - 4, BASE + 14))
+        out.append(_serpent(rng, LEFT_PAD + 6, end - 4, BASE + 14))
     if "monkey" in beasts:
-        out.append(_monkey(first.x + first.width * 0.42, first.top + 3))
+        out.append(_monkey(rng, first.x + first.width * 0.42, first.top + 3))
     if "bird" in beasts and len(glyphs) > 1:
         perch = 0.18 if last.char in "HKLD" else 0.5  # on an ascender, or mid-letter
-        out.append(_bird(last.x + last.width * perch, last.top + 2))
+        out.append(_bird(rng, last.x + last.width * perch, last.top + 2))
     elif "bird" in beasts:
-        out.append(_bird(first.x + first.width * 0.8, first.top + 2))
+        out.append(_bird(rng, first.x + first.width * 0.8, first.top + 2))
     if "knot" in beasts:
         out.append(_knot(end + 32, BASE - 40, 23))
     return out
@@ -491,7 +679,7 @@ def kells_word(word, n):
            f'width="{_f(width)}" height="{_f(height)}" aria-hidden="true" focusable="false">')
     return "".join([svg] + _halo(pid, width, height, glyphs)
                    + _painted_letters(pid, n, glyphs)
-                   + _menagerie(beasts, glyphs, end) + ["</svg>"])
+                   + _menagerie(n, beasts, glyphs, end) + ["</svg>"])
 
 
 # --- placing the figures -----------------------------------------------------
