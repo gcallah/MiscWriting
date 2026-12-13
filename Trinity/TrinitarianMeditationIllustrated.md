@@ -171,7 +171,7 @@ For example, extensive use of analogy is found in the works of both Augustine
 and Thomas Aquinas. In *De Trinitate* (*On the Trinity*), Augustine, in fact,
 offers no fewer than three analogies for the Trinity: in Book VIII, that of
 lover, beloved, and love; in Book IX, that of mind, knowledge, and love; and in
-Book X, that of memory, understanding, and will. While the triad in Book VII 
+Book X, that of memory, understanding, and will. While the triad in Book VIII
 is interpersonal and relational, those in Books IX and X are psychological 
 and occur within the individual. As regards the psychological development, 
 Augustine argues that if God is to be confessed as threefold, this truth must 
