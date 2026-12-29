@@ -104,8 +104,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* epigraphs: the quotation under each section heading */
 .essay h2 + blockquote {
-    margin: 0 0 2rem;
-    max-width: 30rem;
+    margin: 0 2rem 2rem;  /* set in a little from the text on both sides */
     border: none;
     background: none;
     padding: 0;
@@ -146,6 +145,7 @@ a:hover { text-decoration-thickness: 2px; }
 @media (max-width: 600px) {
     body { padding: 2rem var(--gutter) 1.5rem; }
     .essay blockquote { padding: 0.6rem 0.8rem; margin-left: 0; margin-right: 0; }
+    .essay h2 + blockquote { margin-left: 1rem; margin-right: 1rem; }
 }
 
 /* pictures in illustrated essays (made by bin/illustrate.py). A theme such as
