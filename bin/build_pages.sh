@@ -12,7 +12,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 ESSAYS=(
-"Semiotics/Literary/GenesisOfDuality7.md|GenesisOfDuality|The Genesis of Duality in Milton's Paradise Lost|An essay in semiotics|A semiotic reading of the Fall in Paradise Lost, through Eco, Jung and Buddhist psychology."
+"Semiotics/Literary/GenesisOfDuality7Illustrated.md|GenesisOfDuality|The Genesis of Duality in Milton's Paradise Lost|An essay in semiotics|A semiotic reading of the Fall in Paradise Lost, through Eco, Jung and Buddhist psychology."
 "Trinity/TrinitarianMeditationIllustrated.md|Trinity|The Algorithm as an Analogy for the Trinity|A meditation on the Trinity|How one algorithm, described in words, run on paper and coded in Python, can help us understand three Persons in one God.|0"
 )
 
@@ -23,6 +23,7 @@ ESSAYS=(
 # picture's place can't be found.
 ILLUSTRATIONS=(
 Trinity/illustrations.toml
+Semiotics/Literary/illustrations.toml
 )
 for data in "${ILLUSTRATIONS[@]}"; do
     python3 bin/illustrate.py "$data"

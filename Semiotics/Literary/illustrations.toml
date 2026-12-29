@@ -1,0 +1,114 @@
+# Pictures for the illustrated version of GenesisOfDuality7.md, published on
+# GitHub Pages at https://gcallah.github.io/MiscWriting/GenesisOfDuality/
+#
+# GenesisOfDuality7.md stays plain. `make pages` (also run by `make github`,
+# and by GitHub on every push to main) calls ../../bin/illustrate.py, which
+# reads it with this file and writes GenesisOfDuality7Illustrated.md, then
+# builds ../../docs/GenesisOfDuality/ from that. One picture per section.
+#
+# How a [[figure]] works (anchor, where, line, layout, width, omit): see the
+# notes at the top of ../../Trinity/illustrations.toml. In short, a figure goes
+# after the paragraph containing its `anchor` phrase (before it, with
+# where = "before"); `line` is kept up to date by the build.
+# Pictures live in graphics/; captions and credits are markdown.
+
+source = "GenesisOfDuality7.md"
+output = "GenesisOfDuality7Illustrated.md"
+
+[[figure]]
+line = 38
+anchor = "Any text may convey to its interpreters a variety of meanings"
+file = "graphics/paradise-lost-1667-title.jpg"
+layout = "right"
+alt = """The printed title page of a seventeenth-century book: "Paradise lost. A Poem
+Written in Ten Books By John Milton. Licensed and Entred according to Order.
+London, 1667"."""
+caption = """The title page of the first edition of *Paradise Lost*, 1667, in ten books.
+Houghton Library, Harvard University."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Houghton_EC65.M6427P.1667aa_-_Paradise_Lost,_1667.jpg),
+public domain."""
+
+[[figure]]
+line = 93
+anchor = "Umberto Eco, following Peirce, argues"
+file = "graphics/paget-crusoe-footprint.jpg"
+layout = "right"
+alt = """An engraving of Robinson Crusoe, in shaggy goatskin clothes and carrying a
+musket, standing on a beach and clutching his head as he stares at a single
+footprint in the sand."""
+caption = """"I stood like one thunderstruck": Crusoe finds the print of a man's naked
+foot on the shore, a sign from which a great deal may be inferred. Walter
+Paget's illustration for *Robinson Crusoe* (Cassell, 1891)."""
+credit = """British Library, via
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:05_Illustration_by_Walter_Paget_for_fine-art_Cassell_edition_(1891)_of_Robinson_Crusoe_-_by_courtesy_of_British_Library.jpg),
+public domain."""
+
+[[figure]]
+line = 220
+anchor = "Two dominant characters in"
+file = "graphics/blake-satan-arousing-rebel-angels.jpg"
+layout = "left"
+alt = """A watercolour of a naked, muscular Satan standing with arms raised high
+above the fallen angels, who lie sprawled in the flames around
+him."""
+caption = """William Blake, *Satan Arousing the Rebel Angels*, 1808, from his
+illustrations to *Paradise Lost* painted for Thomas Butts."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ParadiseLButts1.jpg),
+public domain."""
+
+[[figure]]
+line = 499
+anchor = "The first surprise in the Garden is the matter of its over-luxuriant"
+file = "graphics/brueghel-rubens-garden-of-eden.jpg"
+layout = "wide"
+alt = """A painting of a lush garden crowded with trees, birds and animals (a horse,
+a lion, a tiger, parrots, peacocks, an ostrich), with Adam and Eve at the
+left beneath the tree, Eve handing Adam the fruit."""
+caption = """Jan Brueghel the Elder and Peter Paul Rubens, *The Garden of Eden with the
+Fall of Man*, c. 1615: a paradise of over-luxuriant growth. Mauritshuis,
+The Hague."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Brueghel_de_Oude_en_Peter_Paul_Rubens_-_Het_aards_paradijs_met_de_zondeval_van_Adam_en_Eva.jpg),
+public domain."""
+
+[[figure]]
+line = 613
+anchor = "We now will turn our attention to"
+file = "graphics/blake-temptation-fall-of-eve.jpg"
+layout = "right"
+alt = """A watercolour of Eve beneath the tree of knowledge, a serpent coiled around
+her body, taking the fruit in her mouth, while Adam stands with his back
+turned and lightning strikes the tree."""
+caption = """William Blake, *The Temptation and Fall of Eve*, 1808, from his
+illustrations to *Paradise Lost* painted for Thomas Butts."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ParadiseLButts9.jpg),
+public domain."""
+
+[[figure]]
+line = 685
+where = "before"
+anchor = "So Adam and Eve leave the Garden"
+file = "graphics/blake-expulsion.jpg"
+layout = "left"
+alt = """A watercolour of the archangel Michael leading Adam and Eve by the hand out
+of Eden, beneath a serpent and cherubim on fiery horses, with
+lightning striking at their feet."""
+caption = """William Blake, *The Expulsion from Eden*, 1808, from his illustrations to
+*Paradise Lost* painted for Thomas Butts. Above, the cherubim who will
+guard the gate."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ParadiseLButts12.jpg),
+public domain."""
+
+[[figure]]
+line = 748
+anchor = "Michael Fixler demonstrates strong correspondences"
+file = "graphics/bhavachakra.jpg"
+layout = "right"
+alt = """A Tibetan painting of a fierce, three-eyed deity crowned with skulls who
+holds in his claws and teeth a great wheel divided into the realms of
+existence."""
+caption = """The *Bhavacakra*, or Wheel of Life, held by Yama, lord of death: the six
+realms of Buddhist psychology, the realm of the gods among them, turned by
+the greed, hatred and delusion at its hub. Tibetan, c. 1900. Library of
+Congress."""
+credit = """[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bhavachakra.jpg),
+public domain."""

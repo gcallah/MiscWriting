@@ -24,8 +24,9 @@ The plain essay is never written to. The run fails, naming the figure, if an
 anchor is missing or matches more than one paragraph, or would put a figure
 in the header, the bibliography or the footnotes: fix the data file then.
 
-The essay must start with "# Title", a blank line, and a one-paragraph byline.
-They are copied unchanged (bin/build_pages.sh turns them into the page header).
+The essay must start either with YAML front matter (title, author) or with
+"# Title", a blank line, and a one-paragraph byline. Either is copied unchanged
+(bin/build_pages.sh turns it into the page header).
 With decorated_words = true in [front], the first word of the essay and of
 each section is drawn as an inline SVG in the manner of the Book of Kells (see
 kells_word below). The [front] settings (css, colophon) go to a YAML file
@@ -72,11 +73,18 @@ def paragraphs(lines):
 
 
 def body_limits(lines, blocks, stop_heading):
-    """First and last lines a figure may sit beside: after the byline and
+    """First and last lines a figure may sit beside: after the header and
     before the stop heading (e.g. Bibliography) or the first footnote."""
-    if len(blocks) < 2 or not lines[0].startswith("# "):
-        die('the essay must begin with "# Title", a blank line, and the byline')
-    first = blocks[2][0] if len(blocks) > 2 else len(lines) + 1
+    if lines and lines[0].strip() == "---":  # YAML front matter holds title and author
+        end = next((i for i, line in enumerate(lines[1:], 2) if line.strip() == "---"), None)
+        if end is None:
+            die("the essay's YAML front matter has no closing ---")
+        first = next((b[0] for b in blocks if b[0] > end), len(lines) + 1)
+    elif len(blocks) >= 2 and lines[0].startswith("# "):
+        first = blocks[2][0] if len(blocks) > 2 else len(lines) + 1
+    else:
+        die('the essay must begin with YAML front matter, or with "# Title", '
+            'a blank line, and the byline')
     last = len(lines)
     stop = re.compile(r"^#{1,6}\s+" + re.escape(stop_heading) + r"\s*$") if stop_heading else None
     for i, line in enumerate(lines, 1):
