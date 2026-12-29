@@ -3,7 +3,8 @@ GIT_BRANCH = main
 GIT_ADD = docs pages bin Trinity/graphics Trinity/diagrams Trinity/illustrations.toml \
           Trinity/TrinitarianMeditationIllustrated.md Trinity/TrinitarianMeditationIllustrated.yaml \
           Semiotics/Literary/graphics Semiotics/Literary/illustrations.toml \
-          Semiotics/Literary/GenesisOfDuality7Illustrated.md
+          Semiotics/Literary/GenesisOfDuality7Illustrated.md \
+          MMT OpportunityCost
 include $(INI_HOME)/common.mk
 
 # Build the essays published on GitHub Pages (docs/). Illustrated essays are
