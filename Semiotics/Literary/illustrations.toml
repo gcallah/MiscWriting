@@ -74,7 +74,7 @@ public domain."""
 line = 613
 anchor = "We now will turn our attention to"
 file = "graphics/blake-temptation-fall-of-eve.jpg"
-layout = "right"
+layout = "center"
 alt = """A watercolour of Eve beneath the tree of knowledge, a serpent coiled around
 her body, taking the fruit in her mouth, while Adam stands with his back
 turned and lightning strikes the tree."""
@@ -88,7 +88,7 @@ line = 685
 where = "before"
 anchor = "So Adam and Eve leave the Garden"
 file = "graphics/blake-expulsion.jpg"
-layout = "left"
+layout = "center"
 alt = """A watercolour of the archangel Michael leading Adam and Eve by the hand out
 of Eden, beneath a serpent and cherubim on fiery horses, with
 lightning striking at their feet."""
@@ -102,7 +102,7 @@ public domain."""
 line = 748
 anchor = "Michael Fixler demonstrates strong correspondences"
 file = "graphics/bhavachakra.jpg"
-layout = "right"
+layout = "center"
 alt = """A Tibetan painting of a fierce, three-eyed deity crowned with skulls who
 holds in his claws and teeth a great wheel divided into the realms of
 existence."""

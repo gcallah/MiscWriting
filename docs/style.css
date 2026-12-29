@@ -97,13 +97,14 @@ a:hover { text-decoration-thickness: 2px; }
     border-left: 2px solid var(--gold);
     background: var(--quote-bg);
     font-size: 0.95em;
+    display: flow-root;  /* beside a floated picture, narrow instead of running under it */
 }
 .essay blockquote p { margin: 0 0 0.6rem; }
 .essay blockquote p:last-child { margin-bottom: 0; }
 
 /* epigraphs: the quotation under each section heading */
 .essay h2 + blockquote {
-    margin: 0 0 2rem auto;
+    margin: 0 0 2rem;
     max-width: 30rem;
     border: none;
     background: none;

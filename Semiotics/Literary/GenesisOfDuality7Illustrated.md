@@ -650,7 +650,7 @@ something else; it is also something that can and must be interpreted"
 God's command, it must *not* be interpreted; Toliver calls it "a
 mysterious provocation" (1971: 55). Shoaf explains:
 
-<figure class="illustration right portrait">
+<figure class="illustration center portrait">
 <a href="graphics/blake-temptation-fall-of-eve.jpg"><img src="graphics/blake-temptation-fall-of-eve.jpg" alt="A watercolour of Eve beneath the tree of knowledge, a serpent coiled around her body, taking the fruit in her mouth, while Adam stands with his back turned and lightning strikes the tree." width="722" height="910" loading="lazy"></a>
 <figcaption>
 
@@ -730,7 +730,7 @@ mental structures, such as the ego, arise:
 >
 > [— Henry James, *The Golden Bowl*, p. 420]{.attrib}
 
-<figure class="illustration left portrait">
+<figure class="illustration center portrait">
 <a href="graphics/blake-expulsion.jpg"><img src="graphics/blake-expulsion.jpg" alt="A watercolour of the archangel Michael leading Adam and Eve by the hand out of Eden, beneath a serpent and cherubim on fiery horses, with lightning striking at their feet." width="707" height="914" loading="lazy"></a>
 <figcaption>
 
@@ -803,7 +803,7 @@ others" (1985: 42). Compare this with Tulku on the presented self:
 "Self and objects... both arise through a historical conditioning that
 makes the past the source of what is real" (1987: 176).
 
-<figure class="illustration right portrait">
+<figure class="illustration center portrait">
 <a href="graphics/bhavachakra.jpg"><img src="graphics/bhavachakra.jpg" alt="A Tibetan painting of a fierce, three-eyed deity crowned with skulls who holds in his claws and teeth a great wheel divided into the realms of existence." width="900" height="1182" loading="lazy"></a>
 <figcaption>
 
