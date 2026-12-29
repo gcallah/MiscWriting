@@ -799,7 +799,7 @@ As Umberto Eco says:
 > the deep impulse which generates semiosis. And yet we recognize
 > ourselves only as semiosis in progress... The map of semiosis, as
 > defined at a given stage of historical development (with the debris
-> carried over from the previous semiosis), tells us who we are and what
+> carried over from previous semiosis), tells us who we are and what
 > (or how) we think. (1984: 45)
 
 ### Bibliography
